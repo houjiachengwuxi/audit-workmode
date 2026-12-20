@@ -11,6 +11,12 @@
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-20
+
+### Fixed
+- README 顶部的“当前版本”不再写死旧版本号，改为指向 `VERSION` 与 `CHANGELOG.md`。
+- 对齐各处版本示例/说明：`docs/onboarding.md` 与 `tasks/workmode-record.template.json` 示例改为 `0.2.x`；`install/orca.ps1`、`install/dsh.ps1` 头注释去掉旧版本号；`roles/README.md`、`toolkit/README.md` 版本说明更新。
+
 ## [0.2.0] - 2026-12-20
 
 ### Added

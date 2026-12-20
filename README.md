@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | 位置 | `E:\5_auditpine\audit-workmode`（独立 Git 仓库，与 `..\_toolkit`、`..\pine-orca` 等并列） |
-| 当前版本 | 见 `VERSION`（当前 `0.1.0`）与 `CHANGELOG.md` |
+| 当前版本 | 见 `VERSION` 与 `CHANGELOG.md` |
 | 性质 | **私有**。客户数据、密钥、本机路径不进仓库（见 §3） |
 | 不包含 | 运行时功能：Orca / DSH 的 Items、Asks、Look around、会话等仍由各自宿主提供；引擎与工具代码仍在同级 `..\_toolkit` 与工作台工程目录（本机路径只写在各机器的 `install\env.local.ps1`） |
 

@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  audit-workmode installer for DSH (DRAFT, v0.1.0).
+  audit-workmode installer for DSH.
 
 .DESCRIPTION
   DSH has no per-bot home like Orca, so this draft installs:

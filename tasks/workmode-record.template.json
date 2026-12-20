@@ -2,7 +2,7 @@
   "schema": "audit-workmode.record@1",
   "project_id": "<项目编号>",
   "project_root": "<项目根绝对路径>",
-  "workmode_version": "<VERSION，例如 0.1.0>",
+  "workmode_version": "<VERSION，例如 0.2.0>",
   "workmode_commit": "<本仓库 git rev-parse --short HEAD>",
   "recorded_at": "<YYYY-MM-DD>",
   "recorded_by": "<负责人 bot 或维护者>",

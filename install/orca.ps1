@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  audit-workmode installer for Orca bot homes (DRAFT, v0.1.0).
+  audit-workmode installer for Orca bot homes.
 
 .DESCRIPTION
   Installs role prompts, skills, launcher wrappers and the MCP server entry from
