@@ -48,9 +48,16 @@ audit-workmode/
 │   ├── workmode.json           # 角色 → 提示词 → 默认技能集合
 │   ├── targets.example.json    # 角色 → Orca bot 目录映射示例（复制为 targets.local.json）
 │   ├── env.example.ps1         # 本机环境变量示例（复制为 env.local.ps1，已被忽略）
-│   ├── _common.ps1             # 两个安装脚本共用函数
-│   ├── orca.ps1                # Orca 安装脚本【草案】
-│   └── dsh.ps1                 # DSH 安装脚本【草案】
+│   ├── _common.ps1             # 安装 / 维护脚本共用函数
+│   ├── orca.ps1                # Orca 安装脚本（0.2.0 起已对真实 bot 执行）
+│   ├── dsh.ps1                 # DSH 安装脚本【草案】
+│   ├── update.ps1              # 一键更新：pull → 安装（§4.4）
+│   ├── preflight.ps1           # 提交前自查：客户/机构词、邮箱、密钥、本机盘符路径、敏感/二进制文件
+│   ├── preflight.rules.json    # 自查规则（本机追加放 preflight.rules.local.json，已被忽略）
+│   ├── release.ps1             # 发版：校验 → 打 tag → 推 main 与 tag
+│   └── status.ps1              # 对账：各 bot 已装版本 vs 仓库版本
+├── .githooks/
+│   └── pre-commit              # 调 install\preflight.ps1；启用：git config core.hooksPath .githooks
 ├── docs/
 │   └── onboarding.md           # 给非技术同事的一页上手说明
 ├── .gitignore                  # 密钥 / 客户文件 / 本机配置兜底
@@ -160,9 +167,24 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 
 换机器 = 只改 `env.local.ps1`（和必要时的 `targets.local.json`），不改脚本、不改模板。
 
+### 4.4 维护脚本（0.3.0 起）
+
+§4.1 / §4.2 的手工步骤可被下面 4 个脚本代替；都在 `install\` 下，都支持 `-Check`（只看计划，不写不改）。
+
+| 脚本 | 做什么 | 常用命令 |
+|---|---|---|
+| `update.ps1` | 载入 `env.local.ps1` → `git fetch` + `git pull --ff-only` → `orca.ps1 -Check` → 正式安装；有未提交改动时拒绝拉取 | `powershell -NoProfile -ExecutionPolicy Bypass -File install\update.ps1 -Check`（去掉 `-Check` 执行；可选 `-Roles lead`、`-NoPull`） |
+| `preflight.ps1` | 扫已暂存的新增行与变更文件名：客户/机构词、邮箱、密钥、本机盘符路径、敏感/二进制新文件；命中即拦截 | 每台机器启用一次：`git config core.hooksPath .githooks`；手工全量：`... -File install\preflight.ps1 -All` |
+| `release.ps1` | 校验：`main` 分支、工作区干净、tag 尚不存在、`VERSION` 大于上一 tag、`CHANGELOG.md` 含本版且 `[Unreleased]` 为空 → 打注解 tag → 推 `main` 与 tag | `... -File install\release.ps1 -Check`（去掉 `-Check` 执行；`-NoPush` 只打 tag） |
+| `status.ps1` | 读每个 bot 的 `.orca\workmode-installed.json` 与仓库 `VERSION`/HEAD 对比，列出 CURRENT / STALE / NOT-INSTALLED / NO-BOT | `... -File install\status.ps1` |
+
+- 规则在 `install\preflight.rules.json`（可改）；本机追加的客户名黑名单放 `install\preflight.rules.local.json`（同结构，`rules` 与 `allow_files` 追加，已被忽略）。
+- 被拦截时逐条看命中行；确属通用措辞（如准则原文的机构用词）或规则文档示例，才可 `git commit --no-verify` 一次性绕过。
+- `release.ps1` 只做“打 tag + 推送”；改 `VERSION` 与 `CHANGELOG.md` 并提交到 `main` 仍由人做（见 §7）。
+
 ---
 
-## 5. 当前状态（0.2.0）
+## 5. 当前状态
 
 | 项 | 状态 | 说明 |
 |---|---|---|
@@ -173,12 +195,13 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 | 任务 / 验收 / 复核 / 版本记录模板 | ✅ 已入仓 | `tasks\` |
 | 记忆规则与模板 | ✅ 已入仓 | `memory\`（无客户数据） |
 | 安装脚本 | ✅ 已对真实 bot 执行（0.2.0 起） | 安装脚本已扩展：技能复制时渲染 `{{占位符}}` |
+| 维护脚本（update / preflight / release / status） | ✅ 已入仓（0.3.0 起） | 见 §4.4；`.githooks/pre-commit` 需每台机器 `git config core.hooksPath .githooks` 启用 |
 | 工具代码本体（tools/spine/standards） | ⏳ 未发布 | 仍在 `_toolkit` 开发；发布条件见 `toolkit/README.md` |
-| 远端私有仓库 | ⏳ 未建 | 只在本机；`git remote add origin <私有仓库URL>` 后 `git push -u origin --tags` |
+| 远端私有仓库 | ✅ 已建（GitHub Private，`origin/main` 已推） | 地址看本机 `git remote -v`；新机器按 §7 克隆后配 env/targets、启用 hook、`update.ps1 -Check` |
 
 下一步待办（建议顺序）：
 
-1. 决定远端：个人 GitHub 私有仓库 / 本机或移动硬盘裸仓库 / 所内自建 Git 服务（见 §7 推送说明）。推前确认仓库是 Private、看一眼 `git log --stat`。
+1. 同事机器：`git clone` → 按 §7 配 `env.local.ps1` / `targets.local.json` → `git config core.hooksPath .githooks` → `install\update.ps1 -Check` 再正式；之后每次更新只跑 `install\update.ps1`。
 2. 新项目开工时写 `workmode-record.json`（见 §6）；已开的项目补记。
 3. 单独立项发布 `toolkit\tools`（先参数化、自检、脱敏）。
 4. 确认 DSH 的 MCP 注册格式后补 `dsh.ps1`；如要在 DSH 全局技能目录也装一份技能，跑 `dsh.ps1 -Check` 确认后正式执行。
@@ -199,25 +222,29 @@ git switch -c change/<主题>        # 为一次改动开分支
 git add <文件> ; git commit -m "<动词> <做了什么、为什么>"
 git switch main ; git merge change/<主题>   # 团队协作推荐走私有远端 PR 评审后再合并
 git log --oneline -10              # 最近改了什么
-git show v0.1.0 --stat             # 某版本包含什么
+git show v0.2.0 --stat             # 某版本包含什么
 ```
+
+> 0.3.0 起：提交前自查由 `.githooks/pre-commit` 自动调 `install\preflight.ps1`（先 `git config core.hooksPath .githooks` 启用一次）；拉取 + 安装用 `install\update.ps1`（§4.4）。
 
 发版（每次改变方法口径时）：
 
-1. 改 `VERSION` 与 `CHANGELOG.md`（按 `CHANGELOG.md` 顶部的版本号规则）。
+1. 在 `main` 上改 `VERSION` 与 `CHANGELOG.md`（按 `CHANGELOG.md` 顶部的版本号规则；把 `[Unreleased]` 的内容移到新版本标题下并清空它）。
 2. `git commit -m "release: workmode x.y.z"`。
-3. `git tag -a vx.y.z -m "workmode x.y.z"`。
-4. 推送（含 tag）：`git push origin main --tags`。
-5. 通知全员：各机器拉取后重跑安装脚本（`-Check` → 正式）；新项目开工记录新版本。
+3. `install\release.ps1 -Check` → 去掉 `-Check` 执行：校验通过后打注解 tag `vx.y.z`，推 `origin main` 与 tag（等价于手工 `git tag -a` + `git push origin main --tags`）。
+4. 通知全员：各机器跑 `install\update.ps1`（先 `-Check`）；用 `install\status.ps1` 看谁还没更新；新项目开工记录新版本（§6）。
 
 回滚：首选 `git revert <sha>`（保留历史）；或从旧 tag 重新安装。**不要对已经共享的 `main` 强推重写历史**（清理泄露数据是唯一例外，按 `memory/policy.md` §6 由维护者执行）。
 
-接远端（建好私有仓库后）：
+远端已建（GitHub 私有仓库 `origin`）。新机器首次取用：
 
 ```powershell
-git remote add origin <私有仓库URL>
-git push -u origin main
-git push origin --tags
+git clone <私有仓库URL> E:\5_auditpine\audit-workmode
+cd E:\5_auditpine\audit-workmode
+Copy-Item install\env.example.ps1 install\env.local.ps1          # 按本机改；已被忽略
+Copy-Item install\targets.example.json install\targets.local.json
+git config core.hooksPath .githooks                               # 启用提交前自查
+powershell -NoProfile -ExecutionPolicy Bypass -File install\update.ps1 -Check
 ```
 
 ## 8. 去哪看什么
@@ -231,3 +258,4 @@ git push origin --tags
 | MCP 模板与合并规则 | `mcp/README.md` |
 | 派单 / 验收 / 复核怎么用 | `tasks/README.md`、`tasks/acceptance-criteria.md`、`tasks/review-checklist.md` |
 | 每个角色干什么 | `roles/<role>/SOUL.md` |
+| 日常更新 / 发版 / 提交前自查 / 看谁没更新 | `install\update.ps1`、`release.ps1`、`preflight.ps1`、`status.ps1`（§4.4） |

@@ -71,6 +71,8 @@
 
 ## 7. 提交前 30 秒自查
 
+> 0.3.0 起：启用 `git config core.hooksPath .githooks` 后，`git commit` 会自动执行 `install\preflight.ps1`（同一套规则，命中即拦截）。下面是手工复核与全量扫描的原始办法。
+
 ```powershell
 git status --short
 git diff --cached --stat
