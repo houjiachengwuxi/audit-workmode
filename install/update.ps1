@@ -78,7 +78,16 @@ try {
     } elseif ($upstream) {
       Write-Host "  . no incoming commits known from the last fetch"
     }
-  } elseif (-not $NoPull -and $upstream) {
+  } elseif ($NoPull) {
+    Write-Host ""
+    Write-Host "pull skipped (-NoPull): installing from the current checkout."
+  } elseif ($upstream -and (-not $fetched)) {
+    Write-Host ""
+    Write-Host "pull skipped (git fetch failed - offline or remote unreachable): installing the current checkout."
+  } elseif ($upstream -and $behind -le 0) {
+    Write-Host ""
+    Write-Host "already up to date with upstream: installing."
+  } elseif ($upstream) {
     if ($dirty.Count -gt 0) {
       throw "uncommitted changes present; commit or discard them first (or pass -NoPull to install as-is)."
     }
@@ -90,17 +99,12 @@ try {
     & git pull --ff-only 2>&1 | ForEach-Object { Write-Host ("  {0}" -f $_) }
     $pullCode = $LASTEXITCODE
     $ErrorActionPreference = $prevEap
-    if ($pullCode -ne 0) { throw "git pull --ff-only failed; resolve the branch first (README section 7)." }
+    if ($pullCode -ne 0) {
+      throw "git pull --ff-only failed (local commits or conflicts?); resolve the branch first (README section 7), or pass -NoPull to install the current checkout."
+    }
     $afterVer = Get-WorkmodeVersion $Root
     $afterSha = Get-WorkmodeCommit $Root
-    if ($afterSha -ne $beforeSha) {
-      Write-Host ("  now at workmode {0} ({1})" -f $afterVer, $afterSha)
-    } else {
-      Write-Host "  already up to date."
-    }
-  } elseif ($NoPull) {
-    Write-Host ""
-    Write-Host "pull skipped (-NoPull): installing from the current checkout."
+    Write-Host ("  now at workmode {0} ({1})" -f $afterVer, $afterSha)
   }
 
   # ---- installer -----------------------------------------------------------

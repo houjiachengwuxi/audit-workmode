@@ -173,7 +173,7 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 
 | 脚本 | 做什么 | 常用命令 |
 |---|---|---|
-| `update.ps1` | 载入 `env.local.ps1` → `git fetch` + `git pull --ff-only` → `orca.ps1 -Check` → 正式安装；有未提交改动时拒绝拉取 | `powershell -NoProfile -ExecutionPolicy Bypass -File install\update.ps1 -Check`（去掉 `-Check` 执行；可选 `-Roles lead`、`-NoPull`） |
+| `update.ps1` | 载入 `env.local.ps1` → `git fetch` + `git pull --ff-only` → `orca.ps1 -Check` → 正式安装；有未提交改动且确实需要拉取时拒绝拉取，fetch 失败（离线）时跳过拉取直接安装当前检出 | `powershell -NoProfile -ExecutionPolicy Bypass -File install\update.ps1 -Check`（去掉 `-Check` 执行；可选 `-Roles lead`、`-NoPull`） |
 | `preflight.ps1` | 扫已暂存的新增行与变更文件名：客户/机构词、邮箱、密钥、本机盘符路径、敏感/二进制新文件；命中即拦截 | 每台机器启用一次：`git config core.hooksPath .githooks`；手工全量：`... -File install\preflight.ps1 -All` |
 | `release.ps1` | 校验：`main` 分支、工作区干净、tag 尚不存在、`VERSION` 大于上一 tag、`CHANGELOG.md` 含本版且 `[Unreleased]` 为空 → 打注解 tag → 推 `main` 与 tag | `... -File install\release.ps1 -Check`（去掉 `-Check` 执行；`-NoPush` 只打 tag） |
 | `status.ps1` | 读每个 bot 的 `.orca\workmode-installed.json` 与仓库 `VERSION`/HEAD 对比，列出 CURRENT / STALE / NOT-INSTALLED / NO-BOT | `... -File install\status.ps1` |
