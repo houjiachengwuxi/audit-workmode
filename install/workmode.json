@@ -1,0 +1,69 @@
+{
+  "schema": "audit-workmode@1",
+  "note": "角色 → 提示词 → 默认技能集合。skills 里的名字对应 skills/<id>/；未入仓的技能安装时列为 pending。",
+  "roles": {
+    "lead": {
+      "title": "财务报表审计的负责人",
+      "soul": "roles/lead/SOUL.md",
+      "skills": [
+        "audit-dispatch",
+        "audit-engine",
+        "audit-xlsx",
+        "audit-standards",
+        "auditpine-workflow",
+        "auditpine-standards",
+        "de-ai-writing",
+        "team-composition-patterns",
+        "task-coordination-strategies",
+        "grill-me"
+      ]
+    },
+    "docs": {
+      "title": "文档处理",
+      "soul": "roles/docs/SOUL.md",
+      "skills": [
+        "doc-pipeline",
+        "audit-engine",
+        "audit-standards",
+        "auditpine-standards",
+        "internal-audit-data-scientist",
+        "ab-audit",
+        "de-ai-writing",
+        "bank-statement-reconciliation",
+        "invoice-recognize"
+      ]
+    },
+    "preparer": {
+      "title": "底稿编制人",
+      "soul": "roles/preparer/SOUL.md",
+      "skills": [
+        "audit-dispatch",
+        "audit-engine",
+        "audit-xlsx",
+        "xlsx",
+        "audit-standards",
+        "de-ai-writing",
+        "internal-audit-data-scientist",
+        "audit-support",
+        "financial-statements",
+        "three-statement-model",
+        "chen-yiwei-perspective",
+        "debt-trend-analysis"
+      ]
+    },
+    "reviewer": {
+      "title": "总审",
+      "soul": "roles/reviewer/SOUL.md",
+      "skills": [
+        "audit-engine",
+        "audit-review",
+        "audit-standards",
+        "audit-xlsx",
+        "de-ai-writing",
+        "multi-reviewer-patterns",
+        "report-review",
+        "chen-yiwei-perspective"
+      ]
+    }
+  }
+}

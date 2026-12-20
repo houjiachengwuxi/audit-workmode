@@ -1,0 +1,5 @@
+@echo off
+set PYTHONIOENCODING=utf-8
+set REA_WB_PORT={{ENGINE_PORT}}
+"{{NODE}}" "{{TOOLKIT}}\tools\gates.mjs" %*
+exit /b %ERRORLEVEL%

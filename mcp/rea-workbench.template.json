@@ -1,0 +1,9 @@
+{
+  "servers": [
+    {
+      "name": "rea-workbench",
+      "command": "{{BOT_HOME}}\\bin\\mcp-workbench.cmd",
+      "args": []
+    }
+  ]
+}

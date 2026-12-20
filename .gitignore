@@ -1,0 +1,83 @@
+# =====================================================================
+# audit-workmode .gitignore
+# 原则：密钥 / 客户数据 / 本机私有配置 一律不进 Git。宁严勿松。
+# 说明：本文件只管“不被 Git 跟踪”；真正的规则见 memory/policy.md。
+# =====================================================================
+
+# --- 1. 密钥与凭据（任何形式） -----------------------------------------
+.env
+.env.*
+*.local.env
+*.key
+*.pem
+*.pfx
+*.p12
+*.jks
+*.secret
+*api-key*
+*api_key*
+*apikey*
+*credential*
+*.enc
+secrets/
+
+# --- 2. 本机私有配置 / 本机覆盖 ----------------------------------------
+install/targets.local.json
+install/env.local.ps1
+*.local.json
+*.local.ps1
+*.local.md
+
+# --- 3. 客户记忆与客户数据 ---------------------------------------------
+# 真实记忆只在项目本地生成；memory/ 目录另有独立 .gitignore 兜底。
+clients/
+client-data/
+projects-out/
+*.ecpa
+*.eadt
+*.exl
+*.eDat
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.doc
+*.docx
+*.pdf
+*.ofd
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# --- 4. 运行产物 / 临时文件 ---------------------------------------------
+out/
+tmp/
+temp/
+*.tmp
+*.log
+logs/
+*.bak
+*.bak-*
+*.orig
+*.rej
+
+# --- 5. 工具缓存 ----------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.mypy_cache/
+
+# --- 6. 编辑器 / 操作系统 -------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

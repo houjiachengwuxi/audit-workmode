@@ -1,0 +1,6 @@
+# memory/ 只允许模板与政策入库；任何真实记忆（<客户>.md 等）都不进版本库。
+*
+!.gitignore
+!README.md
+!policy.md
+!MEMORY.template.md

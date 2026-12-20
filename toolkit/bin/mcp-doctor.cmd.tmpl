@@ -1,0 +1,4 @@
+@echo off
+set PYTHONIOENCODING=utf-8
+"{{PYTHON}}" "{{MCP_SERVER}}" --doctor %*
+exit /b %ERRORLEVEL%

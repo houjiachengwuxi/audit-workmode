@@ -1,0 +1,18 @@
+{
+  "unit_id": "U-0001",
+  "todo_id": "T-0001",
+  "project_root": "<项目根绝对路径>",
+  "project_id": "<项目编号>",
+  "action": "<fill_workpaper | material_check | final_review | ...>",
+  "scope": "<循环 / 科目 / 资料范围>",
+  "input_snapshot": {
+    "ledger_sha": "<账套快照哈希>",
+    "template_sha": "<母版/模板快照哈希>"
+  },
+  "acceptance": ["gate:workpaper", "gate:readable"],
+  "state": "queued",
+  "claimed_by": null,
+  "claimed_at": null,
+  "artifacts": {},
+  "attempt": 0
+}

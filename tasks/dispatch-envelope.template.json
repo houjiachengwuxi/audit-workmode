@@ -1,0 +1,14 @@
+{
+  "project_root": "<项目根绝对路径；缺此字段职能岗必须停下来问>",
+  "project_id": "<项目编号，与任务池/项目登记一致>",
+  "business_line": "财务报表审计",
+  "period": "<YYYY-MM-DD..YYYY-MM-DD；防跨期串数>",
+  "task_id": "<T-0001，对应 todos.json 的 id>",
+  "scope": "<循环 / 科目 / 资料条目；写具体，不要写“全部底稿”>",
+  "inputs": ["<相对 project_root 的输入文件路径>"],
+  "landing": [
+    { "sheet": "<工作表名>", "cell": "<单元格坐标>", "idx": "<底稿索引号>" }
+  ],
+  "acceptance": "<可机器判的验收判据，取自 tasks/acceptance-criteria.md>",
+  "receipt": "0.6"
+}

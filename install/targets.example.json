@@ -1,0 +1,10 @@
+{
+  "schema": "audit-workmode.targets@1",
+  "_comment": "示例映射（2026-12-20 本机 Orca 现状）。复制为 targets.local.json 后按机器修改；targets.local.json 已被 .gitignore 忽略。orca 的值是 ~/.orca/bots/ 下的 bot 目录名。",
+  "orca": {
+    "lead": "bot-2",
+    "docs": "bot-3",
+    "preparer": "bot-4",
+    "reviewer": "bot-5"
+  }
+}

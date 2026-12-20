@@ -1,0 +1,7 @@
+# 文本统一按 LF 入库与检出；.cmd 成品需要 CRLF（由安装脚本渲染时写出）。
+* text=auto eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.ps1 text eol=lf
+*.tmpl text eol=lf
+*.cmd text eol=crlf
