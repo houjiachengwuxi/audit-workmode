@@ -11,6 +11,21 @@
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-20
+
+### Added
+- 维护脚本（`install\`）：
+  - `preflight.ps1` + `preflight.rules.json` + `.githooks\pre-commit`：提交前自动扫已暂存的新增行与变更文件名——客户/机构词、邮箱、密钥、本机盘符路径、敏感/二进制新文件；命中即拦截。`memory\policy.md` §7 的自查由“人工逐行看”变成“默认拦截、看过后才可 `--no-verify` 绕过”。
+  - `update.ps1`：一键更新（载入 `env.local.ps1` → `git fetch` + `git pull --ff-only` → `orca.ps1 -Check` → 正式安装）；有未提交改动时拒绝拉取。
+  - `release.ps1`：发版校验（`main` 分支、工作区干净、tag 尚不存在、`VERSION` 大于上一 tag、`CHANGELOG.md` 含本版且 `[Unreleased]` 为空）→ 打注解 tag → 推 `main` 与 tag。
+  - `status.ps1`：对账各 bot 的 `.orca\workmode-installed.json` 与仓库 `VERSION`/HEAD，列出 CURRENT / STALE / NOT-INSTALLED / NO-BOT。
+- `install\preflight.rules.local.json`：本机追加的规则与白名单（同结构，`rules` / `allow_files` 追加；已被 `.gitignore` 忽略）。
+
+### Changed
+- `README.md`：§1 目录地图补维护脚本与 `.githooks`；新增 §4.4 维护脚本；§5 当前状态更新为“远端私有仓库已建、维护脚本入仓”；§7 发版与远端改为脚本化流程；§8 索引补一行。
+- `docs\onboarding.md`：维护者流程补 hook 启用与拦截处理；安装/更新改为 `update.ps1` 一键（分步命令保留）；发版改为 `release.ps1`。
+- `memory\policy.md` §7：注明提交时 hook 已自动执行同一套检查。
+
 ## [0.2.1] - 2026-12-20
 
 ### Fixed

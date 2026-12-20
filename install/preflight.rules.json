@@ -1,0 +1,49 @@
+{
+  "schema": "audit-workmode.preflight@1",
+  "note": "preflight.ps1 的自查规则（UTF-8）。命中任一条即拦截提交；允许误报时逐条看过后用 git commit --no-verify 一次性绕过。本机追加的客户名/术语放 install/preflight.rules.local.json（同结构，只写 rules 与 allow_files，已被 .gitignore 忽略）。allow_files 里的路径不做正则扫描（规则文档与示例文件本身会包含这些示例词）。",
+  "rules": [
+    {
+      "id": "entity",
+      "note": "客户/机构名称词（审计准则通用措辞也会命中：属通用文本的用 --no-verify）",
+      "patterns": ["有限公司", "事务所", "集团", "股份"]
+    },
+    {
+      "id": "email",
+      "note": "邮箱地址",
+      "patterns": ["[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"]
+    },
+    {
+      "id": "secret",
+      "note": "密钥/口令/令牌",
+      "patterns": [
+        "-----BEGIN[ A-Z]*PRIVATE KEY-----",
+        "sk-[A-Za-z0-9]{16,}",
+        "ghp_[A-Za-z0-9]{20,}",
+        "github_pat_[A-Za-z0-9_]{20,}",
+        "AKIA[0-9A-Z]{16}",
+        "(?i)api[_-]?key\\s*[:=]\\s*['\"]?[A-Za-z0-9_\\-]{12,}",
+        "(?i)(password|passwd|pwd)\\s*[:=]\\s*\\S+"
+      ]
+    },
+    {
+      "id": "path",
+      "note": "本机绝对路径（盘符路径 / UNC）",
+      "patterns": ["[A-Za-z]:\\\\", "\\\\\\\\[A-Za-z0-9._-]+\\\\"]
+    }
+  ],
+  "sensitive_extensions": [
+    ".xlsx", ".xls", ".xlsm", ".xlsb", ".pdf", ".doc", ".docx", ".ppt", ".pptx",
+    ".ofd", ".ecpa", ".eadt", ".exl", ".zip", ".rar", ".7z",
+    ".png", ".jpg", ".jpeg", ".tif", ".tiff", ".exe", ".dll", ".sqlite", ".db"
+  ],
+  "allow_files": [
+    "memory/policy.md",
+    "install/preflight.ps1",
+    "install/preflight.rules.json",
+    "install/env.example.ps1",
+    ".gitignore",
+    "README.md",
+    "docs/onboarding.md",
+    "CHANGELOG.md"
+  ]
+}
