@@ -1,38 +1,45 @@
 # skills/ — 审计技能（版本化）
 
-每个技能一个目录：`skills/<技能id>/SKILL.md`（可带 `references/`、`scripts/`、`assets/` 等附件）。  
-`manifest.json` 是技能清单 + 默认归属角色登记表。
+每个技能一个目录：`skills/<技能id>/SKILL.md`（可带 `references/`、`scripts/`、`assets/` 等附件）。`manifest.json` 是技能清单 + 默认归属角色登记表。安装脚本按 `install/workmode.json` 的角色归属把技能同步到目标宿主，并渲染文本文件里的 `{{占位符}}`。
 
-## 当前状态（0.1.0）
+## 当前状态（0.2.0）
 
-`_toolkit\skills` 里现有 **27 个技能**，已全部登记在 `manifest.json`，但**正文尚未导入本仓库**（状态 `pending-import`），所以现在 `skills/` 下没有技能目录。
+`_toolkit\skills` 的 **27 个技能已全部脱敏导入**（27 个目录、248 个文件），`manifest.json` 全部为 `ready`。仓库里没有真实客户/同行/上市公司名称、没有客户数据、没有本机绝对路径、没有个人联系方式。
 
-没有直接原样拷进来的原因：现有技能正文里带本机绝对路径和客户可识别信息，进了 Git 就会永久留在历史里，违反 `memory/policy.md` 的第一条红线。抽检到的三类例子：
+### 脱敏时做了什么
 
-1. **本机绝对路径**：多处引用 `E:\...\_toolkit\...`、`D:\rea\...\python.exe`、`C:\Users\<user>\...`。
-2. **真实客户 / 项目名**：示例配置、测试夹具、说明文字里出现具体公司名或项目名（如 `debt-trend-analysis` 的示例台账、`auditpine-standards` 引用的项目文件夹样例）。
-3. **个人路径与一次性脚本**：`report-review` 里有两个硬编码了某竣工决算 PDF 和某个人工具目录路径的提取脚本；`qcc-batch-export` 的示例配置带个人下载目录。
+1. **删掉 5 个含客户/项目内容的文件（不导入）**：
+   - 两份一次性 PDF 抽取脚本（硬编码某客户报告路径与个人工具目录，文件名含项目拼音，此处不列）；
+   - 两份从某客户报告 PDF 抽取的正文文本；
+   - 一份某专项报告复核结果样例。
+   这些文件仍留在 `_toolkit\skills\report-review\` 原处，只是不进入本仓库。
+2. **去重 2 份被新版取代的文档**：`auditpine-standards/references/` 只保留新版——`2026-12-09_REPORT_审计项目文件夹管理方案.md`（v0.9）与 `2026-12-09_REPORT_OCR能力与插件形态选型方案.md`（v0.2 通用版）；无日期的旧副本未导入，`auditpine-standards/SKILL.md` 的引用已指向新版。
+3. **公司/机构名称统一中性化**：真实客户、往来单位、股东姓名、同行事务所、上市公司、银行网点、本所名称与产品名 → `甲公司/乙公司/丙公司…`、`股东甲/乙/丙`、`某会计师事务所`、`某上市公司A…`、`所内底稿系统` 等；不保留任何真实公司名。
+4. **客户数据不保留**：示例配置/台账/案例里的真实余额、放款额、登记号、日期 → 改为虚构数值（如 500,000 / 400,000）或删去；案例实证段改写为不含具体主体/日期/金额的「脱敏经验」。真实报告号、项目号、调查表编号 → `某会审[2026]xxx号`、`KJ2026xxxx`、`XWPH-XXXXXXXX-XXX`。
+5. **个人信息与私有链接移除**：研究资料里的个人邮箱/手机号、生日/体重、具体办公地点等删除；个人网盘收集链接、飞书应用链接、个人电脑主目录绝对路径等删除或改占位；`report-review` 原来的「上传至外部网盘」步骤改为仅本地归档。
+6. **本机绝对路径 → 占位符**：`{{TOOLKIT}}`、`{{PYTHON}}`、`{{WORKBENCH}}`、`{{REA_HOME}}`、`{{BOT_HOME}}`（取值见根目录 `README.md` §3），安装时渲染进目标副本；仓库内不再有 `E:\`、`D:\`、`C:\Users\...` 这类真实机器路径。
+7. **保留的公共技术名称（非客户数据，删除会破坏功能）**：`bank-statement-reconciliation` 的银行名称识别/验真字典与官方验真网址；`invoice-recognize` 的阿里云 OCR 接口；`qcc-batch-export` 的企查查/天眼查平台；官方会计准则原文中的通用机构表述；`chen-yiwei-perspective` / `report-review` 的公开人物视角研究资料（已去公司名与联系方式）。
+8. 清理 `__pycache__/` 与 `.pyc`。
 
-## 安装规则
+### 除名称/路径外动过的脚本与文档
 
-安装脚本（`install/orca.ps1`、`install/dsh.ps1`）只看文件是否存在：
+- `qcc-batch-export/scripts/parse_qcc_export.mjs`：去掉写死的 `DEFAULT_CORE`，改为必须设环境变量 `PINE_CORE`（指向 `tb-import.mjs`）。
+- `qcc-batch-export/scripts/qcc.config.example.json`：改为占位/相对路径示例。
+- `debt-trend-analysis/scripts/tb_audit.py`：关键词去掉客户往来方名称，保留通用租赁/保理/信托词。
+- `report-review/SKILL.md`：删除外部收集链接上传步骤，改为本地归档说明。
+- 其余脚本只改注释、文档字符串或示例里的名称；Python 语法、Node 语法、JSON 解析均已校验。
 
-- `skills/<技能id>/SKILL.md` 存在 → 按 `install/workmode.json` 的角色归属同步到目标宿主；
-- 不存在 → 在输出里列为 `pending`，不报错、不阻断其它安装项。
+### 占位符渲染
 
-`manifest.json` 的 `status` 是人工台账（`pending-import` / `ready`），供进度核对，不参与安装判断。
+安装脚本复制技能后，对 `.md / .txt / .json / .py / .mjs / .js / .sh / .yaml / .yml / .ps1 / .cmd / .csv` 渲染 `{{占位符}}`；若某占位符的变量没设，会保留原样并在输出里打印 `! skills\<id>: unresolved placeholders ...`，计入 `placeholder_warnings`。
 
-## 导入一个技能的步骤（脱敏 checklist）
+## 以后新增 / 修改技能
 
-1. 复制 `_toolkit\skills\<id>` → `skills\<id>`，排除 `__pycache__/`、`*.pyc`、二进制大文件、本机输出。
-2. 替换本机绝对路径：`E:\...\_toolkit` → 说明文字用相对表述（如 `_toolkit\...`）；脚本/配置里的可配置项改为读环境变量或参数，并在 `SKILL.md` 写明。
-3. 去掉真实客户信息：公司名 / 项目名 / 报告号 / 金额 / 凭证号 → 用占位（`<客户>`, `<项目>`, `示例公司`）或纯合成数据；测试夹具同理。
-4. 确认没有密钥、Cookie、Token、账号、个人下载目录。
-5. 把 `manifest.json` 里对应条目的 `status` 改为 `ready`。
-6. 提交前自查：`git diff --cached` 逐行看；`git grep -n -E "有限公司|事务所|pdf|E:\\\\|D:\\\\|C:\\\\Users"` 应为空或只剩脱敏后的占位。
-
-## 不放进仓库的东西
-
-- 任何客户项目文件、账套、底稿、PDF、影像；
-- 运行时输出（`out/`）、日志、缓存；
-- 依赖本机安装才能跑的二进制品（如需，走工具链发布，不放技能目录）。
+1. 在 `_toolkit\skills\<id>` 或本仓 `skills\<id>` 改。入仓前逐条自查：
+   - 只放方法、模板、脚本；客户原件、项目报告、实测输出不进；
+   - 真实公司名/人名/金额/日期/报告号 → 中性占位或虚构示例；
+   - 本机路径 → `{{TOOLKIT}}` / `{{PYTHON}}` / `{{WORKBENCH}}` / `{{REA_HOME}}` / `{{BOT_HOME}}`；
+   - 无密钥 / Cookie / Token / 个人邮箱手机号 / 私有链接；
+   - 脚本自检：`ast.parse`（Python）、`node --check`（mjs）、JSON 能解析。
+2. 在 `manifest.json` 登记新技能（`status: ready`），需要的话改 `install/workmode.json` 的角色归属。
+3. 提交前跑一遍 `memory/policy.md` §7 的 30 秒自查。

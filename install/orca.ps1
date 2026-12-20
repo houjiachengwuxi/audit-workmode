@@ -23,6 +23,8 @@
     WORKMODE_PYTHON       workbench venv python.exe; unset => python launchers skipped
     WORKMODE_MCP_SERVER   MCP server.py;           unset => MCP launchers/config skipped
     WORKMODE_ENGINE_PORT  default 8790
+    WORKMODE_WORKBENCH    workbench project dir;  used for {{WORKBENCH}} in skill docs
+    WORKMODE_REA_HOME     workspace root dir;     used for {{REA_HOME}} in skill docs
 
 .EXAMPLE
   powershell -NoProfile -ExecutionPolicy Bypass -File install\orca.ps1 -Check
@@ -39,6 +41,8 @@ param(
   [string]$PythonExe = $(if ($env:WORKMODE_PYTHON) { $env:WORKMODE_PYTHON } else { "" }),
   [string]$McpServer = $(if ($env:WORKMODE_MCP_SERVER) { $env:WORKMODE_MCP_SERVER } else { "" }),
   [int]$EnginePort = $(if ($env:WORKMODE_ENGINE_PORT) { [int]$env:WORKMODE_ENGINE_PORT } else { 8790 }),
+  [string]$Workbench = $(if ($env:WORKMODE_WORKBENCH) { $env:WORKMODE_WORKBENCH } else { "" }),
+  [string]$ReaHome = $(if ($env:WORKMODE_REA_HOME) { $env:WORKMODE_REA_HOME } else { "" }),
   [switch]$Check,
   [switch]$NoSkills,
   [switch]$NoLaunchers,
@@ -99,6 +103,8 @@ Write-Host ("  toolkit    : {0}" -f $Toolkit)
 Write-Host ("  node       : {0}" -f $(if ($NodeExe) { $NodeExe } else { "(not found - node launchers skipped)" }))
 Write-Host ("  python     : {0}" -f $(if ($PythonExe) { $PythonExe } else { "(not set - python launchers skipped)" }))
 Write-Host ("  mcp server : {0}" -f $(if ($McpServer) { $McpServer } else { "(not set - mcp launchers/config skipped)" }))
+Write-Host ("  workbench  : {0}" -f $(if ($Workbench) { $Workbench } else { "(not set - {{WORKBENCH}} stays unrendered in skills)" }))
+Write-Host ("  rea home   : {0}" -f $(if ($ReaHome) { $ReaHome } else { "(not set - {{REA_HOME}} stays unrendered in skills)" }))
 Write-Host ""
 
 # Placeholders each launcher template needs. Unknown templates default to no requirements.
@@ -129,6 +135,7 @@ $total = [ordered]@{
   launchers_skipped = 0
   mcp_updated       = 0
   warnings          = 0
+  placeholder_warn  = 0
 }
 
 foreach ($role in $selected) {
@@ -152,7 +159,8 @@ foreach ($role in $selected) {
   $total.bots++
 
   $map = New-PlaceholderMap -Toolkit $Toolkit -NodeExe $NodeExe -PythonExe $PythonExe `
-    -McpServer $McpServer -BotHome $botHome -EnginePort ([string]$EnginePort)
+    -McpServer $McpServer -BotHome $botHome -EnginePort ([string]$EnginePort) `
+    -Workbench $Workbench -ReaHome $ReaHome
 
   # ---------- 1. role prompt ----------
   $soulRel = [string](Get-Prop $roleDef "soul")
@@ -190,8 +198,11 @@ foreach ($role in $selected) {
       $skillDst = Join-Path $skillsDir $sid
       if (-not $Check) {
         Remove-SafeItem $skillDst
-        Copy-Item -LiteralPath $skillSrc -Destination $skillDst -Recurse -Force
-        if (-not (Test-Path -LiteralPath (Join-Path $skillDst "SKILL.md"))) { throw "skill copy incomplete: $skillDst" }
+        $unresolved = @(Copy-SkillTree -Source $skillSrc -Dest $skillDst -Map $map)
+        if ($unresolved.Count -gt 0) {
+          $total.placeholder_warn++
+          Write-Host ("  ! skills\{0}: unresolved placeholders {1}" -f $sid, ($unresolved -join ", "))
+        }
       }
       $installed += $sid
       Write-Host ("  + skills\{0}" -f $sid)
@@ -323,7 +334,7 @@ foreach ($role in $selected) {
   Write-Host ""
 }
 
-Write-Host ("done. bots={0} soul_updated={1} skills_installed={2} skills_pending={3} launchers_written={4} launchers_skipped={5} mcp_updated={6} warnings={7}" -f `
+Write-Host ("done. bots={0} soul_updated={1} skills_installed={2} skills_pending={3} launchers_written={4} launchers_skipped={5} mcp_updated={6} warnings={7} placeholder_warnings={8}" -f `
   $total.bots, $total.soul_updated, $total.skills_installed, $total.skills_pending, `
-  $total.launchers_written, $total.launchers_skipped, $total.mcp_updated, $total.warnings)
+  $total.launchers_written, $total.launchers_skipped, $total.mcp_updated, $total.warnings, $total.placeholder_warn)
 if ($Check) { Write-Host "dry run only: nothing was written." }

@@ -11,6 +11,30 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-20
+
+### Added
+- 27 个审计技能脱敏入仓（`skills/` 27 个目录、248 个文件；`skills/manifest.json` 全部 `ready`）。脱敏清单与自查规则见 `skills/README.md`。
+
+### Changed
+- 安装脚本（`install/orca.ps1`、`install/dsh.ps1`）：复制技能时渲染文本文件里的 `{{占位符}}`；新增 `{{WORKBENCH}}`、`{{REA_HOME}}`（环境变量 `WORKMODE_WORKBENCH`、`WORKMODE_REA_HOME`）；未解析的占位符保留原样并在输出里告警（`placeholder_warnings`）。
+- `install/_common.ps1`：新增 `Copy-SkillTree`；`Resolve-Placeholders` 对空值不替换（避免把路径打空）；`New-PlaceholderMap` 增加两个占位符。
+- `install/env.example.ps1`：补 `WORKMODE_WORKBENCH`、`WORKMODE_REA_HOME`。
+- `skills/qcc-batch-export/scripts/parse_qcc_export.mjs`：去掉写死的本机 `DEFAULT_CORE`，改为必须设 `PINE_CORE`。
+- `skills/debt-trend-analysis/scripts/tb_audit.py`：租赁关键词去掉往来方名称，保留通用词。
+- `skills/report-review/SKILL.md`：删除外部网盘收集链接上传步骤，改为本地归档说明。
+- `skills/auditpine-standards/SKILL.md`：引用改为 2026-12-09 新版文档。
+
+### Removed
+- `report-review` 中 5 个含客户内容的文件未导入（文件名不在此列出）：两份硬编码客户报告路径的一次性 PDF 抽取脚本、两份从客户报告 PDF 抽取的正文文本、一份专项报告复核结果样例。
+- `auditpine-standards/references/` 两份被新版取代的无日期旧文档未导入。
+- `__pycache__/`、`*.pyc`。
+
+### Security
+- 技能正文不含真实公司名、客户数据、个人联系方式、私有链接或本机绝对路径；客户/往来方/同行/上市公司/银行网点名称统一改为中性别名，客户数据改为虚构示例或删除，机器路径改为占位符。
+- `roles/lead/SOUL.md`、`roles/preparer/SOUL.md`：本所模板的旧名称改为中性词 `所内底稿模板`（共 3 处）。
+- 保留的功能性公共名称：`bank-statement-reconciliation` 的银行识别/验真字典与官方验真网址、`invoice-recognize` 的云 OCR 接口名、`qcc-batch-export` 的企查查/天眼查平台名、官方会计准则原文中的通用表述。
+
 ## [0.1.0] - 2026-12-20
 
 ### Added

@@ -13,7 +13,7 @@
 
 - 四个 `SOUL.md` 取自本机 Orca 四个 bot 家目录的现行版本（`~/.orca/bots/bot-2..bot-5/SOUL.md`，2026-12-20），即包含当天「派发 worker 的模型与思考强度」规则、文档处理三级流水线重写、总审知识沉淀（三源进料）的最新版。
 - `..\_toolkit\bots\<角色>\SOUL.md` 是 12-12 的旧副本，已落后于 bot 家目录；**不要再以它为事实源**，以本目录为准（旧 `deploy-bots.ps1` 也不部署 SOUL）。
-- 导入时唯一改动：把机器路径 `E:\5_auditpine\_toolkit` 一律换成占位符 `{{TOOLKIT}}`（`lead` / `preparer` / `reviewer` 出现在 frontmatter `engine_toolkit` 与 worker 包装器路径两处；`docs` 现行版没有 frontmatter，占位符在 `ocr.cmd` 与 worker 包装器路径两处）。其余文字逐字未改——渲染回原路径后与原文件逐字节一致。
+- 导入时改动：把机器路径 `E:\...\_toolkit` 一律换成占位符 `{{TOOLKIT}}`（`lead` / `preparer` / `reviewer` 出现在 frontmatter `engine_toolkit` 与 worker 包装器路径两处；`docs` 现行版没有 frontmatter，占位符在 `ocr.cmd` 与 worker 包装器路径两处）；0.2.0 脱敏时再把本所模板的旧名称改为中性词 `所内底稿模板`（lead 1 处、preparer 2 处）。其余文字与 2026-12-20 bot 家目录现行版一致。
 
 ## 约定
 

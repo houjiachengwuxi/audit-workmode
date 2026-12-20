@@ -18,9 +18,12 @@
   junctions/symlinks are never followed or removed silently (skipped instead).
 
   Environment variables (all optional, explicit parameters win):
-    DSH_HOME          default %USERPROFILE%\.dsh
-    DSH_SKILLS_DIR    default %USERPROFILE%\.agents\skills
-    WORKMODE_TOOLKIT  _toolkit folder; default ..\_toolkit next to this repo
+    DSH_HOME            default %USERPROFILE%\.dsh
+    DSH_SKILLS_DIR      default %USERPROFILE%\.agents\skills
+    WORKMODE_TOOLKIT   _toolkit folder; default ..\_toolkit next to this repo
+    WORKMODE_WORKBENCH workbench project dir;  used for {{WORKBENCH}} in skill docs
+    WORKMODE_REA_HOME  workspace root dir;     used for {{REA_HOME}} in skill docs
+    WORKMODE_PYTHON    workbench venv python;  used for {{PYTHON}} in skill docs (optional)
 
 .EXAMPLE
   powershell -NoProfile -ExecutionPolicy Bypass -File install\dsh.ps1 -Check
@@ -29,6 +32,9 @@ param(
   [string]$DshHome = $(if ($env:DSH_HOME) { $env:DSH_HOME } else { Join-Path $env:USERPROFILE ".dsh" }),
   [string]$SkillsDir = $(if ($env:DSH_SKILLS_DIR) { $env:DSH_SKILLS_DIR } else { Join-Path $env:USERPROFILE ".agents\skills" }),
   [string]$Toolkit = $(if ($env:WORKMODE_TOOLKIT) { $env:WORKMODE_TOOLKIT } else { "" }),
+  [string]$Workbench = $(if ($env:WORKMODE_WORKBENCH) { $env:WORKMODE_WORKBENCH } else { "" }),
+  [string]$ReaHome = $(if ($env:WORKMODE_REA_HOME) { $env:WORKMODE_REA_HOME } else { "" }),
+  [string]$PythonExe = $(if ($env:WORKMODE_PYTHON) { $env:WORKMODE_PYTHON } else { "" }),
   [switch]$Check,
   [switch]$NoSkills
 )
@@ -53,7 +59,10 @@ if (-not $Toolkit -or -not (Test-Path -LiteralPath $Toolkit)) {
   throw "Cannot locate _toolkit. Set WORKMODE_TOOLKIT (or pass -Toolkit) to the toolkit folder."
 }
 
-$map = New-PlaceholderMap -Toolkit $Toolkit -NodeExe "" -PythonExe "" -McpServer "" -BotHome "" -EnginePort $port
+# {{BOT_HOME}}\skills\... in skill docs resolves when SkillsDir itself is a folder named "skills".
+$botHomeForMap = ""
+if ((Split-Path -Leaf $SkillsDir) -eq "skills") { $botHomeForMap = Split-Path -Parent $SkillsDir }
+$map = New-PlaceholderMap -Toolkit $Toolkit -NodeExe "" -PythonExe $PythonExe -McpServer "" -BotHome $botHomeForMap -EnginePort $port -Workbench $Workbench -ReaHome $ReaHome
 $workmodeDir = Join-Path $DshHome "workmode"
 $rolesOut    = Join-Path $workmodeDir "roles"
 
@@ -91,6 +100,7 @@ foreach ($role in $roles) {
 $installedSkills = @()
 $pendingSkills   = @()
 $skippedLinks    = @()
+$placeholderWarnings = @()
 if (-not $NoSkills) {
   $candidates = @()
   foreach ($role in $roles) {
@@ -126,8 +136,11 @@ if (-not $NoSkills) {
       }
     }
     if (-not $Check) {
-      Copy-Item -LiteralPath $skillSrc -Destination $dst -Recurse -Force
-      if (-not (Test-Path -LiteralPath (Join-Path $dst "SKILL.md"))) { throw "skill copy incomplete: $dst" }
+      $unresolved = @(Copy-SkillTree -Source $skillSrc -Dest $dst -Map $map)
+      if ($unresolved.Count -gt 0) {
+        foreach ($u in $unresolved) { if ($placeholderWarnings -notcontains $u) { $placeholderWarnings += $u } }
+        Write-Host ("  ! {0}: unresolved placeholders {1}" -f $sid, ($unresolved -join ", "))
+      }
     }
     $installedSkills += $sid
     Write-Host ("  + {0}\{1}" -f $SkillsDir, $sid)
@@ -151,6 +164,7 @@ $record = [ordered]@{
   skills_installed = @($installedSkills)
   skills_pending   = @($pendingSkills)
   skills_skipped   = @($skippedLinks)
+  placeholder_warnings = @($placeholderWarnings)
   note             = "DSH cordis/profile/preset yml and MCP registration are not edited by this draft."
 }
 $recordPath = Join-Path $workmodeDir "INSTALLED.json"
@@ -162,7 +176,7 @@ if (-not $Check) {
 }
 
 Write-Host ""
-Write-Host ("done. roles={0} roles_updated={1} skills_installed={2} skills_pending={3} skills_skipped={4}" -f `
-  $roles.Count, $rolesChanged.Count, $installedSkills.Count, $pendingSkills.Count, $skippedLinks.Count)
+Write-Host ("done. roles={0} roles_updated={1} skills_installed={2} skills_pending={3} skills_skipped={4} placeholder_warnings={5}" -f `
+  $roles.Count, $rolesChanged.Count, $installedSkills.Count, $pendingSkills.Count, $skippedLinks.Count, $placeholderWarnings.Count)
 Write-Host "note: DSH MCP registration is not automated; see docs\onboarding.md."
 if ($Check) { Write-Host "dry run only: nothing was written." }

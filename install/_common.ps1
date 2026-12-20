@@ -53,9 +53,34 @@ function Resolve-Placeholders {
   $out = $Text
   foreach ($k in @($Map.Keys)) {
     $v = $Map[$k]
-    if ($null -ne $v) { $out = $out.Replace([string]$k, [string]$v) }
+    # Empty values are skipped on purpose: launchers are pre-filtered, and in skill
+    # docs an unset variable must leave the {{TOKEN}} visible (flagged as unresolved)
+    # rather than blanking part of a path.
+    if ($null -ne $v -and [string]$v -ne "") { $out = $out.Replace([string]$k, [string]$v) }
   }
   return $out
+}
+
+$script:WorkmodeTextExt = @(".md", ".txt", ".json", ".py", ".mjs", ".js", ".sh", ".yaml", ".yml", ".ps1", ".cmd", ".csv")
+
+function Copy-SkillTree {
+  # Copies one skill folder and renders {{PLACEHOLDER}} tokens inside text files.
+  # Returns the unique list of placeholder tokens still unresolved after rendering.
+  param([string]$Source, [string]$Dest, $Map)
+  Copy-Item -LiteralPath $Source -Destination $Dest -Recurse -Force
+  if (-not (Test-Path -LiteralPath (Join-Path $Dest "SKILL.md"))) { throw "skill copy incomplete: $Dest" }
+  $unresolved = @()
+  foreach ($f in @(Get-ChildItem -LiteralPath $Dest -Recurse -File -Force)) {
+    if ($script:WorkmodeTextExt -notcontains $f.Extension.ToLowerInvariant()) { continue }
+    $raw = [System.IO.File]::ReadAllText($f.FullName, [System.Text.Encoding]::UTF8)
+    if ($raw -notmatch '\{\{[A-Z0-9_]+\}\}') { continue }
+    $rendered = Resolve-Placeholders $raw $Map
+    if ($rendered -ne $raw) { [System.IO.File]::WriteAllText($f.FullName, $rendered, $script:WorkmodeUtf8NoBom) }
+    foreach ($m in [regex]::Matches($rendered, '\{\{[A-Z0-9_]+\}\}')) {
+      if ($unresolved -notcontains $m.Value) { $unresolved += $m.Value }
+    }
+  }
+  return $unresolved
 }
 
 function Write-Utf8File {
@@ -107,7 +132,9 @@ function New-PlaceholderMap {
     [string]$PythonExe,
     [string]$McpServer,
     [string]$BotHome,
-    [string]$EnginePort
+    [string]$EnginePort,
+    [string]$Workbench = "",
+    [string]$ReaHome = ""
   )
   $m = [ordered]@{
     "{{TOOLKIT}}"     = $Toolkit
@@ -116,6 +143,8 @@ function New-PlaceholderMap {
     "{{MCP_SERVER}}"  = $McpServer
     "{{ENGINE_PORT}}" = $EnginePort
     "{{BOT_HOME}}"    = $BotHome
+    "{{WORKBENCH}}"   = $Workbench
+    "{{REA_HOME}}"    = $ReaHome
   }
   return ,$m
 }

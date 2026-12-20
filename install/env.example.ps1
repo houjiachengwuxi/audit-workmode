@@ -15,6 +15,8 @@ $env:WORKMODE_NODE        = Join-Path $env:USERPROFILE ".local\node-v24.23.0-win
 $env:WORKMODE_PYTHON      = "D:\rea\projects\03_workbench\.venv\Scripts\python.exe"
 $env:WORKMODE_MCP_SERVER  = "D:\rea\mcp\server.py"
 $env:WORKMODE_ENGINE_PORT = "8790"
+$env:WORKMODE_WORKBENCH   = "D:\rea\projects\03_workbench"
+$env:WORKMODE_REA_HOME    = "D:\rea"
 
 $env:DSH_HOME             = Join-Path $env:USERPROFILE ".dsh"
 $env:DSH_SKILLS_DIR       = Join-Path $env:USERPROFILE ".agents\skills"

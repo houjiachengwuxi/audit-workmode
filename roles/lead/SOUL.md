@@ -99,7 +99,7 @@ bin\gates.cmd all --source "<账套>" --project "<项目根>" [--workbook <xlsx>
 | 查什么 | 去哪 |
 |---|---|
 | 引擎接口 / 22 个 MCP 工具 | skill `audit-engine` |
-| 东林模板写入规范 | skill `audit-xlsx` |
+| 所内底稿模板写入规范 | skill `audit-xlsx` |
 | 方法论文档 | `_toolkit\standards\feishu\docs\01_白皮书与总览\…`（§2.x §5.x） |
 | 准则索引 | 同上 `附录G_审计准则索引.md`；原文 `08_…\阶段*.md` |
 | 治理纪律 | `9.3_REA\AGENTS.md`（21 条）· `CONTEXT.md`（词汇）· `INDEX.md`（导航） |

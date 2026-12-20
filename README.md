@@ -23,9 +23,9 @@ audit-workmode/
 │   ├── docs/SOUL.md            #   文档处理
 │   ├── preparer/SOUL.md        #   底稿编制人
 │   └── reviewer/SOUL.md        #   总审
-├── skills/                     # 审计技能（每个 <id>/SKILL.md）
-│   ├── README.md               #   导入规则 + 脱敏 checklist
-│   └── manifest.json           #   27 个技能登记（当前 pending-import，正文未入仓，见 skills/README.md）
+├── skills/                     # 审计技能（每个 <id>/SKILL.md），27 个已脱敏入仓
+│   ├── README.md               #   脱敏记录 + 新增/修改技能自查清单
+│   └── manifest.json           #   27 个技能登记（status 全部 ready）+ 默认归属角色
 ├── toolkit/                    # _toolkit 的可移植发布落点
 │   ├── README.md               #   发布条件 / 永不入库清单 / 编码坑
 │   └── bin/*.cmd.tmpl          #   12 个启动器模板（占位符版）
@@ -75,20 +75,22 @@ audit-workmode/
 |---|---|---|---|
 | `{{TOOLKIT}}` | 本机 `_toolkit` 绝对路径 | `WORKMODE_TOOLKIT`；未设则默认取仓库同级 `..\_toolkit`（存在时） | 若仍为空/不存在 → 脚本直接报错退出 |
 | `{{NODE}}` | `node.exe` 绝对路径 | `WORKMODE_NODE`；未设则取 PATH 里的 `node` | 跳过需要 node 的启动器 |
-| `{{PYTHON}}` | 工作台 venv 的 `python.exe` | `WORKMODE_PYTHON`（无默认） | 跳过需要 Python 的启动器 |
+| `{{PYTHON}}` | 工作台 venv 的 `python.exe` | `WORKMODE_PYTHON`（无默认） | 跳过需要 Python 的启动器；技能文档里保留原样并告警 |
 | `{{MCP_SERVER}}` | MCP `server.py` 绝对路径 | `WORKMODE_MCP_SERVER`（无默认） | 跳过 MCP 启动器与 MCP 配置 |
 | `{{ENGINE_PORT}}` | 引擎端口（默认 `8790`） | `WORKMODE_ENGINE_PORT` | 用默认值 |
-| `{{BOT_HOME}}` | 目标 bot 家目录 | 安装脚本计算 | 仅用于 `mcp/rea-workbench.template.json` |
+| `{{BOT_HOME}}` | 目标 bot 家目录（DSH 安装时为 `DSH_SKILLS_DIR` 的上级，若该目录叫 `skills`） | 安装脚本计算 | 仅用于 `mcp/rea-workbench.template.json` 与技能文档 |
+| `{{WORKBENCH}}` | 工作台工程目录绝对路径 | `WORKMODE_WORKBENCH`（无默认） | 仅用于技能文档；缺值保留原样并告警 |
+| `{{REA_HOME}}` | 工作区根目录绝对路径 | `WORKMODE_REA_HOME`（无默认） | 仅用于技能文档；缺值保留原样并告警 |
 
 约定：安装用占位符是 `{{UPPER_SNAKE}}`；给人填的模板槽位用 `<说明>`，两套不要混用。
 
-已知机器相关点：`roles/*/SOUL.md` 里原本写死 `E:\5_auditpine\_toolkit` 的位置——三份角色的 frontmatter `engine_toolkit` 与正文 worker 包装器路径（`orca-worker.cmd` 说明里的 `node "E:\...\orca-worker-start.mjs"`），以及 `docs` 现行版的 `ocr.cmd` 与 worker 包装器路径——已统一写成 `{{TOOLKIT}}`，安装时渲染回真实路径；正文里的 `_toolkit\...` 都是相对表述，无需渲染。
+已知机器相关点：`roles/*/SOUL.md`、`toolkit/bin/*.cmd.tmpl`、`mcp/rea-workbench.template.json` 以及 `skills/` 下的文档/脚本里原本写死的本机路径（`E:\...\_toolkit`、`D:\...`、`C:\Users\<user>\...` 等）都已统一写成占位符；安装时渲染回真实路径，**仓库里没有真实机器路径**。技能文档里的占位符若因对应环境变量没设而未解析，安装输出会打印 `! skills\<id>: unresolved placeholders ...` 并计入 `placeholder_warnings`。
 
 ---
 
 ## 4. 安装脚本（草案，先 `-Check`）
 
-> **状态**：两个脚本是 0.1.0 草案。**尚未对真实的 Orca bot / DSH 执行过**；只用合成的临时目录验证过 `-Check` 与完整写入路径（技能安装分支在临时副本里验证）。正式跑之前先看 `-Check` 的计划输出，并保留好备份。
+> **状态**：两个脚本已用合成临时目录验证过 `-Check` 与完整写入路径；0.2.0 起对 4 个真实 Orca bot 执行安装（结果见 `workmode-installed.json`）。正式跑之前仍建议先看 `-Check` 的计划输出，并保留好备份（脚本自动留 `.bak-<时间戳>`）。
 
 准备本机环境（每个新终端一次，或写进你的 PowerShell profile）：
 
@@ -111,12 +113,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\orca.ps1            
 | 步骤 | 目标 | 行为 | 已有文件 |
 |---|---|---|---|
 | 1 | `<bot home>\SOUL.md` | 渲染 `roles\<role>\SOUL.md` | 内容不同则先备份为 `SOUL.md.bak-<时间戳>` 再写 |
-| 2 | `<bot home>\skills\<id>\` | 仅同步**仓库里存在 `SKILL.md`** 的技能；未入仓的列为 `pending` | 整个技能夹删除后重拷（安全删除 junction 本身，不跟进目标） |
+| 2 | `<bot home>\skills\<id>\` | 同步 `install\workmode.json` 里该角色归属的技能（27 个已全部入仓）；**复制时渲染技能文本里的占位符**；未解析占位符告警 | 整个技能夹删除后重拷（安全删除 junction 本身，不跟进目标） |
 | 3 | `<bot home>\.agents\skills`、`.claude\skills` | 每个文件夹一个整目录 junction → `..\skills`（沿用 `deploy-bots.ps1` 验证过的布局） | 已是指向同处的 junction 则跳过 |
 | 4 | `<bot home>\bin\<name>.cmd` | 从 `toolkit\bin\*.cmd.tmpl` 渲染；缺占位符值的启动器跳过并提示 | 内容相同不重写；`.cmd` 用 ANSI（936/GBK）写 |
 | 5 | `<bot home>\.orca\bot-tools.json` | **合并** `rea-workbench` 这一个 server，保留其它 server；变更前备份 `bot-tools.json.bak-<时间戳>` | 只在 `mcp-workbench.cmd` 可生成（有 python + MCP server）时做 |
 
-另外写 `<bot home>\.orca\workmode-installed.json`：记录本次安装的 `workmode_version`、`workmode_commit`、时间、已装/待导入技能、启动器清单。  
+另外写 `<bot home>\.orca\workmode-installed.json`：记录本次安装的 `workmode_version`、`workmode_commit`、时间、已装技能、启动器清单、MCP 是否更新。  
 **不碰**：`MEMORY.md`、`memory\`、`AGENTS.md`、`CLAUDE.md`、`bot.json`、Orca 自己的会话与设置；也不会替你创建 bot（bot 家目录不存在时跳过并提示）。
 
 ### 4.2 DSH：`install\dsh.ps1`
@@ -131,7 +133,7 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 | 目标 | 行为 |
 |---|---|
 | `<DSH_HOME>\workmode\roles\<role>\SOUL.md` | 渲染角色提示词供 preset / 自定义 agent 引用（旧文件备份 `*.bak-<时间戳>`） |
-| `<DSH_SKILLS_DIR>\<id>\`（默认 `%USERPROFILE%\.agents\skills`） | 同步仓库里已有的技能；已存在的普通目录先备份到 `<DSH_HOME>\workmode\backup-<时间戳>\skills\`；**遇到已有 junction/symlink 直接跳过**，不冒险跟随 |
+| `<DSH_SKILLS_DIR>\<id>\`（默认 `%USERPROFILE%\.agents\skills`） | 同步该目录下已入仓的技能（复制时渲染占位符）；已存在的普通目录先备份到 `<DSH_HOME>\workmode\backup-<时间戳>\skills\`；**遇到已有 junction/symlink 直接跳过**，不冒险跟随 |
 | `<DSH_HOME>\workmode\INSTALLED.json` | 安装记录 |
 
 **刻意不做**（留待确认后再补）：
@@ -153,32 +155,33 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 | `WORKMODE_PYTHON` | 无 | 工作台 venv 的 python.exe |
 | `WORKMODE_MCP_SERVER` | 无 | MCP `server.py` |
 | `WORKMODE_ENGINE_PORT` | `8790` | 引擎端口 |
+| `WORKMODE_WORKBENCH` | 无 | 工作台工程目录（渲染 `{{WORKBENCH}}`） |
+| `WORKMODE_REA_HOME` | 无 | 工作区根目录（渲染 `{{REA_HOME}}`） |
 
 换机器 = 只改 `env.local.ps1`（和必要时的 `targets.local.json`），不改脚本、不改模板。
 
 ---
 
-## 5. 当前状态（0.1.0）
+## 5. 当前状态（0.2.0）
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| 四个角色提示词 | ✅ 已入仓 | 取自四个 bot 家目录 2026-12-20 现行 `SOUL.md`（非 `_toolkit\bots` 的 12-12 旧副本）；机器路径改 `{{TOOLKIT}}`，渲染回原文逐字节一致 |
-| 技能（27 个） | ⏳ 已登记、未导入 | 正文含客户名/本机路径；按 `skills/README.md` 脱敏后再进仓库 |
+| 四个角色提示词 | ✅ 已入仓 | 取自四个 bot 家目录 2026-12-20 现行 `SOUL.md`；机器路径改 `{{TOOLKIT}}`，本所模板名改 `所内底稿模板`（3 处）；其余同现行版 |
+| 技能（27 个） | ✅ 已脱敏入仓 | 27 个目录 / 248 个文件，`manifest.json` 全部 `ready`；删 5 个含客户内容的文件、去重 2 份旧文档；公司名/客户数据/个人信息/私有链接/本机路径全部清除或改占位，详见 `skills\README.md` |
 | 启动器模板 12 个 | ✅ 已入仓 | `toolkit\bin\*.cmd.tmpl` |
 | MCP 模板 | ✅ 已入仓 | `mcp\rea-workbench.template.json` |
 | 任务 / 验收 / 复核 / 版本记录模板 | ✅ 已入仓 | `tasks\` |
 | 记忆规则与模板 | ✅ 已入仓 | `memory\`（无客户数据） |
-| 安装脚本 | 🟡 草案，已用合成目录测试 | 尚未对真实 bot 执行 |
+| 安装脚本 | ✅ 已对真实 bot 执行（0.2.0 起） | 安装脚本已扩展：技能复制时渲染 `{{占位符}}` |
 | 工具代码本体（tools/spine/standards） | ⏳ 未发布 | 仍在 `_toolkit` 开发；发布条件见 `toolkit/README.md` |
-| 远端私有仓库 | ⏳ 未建 | `git remote add origin <私有仓库URL>` 后 `git push -u origin main --tags` |
+| 远端私有仓库 | ⏳ 未建 | 只在本机；`git remote add origin <私有仓库URL>` 后 `git push -u origin --tags` |
 
 下一步待办（建议顺序）：
 
-1. 建私有远端并首次推送（推前确认仓库是 Private、看一眼 `git log --stat`）。
-2. `-Check` 后对 4 个 bot 逐个正式安装（先 `-Roles lead` 试一个，确认没问题再其余）。
-3. 按 `skills/README.md` 脱敏导入技能（一次一两个，`manifest.json` 改 `ready`）。
-4. 单独立项发布 `toolkit\tools`（先参数化、自检、脱敏）。
-5. 确认 DSH 的 MCP 注册格式后补 `dsh.ps1`。
+1. 决定远端：个人 GitHub 私有仓库 / 本机或移动硬盘裸仓库 / 所内自建 Git 服务（见 §7 推送说明）。推前确认仓库是 Private、看一眼 `git log --stat`。
+2. 新项目开工时写 `workmode-record.json`（见 §6）；已开的项目补记。
+3. 单独立项发布 `toolkit\tools`（先参数化、自检、脱敏）。
+4. 确认 DSH 的 MCP 注册格式后补 `dsh.ps1`；如要在 DSH 全局技能目录也装一份技能，跑 `dsh.ps1 -Check` 确认后正式执行。
 
 ---
 
@@ -223,7 +226,7 @@ git push origin --tags
 |---|---|
 | 同事怎么上手 | `docs/onboarding.md` |
 | 什么能记、什么不能记、保留多久 | `memory/policy.md` |
-| 技能为什么还没进仓库、怎么脱敏导入 | `skills/README.md` |
+| 技能怎么脱敏导入、改技能自查清单 | `skills/README.md` |
 | 启动器模板 / 工具链发布条件 | `toolkit/README.md` |
 | MCP 模板与合并规则 | `mcp/README.md` |
 | 派单 / 验收 / 复核怎么用 | `tasks/README.md`、`tasks/acceptance-criteria.md`、`tasks/review-checklist.md` |

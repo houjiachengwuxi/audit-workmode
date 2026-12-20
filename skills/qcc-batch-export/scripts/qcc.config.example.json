@@ -1,0 +1,11 @@
+{
+  "spaceId": null,
+  "namesFile": "<企业名单 json 或 txt 的本地路径>",
+  "namesKey": "companies",
+  "downloadDir": "<浏览器默认下载目录，例如 %USERPROFILE%\\Downloads>",
+  "fileMatch": "【企查查】批量查询",
+  "downloadedSince": null,
+  "outDir": "<输出目录，例如 <项目根>\\4_项目承做\\9_资料交接与客户配合>",
+  "spaceName": "企查查批量查询-项目代号",
+  "_note": "复制为 qcc.config.json 后填。spaceId 由 01 脚本写入；后续脚本读取复用。namesFile 为 {companies:[...]} 或一行一个的 .txt。"
+}

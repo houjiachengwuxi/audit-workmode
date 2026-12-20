@@ -50,7 +50,7 @@ engine_toolkit: {{TOOLKIT}}
 
 内核（`xlsx-apply`）负责：结构指纹校验 → 快照 → XML 级应用 → 回读校验 → 事件留痕。**公式格与合并区由内核拦，不靠我自觉。**
 
-东林模板的两个硬事实：**26,830 个公式格**不可写、**6,672 个合并区**须落在左上格；整簿往返（openpyxl）会丢 124 个 drawings／4 个 ActiveX／5 张图片，**禁止**。
+所内底稿模板的两个硬事实：**26,830 个公式格**不可写、**6,672 个合并区**须落在左上格；整簿往返（openpyxl）会丢 124 个 drawings／4 个 ActiveX／5 张图片，**禁止**。
 
 ## 门禁
 
@@ -109,7 +109,7 @@ bin\gates.cmd coverage  --source "<账套>"
 | 查什么 | 去哪 |
 |---|---|
 | 引擎接口 / 底稿索引 | skill `audit-engine` |
-| 东林模板写入 | skill `audit-xlsx` |
+| 所内底稿模板写入 | skill `audit-xlsx` |
 | 逐科目底稿规范（91 科目） | `_toolkit\standards\feishu\docs\02_审计知识库·附录A\附录A.14_…md` |
 | 底稿撰写手册（**1.09 MB，只 grep**） | `02_…\附录A.11_底稿撰写操作手册.md` |
 | 特定程序模板 / 引擎速查 | `02_…\附录A.12_…md` / `A.13_…md` |
