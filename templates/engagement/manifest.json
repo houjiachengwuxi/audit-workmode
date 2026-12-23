@@ -488,7 +488,7 @@
       "entity": "无锡东林会计师事务所有限公司",
       "file": "special-audit-reference.docx",
       "status": "reference",
-      "version": "1.0",
+      "version": "1.1",
       "source": "同类项目已用专项审计约定书先例（清洗参数化；非正式通用模板，须负责人复核）",
       "output_prefix": "待复核-业务约定书_专项审计",
       "fields": [
@@ -544,7 +544,7 @@
           "default": "叁份"
         }
       ],
-      "sha256": "c847567c8f25dd0399aabf940d9af74bdcd4171783545a23501f88bd73f45ba9"
+      "sha256": "19b39dbf9b89602c38dc9c9fef09e84ac07f5b215fba1ba339bbd7ab922ade82"
     }
   ]
 }
