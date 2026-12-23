@@ -3,32 +3,323 @@
   "updated_at": "2026-12-20",
   "note": "27 个技能已于 0.2.0 全部脱敏导入本仓库（skills/<id>/SKILL.md）。roles 为默认归属（与 install/workmode.json 对应，空数组=暂未分派、按需使用）。",
   "skills": [
-    { "id": "ab-audit", "origin": "_toolkit/skills/ab-audit", "status": "ready", "roles": ["docs"] },
-    { "id": "audit-conventions", "origin": "_toolkit/skills/audit-conventions", "status": "ready", "roles": [] },
-    { "id": "audit-dispatch", "origin": "_toolkit/skills/audit-dispatch", "status": "ready", "roles": ["lead", "preparer"] },
-    { "id": "audit-engine", "origin": "_toolkit/skills/audit-engine", "status": "ready", "roles": ["lead", "docs", "preparer", "reviewer"] },
-    { "id": "audit-review", "origin": "_toolkit/skills/audit-review", "status": "ready", "roles": ["reviewer"] },
-    { "id": "audit-standards", "origin": "_toolkit/skills/audit-standards", "status": "ready", "roles": ["lead", "docs", "preparer", "reviewer"] },
-    { "id": "audit-support", "origin": "_toolkit/skills/audit-support", "status": "ready", "roles": ["preparer"] },
-    { "id": "audit-xlsx", "origin": "_toolkit/skills/audit-xlsx", "status": "ready", "roles": ["lead", "preparer", "reviewer"] },
-    { "id": "auditpine-standards", "origin": "_toolkit/skills/auditpine-standards", "status": "ready", "roles": ["lead", "docs"] },
-    { "id": "auditpine-workflow", "origin": "_toolkit/skills/auditpine-workflow", "status": "ready", "roles": ["lead"] },
-    { "id": "bank-statement-reconciliation", "origin": "_toolkit/skills/bank-statement-reconciliation", "status": "ready", "roles": ["docs"] },
-    { "id": "chen-yiwei-perspective", "origin": "_toolkit/skills/chen-yiwei-perspective", "status": "ready", "roles": ["preparer", "reviewer"] },
-    { "id": "de-ai-writing", "origin": "_toolkit/skills/de-ai-writing", "status": "ready", "roles": ["lead", "docs", "preparer", "reviewer"] },
-    { "id": "debt-trend-analysis", "origin": "_toolkit/skills/debt-trend-analysis", "status": "ready", "roles": ["preparer"] },
-    { "id": "doc-pipeline", "origin": "_toolkit/skills/doc-pipeline", "status": "ready", "roles": ["docs"] },
-    { "id": "financial-statements", "origin": "_toolkit/skills/financial-statements", "status": "ready", "roles": ["preparer"] },
-    { "id": "grill-me", "origin": "_toolkit/skills/grill-me", "status": "ready", "roles": ["lead"] },
-    { "id": "internal-audit-data-scientist", "origin": "_toolkit/skills/internal-audit-data-scientist", "status": "ready", "roles": ["docs", "preparer"] },
-    { "id": "invoice-recognize", "origin": "_toolkit/skills/invoice-recognize", "status": "ready", "roles": ["docs"] },
-    { "id": "multi-reviewer-patterns", "origin": "_toolkit/skills/multi-reviewer-patterns", "status": "ready", "roles": ["reviewer"] },
-    { "id": "qcc-batch-export", "origin": "_toolkit/skills/qcc-batch-export", "status": "ready", "roles": [] },
-    { "id": "report-review", "origin": "_toolkit/skills/report-review", "status": "ready", "roles": ["reviewer"] },
-    { "id": "task-coordination-strategies", "origin": "_toolkit/skills/task-coordination-strategies", "status": "ready", "roles": ["lead"] },
-    { "id": "team-composition-patterns", "origin": "_toolkit/skills/team-composition-patterns", "status": "ready", "roles": ["lead"] },
-    { "id": "three-statement-model", "origin": "_toolkit/skills/three-statement-model", "status": "ready", "roles": ["preparer"] },
-    { "id": "workbook-a4-report", "origin": "_toolkit/skills/workbook-a4-report", "status": "ready", "roles": [] },
-    { "id": "xlsx", "origin": "_toolkit/skills/xlsx", "status": "ready", "roles": ["preparer"] }
+    {
+      "id": "audit-letters",
+      "origin": "local",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "preparer"
+      ]
+    },
+    {
+      "id": "ab-audit",
+      "origin": "_toolkit/skills/ab-audit",
+      "status": "ready",
+      "roles": [
+        "docs",
+        "preparer"
+      ]
+    },
+    {
+      "id": "audit-conventions",
+      "origin": "_toolkit/skills/audit-conventions",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "audit-dispatch",
+      "origin": "_toolkit/skills/audit-dispatch",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer",
+        "reviewer",
+        "planner",
+        "delivery"
+      ]
+    },
+    {
+      "id": "audit-engine",
+      "origin": "_toolkit/skills/audit-engine",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer",
+        "reviewer",
+        "planner"
+      ]
+    },
+    {
+      "id": "audit-review",
+      "origin": "_toolkit/skills/audit-review",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "audit-standards",
+      "origin": "_toolkit/skills/audit-standards",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer",
+        "reviewer",
+        "planner"
+      ]
+    },
+    {
+      "id": "audit-support",
+      "origin": "_toolkit/skills/audit-support",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "preparer",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "audit-xlsx",
+      "origin": "_toolkit/skills/audit-xlsx",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer",
+        "reviewer",
+        "delivery"
+      ]
+    },
+    {
+      "id": "auditpine-standards",
+      "origin": "_toolkit/skills/auditpine-standards",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer"
+      ]
+    },
+    {
+      "id": "auditpine-workflow",
+      "origin": "_toolkit/skills/auditpine-workflow",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer"
+      ]
+    },
+    {
+      "id": "bank-statement-reconciliation",
+      "origin": "_toolkit/skills/bank-statement-reconciliation",
+      "status": "ready",
+      "roles": [
+        "docs",
+        "preparer"
+      ]
+    },
+    {
+      "id": "chen-yiwei-perspective",
+      "origin": "_toolkit/skills/chen-yiwei-perspective",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "preparer",
+        "reviewer",
+        "planner"
+      ]
+    },
+    {
+      "id": "de-ai-writing",
+      "origin": "_toolkit/skills/de-ai-writing",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "debt-trend-analysis",
+      "origin": "_toolkit/skills/debt-trend-analysis",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "preparer"
+      ]
+    },
+    {
+      "id": "doc-pipeline",
+      "origin": "_toolkit/skills/doc-pipeline",
+      "status": "ready",
+      "roles": [
+        "docs",
+        "preparer"
+      ]
+    },
+    {
+      "id": "financial-statements",
+      "origin": "_toolkit/skills/financial-statements",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "preparer",
+        "reviewer",
+        "planner"
+      ]
+    },
+    {
+      "id": "grill-me",
+      "origin": "_toolkit/skills/grill-me",
+      "status": "ready",
+      "roles": [
+        "lead"
+      ]
+    },
+    {
+      "id": "internal-audit-data-scientist",
+      "origin": "_toolkit/skills/internal-audit-data-scientist",
+      "status": "ready",
+      "roles": [
+        "docs",
+        "preparer"
+      ]
+    },
+    {
+      "id": "invoice-recognize",
+      "origin": "_toolkit/skills/invoice-recognize",
+      "status": "ready",
+      "roles": [
+        "docs"
+      ]
+    },
+    {
+      "id": "multi-reviewer-patterns",
+      "origin": "_toolkit/skills/multi-reviewer-patterns",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "qcc-batch-export",
+      "origin": "_toolkit/skills/qcc-batch-export",
+      "status": "ready",
+      "roles": [
+        "docs",
+        "preparer"
+      ]
+    },
+    {
+      "id": "report-review",
+      "origin": "_toolkit/skills/report-review",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "reviewer",
+        "planner"
+      ]
+    },
+    {
+      "id": "task-coordination-strategies",
+      "origin": "_toolkit/skills/task-coordination-strategies",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "team-composition-patterns",
+      "origin": "_toolkit/skills/team-composition-patterns",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "three-statement-model",
+      "origin": "_toolkit/skills/three-statement-model",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "preparer",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "workbook-a4-report",
+      "origin": "_toolkit/skills/workbook-a4-report",
+      "status": "ready",
+      "roles": [
+        "preparer",
+        "delivery"
+      ]
+    },
+    {
+      "id": "xlsx",
+      "origin": "_toolkit/skills/xlsx",
+      "status": "ready",
+      "roles": [
+        "lead",
+        "docs",
+        "preparer",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "audit-fingerprints",
+      "origin": "orca",
+      "status": "ready",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "id": "docx",
+      "origin": "orca",
+      "status": "ready",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "id": "pdf",
+      "origin": "orca",
+      "status": "ready",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "id": "pptx",
+      "origin": "orca",
+      "status": "ready",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "id": "skill-creator",
+      "origin": "orca",
+      "status": "ready",
+      "roles": [
+        "reviewer"
+      ]
+    }
   ]
 }

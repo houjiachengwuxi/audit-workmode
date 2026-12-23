@@ -81,3 +81,9 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Private deployment and temporary transport helpers
+*.local.py
+*.local.mjs
+.orca/
+*.jsonl

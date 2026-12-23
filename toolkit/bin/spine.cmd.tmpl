@@ -1,4 +1,5 @@
 @echo off
 set PYTHONIOENCODING=utf-8
-"{{NODE}}" "{{TOOLKIT}}\spine.mjs" %*
+set "WORKMODE_TOOLKIT={{TOOLKIT}}"
+"{{NODE}}" "{{REPO}}\toolkit\spine.mjs" %*
 exit /b %ERRORLEVEL%

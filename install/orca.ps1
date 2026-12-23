@@ -156,6 +156,13 @@ foreach ($role in $selected) {
     $total.warnings++
     continue
   }
+  if ($role -in @('planner','delivery')) {
+    $identityPath = Join-Path $botHome "bot.json"
+    if (!(Test-Path -LiteralPath $identityPath) -or
+        (Get-Prop (Read-JsonFile $identityPath) "name") -ne $roleTitle) {
+      throw "Bot identity does not match role $role, check targets.local.json"
+    }
+  }
   $total.bots++
 
   $map = New-PlaceholderMap -Toolkit $Toolkit -NodeExe $NodeExe -PythonExe $PythonExe `
@@ -166,7 +173,16 @@ foreach ($role in $selected) {
   $soulRel = [string](Get-Prop $roleDef "soul")
   $soulSrc = Join-Path $Root ($soulRel -replace "/", "\")
   if (-not (Test-Path -LiteralPath $soulSrc)) { throw "missing role prompt: $soulSrc" }
-  $soulText = Resolve-Placeholders (Read-TextFile $soulSrc) $map
+  $map["{{REPO}}"] = $Root
+  $soulText = Read-TextFile $soulSrc
+  $soulText = Resolve-Placeholders ($soulText.TrimEnd() + "`n`n" + (Read-TextFile (Join-Path $Root "roles\spec11.md"))) $map
+  $localNav = Get-Prop $targetsDoc "navigation"
+  if ($null -ne $localNav) {
+    $page = [string](Get-Prop $localNav $role)
+    if ($page -match '^https://[A-Za-z0-9-]+\.feishu\.cn/wiki/[A-Za-z0-9]+$') {
+      $soulText = $soulText.TrimEnd() + "`n`nWiki " + $page + "`n"
+    }
+  }
   $soulDst  = Join-Path $botHome "SOUL.md"
   if (Test-FileText $soulDst $soulText $script:WorkmodeUtf8NoBom) {
     Write-Host "  = SOUL.md unchanged"

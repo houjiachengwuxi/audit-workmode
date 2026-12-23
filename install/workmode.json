@@ -6,63 +6,147 @@
       "title": "财务报表审计的负责人",
       "soul": "roles/lead/SOUL.md",
       "skills": [
+        "audit-conventions",
         "audit-dispatch",
         "audit-engine",
-        "audit-xlsx",
+        "audit-letters",
+        "audit-review",
         "audit-standards",
-        "auditpine-workflow",
+        "audit-support",
+        "audit-xlsx",
         "auditpine-standards",
+        "auditpine-workflow",
+        "chen-yiwei-perspective",
         "de-ai-writing",
-        "team-composition-patterns",
+        "debt-trend-analysis",
+        "financial-statements",
+        "grill-me",
+        "multi-reviewer-patterns",
+        "report-review",
         "task-coordination-strategies",
-        "grill-me"
+        "team-composition-patterns",
+        "three-statement-model",
+        "xlsx"
+      ],
+      "agent": "dsh",
+      "mcp_servers": [
+        "rea-workbench"
       ]
     },
     "docs": {
       "title": "文档处理",
       "soul": "roles/docs/SOUL.md",
       "skills": [
-        "doc-pipeline",
+        "ab-audit",
+        "audit-conventions",
+        "audit-dispatch",
         "audit-engine",
         "audit-standards",
+        "audit-xlsx",
         "auditpine-standards",
-        "internal-audit-data-scientist",
-        "ab-audit",
-        "de-ai-writing",
+        "auditpine-workflow",
         "bank-statement-reconciliation",
-        "invoice-recognize"
+        "de-ai-writing",
+        "doc-pipeline",
+        "internal-audit-data-scientist",
+        "invoice-recognize",
+        "qcc-batch-export",
+        "xlsx"
+      ],
+      "agent": "dsh",
+      "mcp_servers": [
+        "rea-workbench"
       ]
     },
     "preparer": {
       "title": "底稿编制人",
       "soul": "roles/preparer/SOUL.md",
       "skills": [
+        "ab-audit",
+        "audit-conventions",
         "audit-dispatch",
         "audit-engine",
-        "audit-xlsx",
-        "xlsx",
+        "audit-letters",
         "audit-standards",
-        "de-ai-writing",
-        "internal-audit-data-scientist",
         "audit-support",
-        "financial-statements",
-        "three-statement-model",
+        "audit-xlsx",
+        "auditpine-standards",
+        "auditpine-workflow",
+        "bank-statement-reconciliation",
         "chen-yiwei-perspective",
-        "debt-trend-analysis"
+        "de-ai-writing",
+        "debt-trend-analysis",
+        "doc-pipeline",
+        "financial-statements",
+        "internal-audit-data-scientist",
+        "qcc-batch-export",
+        "three-statement-model",
+        "workbook-a4-report",
+        "xlsx"
+      ],
+      "agent": "dsh",
+      "mcp_servers": [
+        "rea-workbench"
       ]
     },
     "reviewer": {
       "title": "总审",
       "soul": "roles/reviewer/SOUL.md",
       "skills": [
+        "audit-conventions",
+        "audit-dispatch",
         "audit-engine",
+        "audit-fingerprints",
         "audit-review",
         "audit-standards",
+        "audit-support",
         "audit-xlsx",
+        "chen-yiwei-perspective",
         "de-ai-writing",
+        "docx",
+        "financial-statements",
         "multi-reviewer-patterns",
+        "pdf",
+        "pptx",
         "report-review",
-        "chen-yiwei-perspective"
+        "skill-creator",
+        "task-coordination-strategies",
+        "team-composition-patterns",
+        "three-statement-model",
+        "xlsx"
+      ],
+      "agent": "dsh",
+      "mcp_servers": [
+        "rea-workbench"
+      ]
+    },
+    "planner": {
+      "title": "计划与风险分析",
+      "soul": "roles/planner/SOUL.md",
+      "skills": [
+        "audit-dispatch",
+        "audit-engine",
+        "audit-standards",
+        "chen-yiwei-perspective",
+        "financial-statements",
+        "report-review"
+      ],
+      "agent": "dsh",
+      "mcp_servers": [
+        "rea-workbench"
+      ]
+    },
+    "delivery": {
+      "title": "底稿排版与交付",
+      "soul": "roles/delivery/SOUL.md",
+      "skills": [
+        "audit-dispatch",
+        "audit-xlsx",
+        "workbook-a4-report"
+      ],
+      "agent": "dsh",
+      "mcp_servers": [
+        "rea-workbench"
       ]
     }
   }

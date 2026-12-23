@@ -5,6 +5,8 @@
     "lead": "bot-2",
     "docs": "bot-3",
     "preparer": "bot-4",
-    "reviewer": "bot-5"
+    "reviewer": "bot-5",
+    "planner": "bot-6",
+    "delivery": "bot-7"
   }
 }
