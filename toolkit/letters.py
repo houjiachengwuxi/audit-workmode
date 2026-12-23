@@ -6,6 +6,7 @@ from datetime import date
 from decimal import Decimal
 import argparse,json,re,copy,tempfile,hashlib
 ROOT=Path(__file__).resolve().parents[1]/'clients/donglin/letters'
+if not (ROOT/'sources.json').exists():ROOT=Path(__file__).resolve().parents[1]/'templates/donglin/letters'
 KEYS='存款 借款 销户 委托贷款委托人 委托贷款借款人 对外担保 银行担保 银行承兑 已贴现 托收 信用证 外汇 托管 理财 其他 资金池'.split()
 def check(ok,msg):
     if not ok:raise ValueError(msg)
@@ -84,8 +85,9 @@ def bank(z,out,r,kind):
             b=xml(rel)
         out.writestr(item,b)
 def party(z,out,r):
-    t=E.fromstring(z.read('xl/worksheets/sheet2.xml'))
-    ss=[''.join(i.itertext()) for i in E.fromstring(z.read('xl/sharedStrings.xml'))]
+    portable='xl/worksheets/sheet2.xml' not in z.namelist()
+    t=E.fromstring(z.read('xl/worksheets/sheet1.xml' if portable else 'xl/worksheets/sheet2.xml'))
+    ss=[] if portable else [''.join(i.itertext()) for i in E.fromstring(z.read('xl/sharedStrings.xml'))]
     ns='{'+E.QName(t).namespace+'}'
     d=date.fromisoformat(r['截止日']);issued=date.fromisoformat(r['发函日'])
     check(issued>=d,'发函日早于截止日')
@@ -98,7 +100,8 @@ def party(z,out,r):
             a=c.get('r')
             if not re.fullmatch('[D-G][0-9]+',a) or int(a[1:])>27:row.remove(c);continue
             v=ss[int(c.findtext(ns+'v'))] if c.get('t')=='s' else None
-            if a=='D5':v=v.replace('2024年12月31日',d.strftime('%Y年%m月%d日'))
+            if portable and c.get('t')=='inlineStr':v=''.join(c.itertext())
+            if a=='D5':v=v.replace('〔截止日〕' if portable else '2024年12月31日',d.strftime('%Y年%m月%d日'))
             v=vals.pop(a,v)
             if v is None:continue
             for child in list(c):c.remove(child)
@@ -140,7 +143,7 @@ def generate(rows,dest,pdf=False):
             kind=['往来','格式一','格式二'].index(r['类型']);id=text(r['编号'])
             check(re.fullmatch(r'[\w-]{1,60}',id) and id.casefold() not in ids,'编号非法或重复')
             ids.add(id.casefold())
-            src=next(ROOT.glob('1.'+str(kind)+'_*/*.docx' if kind else '*.xlsm'))
+            src=next(ROOT.glob('1.'+str(kind)+'_*/*.docx' if kind else ('*.xlsx' if '往来询证函.xlsx' in hashes else '*.xlsm')))
             check(hashlib.sha256(src.read_bytes()).hexdigest()==hashes[src.relative_to(ROOT).as_posix()],'模板已变更')
             path=base/('待复核-'+id+('.docx' if kind else '.xlsx'))
             with ZipFile(src) as z,ZipFile(path,'x',compression=ZIP_DEFLATED) as out:

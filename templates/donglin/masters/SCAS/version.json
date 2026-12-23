@@ -1,0 +1,29 @@
+{
+  "policy": "SCAS",
+  "title": "小企业会计准则",
+  "file": "东林操作系统_小企业会计准则.xlsx",
+  "version": "1.1-blank1",
+  "hash": "f4ba34710dbd58f562e098353c709285764f4e5f9fbc6520b6716cddc3b38033",
+  "source": "271df9dd36bdc48628e3f1a2527465e51dc230b1ea109f4c79f112a54dd13be1",
+  "areas": {
+    "ZK3.1": "AD2:AI39",
+    "ZK3.2": "AA2:AD39",
+    "ZK3.3": "AA1:AD30"
+  },
+  "columns": [
+    "L",
+    "K"
+  ],
+  "changed": {
+    "workbook": "xl/workbook.xml",
+    "ZK3.2": "xl/worksheets/sheet10.xml",
+    "ZK3.3": "xl/worksheets/sheet11.xml",
+    "ZK3.5": "xl/worksheets/sheet13.xml",
+    "A7": "xl/worksheets/sheet148.xml",
+    "Z1": "xl/worksheets/sheet18.xml",
+    "Z9.1": "xl/worksheets/sheet28.xml",
+    "Z9.2": "xl/worksheets/sheet29.xml",
+    "B11": "xl/worksheets/sheet290.xml",
+    "ZK3.1": "xl/worksheets/sheet9.xml"
+  }
+}

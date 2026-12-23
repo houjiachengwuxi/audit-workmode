@@ -20,6 +20,7 @@ class Checks(unittest.TestCase):
     for c,key in [('CAS','B46'),('EAS','P46'),('SCAS','AE37')]:
         d=readbook(next(masters(c)),TABS)
         d['ZK3.1'][key]=Decimal('23.45')
+        d['ZK3.1'][dict(CAS='E46',EAS='S46',SCAS='AH37')[c]]=Decimal(0)
         d['B11'].update(D79=5,D76=5)
         d['试算平衡表']={};d['科目余额表']={'A2':'1001','C2':Decimal(1),'D2':Decimal(0),'E2':Decimal(2),'F2':Decimal(0),'G2':Decimal(4),'H2':Decimal(0)}
         r=calculate(c,d)

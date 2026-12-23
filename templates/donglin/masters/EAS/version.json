@@ -1,0 +1,29 @@
+{
+  "policy": "EAS",
+  "title": "企业会计制度",
+  "file": "东林操作系统_企业会计制度.xlsx",
+  "version": "1.0-blank1",
+  "hash": "2b5c8b0b7bde33958e2da368b49e4091d82c6192a74d173c6df39b0d4eae2d00",
+  "source": "271df9dd36bdc48628e3f1a2527465e51dc230b1ea109f4c79f112a54dd13be1",
+  "areas": {
+    "ZK3.1": "O2:T48",
+    "ZK3.2": "O2:Q42",
+    "ZK3.3": "O1:Q44"
+  },
+  "columns": [
+    "K",
+    "J"
+  ],
+  "changed": {
+    "workbook": "xl/workbook.xml",
+    "ZK3.2": "xl/worksheets/sheet10.xml",
+    "ZK3.3": "xl/worksheets/sheet11.xml",
+    "ZK3.5": "xl/worksheets/sheet13.xml",
+    "A7": "xl/worksheets/sheet148.xml",
+    "Z1": "xl/worksheets/sheet18.xml",
+    "Z9.1": "xl/worksheets/sheet28.xml",
+    "Z9.2": "xl/worksheets/sheet29.xml",
+    "B11": "xl/worksheets/sheet290.xml",
+    "ZK3.1": "xl/worksheets/sheet9.xml"
+  }
+}

@@ -10,6 +10,7 @@ from workpaper_check import manifest, compare
 import layout
 from policy_checks import POLICIES,scope,inspect_project
 ROOT=Path(__file__).resolve().parents[1]/'clients/donglin'
+if not (ROOT/'masters').exists():ROOT=Path(__file__).resolve().parents[1]/'templates/donglin'
 REC=ROOT/'record'
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def masters(policy=None):
@@ -24,6 +25,7 @@ def masters(policy=None):
         yield p
         yield aux
         return
+    if not (ROOT/'final').exists():raise ValueError('分发版须选择 CAS、EAS 或 SCAS')
     for item in items:
         p=ROOT/'final'/item['file']
         if digest(p)!=item['after']:raise ValueError('冻结母版已变更')
@@ -62,8 +64,9 @@ def patch(src,dst,aux,company,start,end,firm):
             v=c.findtext('{*}v') or ''
             return strings[int(v)] if c.get('t')=='s' else v
         ref={c.get('r'):val(c) for c in ET.fromstring(z.read(tabs['函证生成' if aux else 'Z0'])).iterfind('.//{*}c')}
-        names=set() if aux else {ref[k] for k in ['H1','H3','D11','F13']}
-        dates=set() if aux else {ref[k] for k in ['H2','H4','H13']}
+        names=set() if aux else {ref.get(k) for k in ['H1','H3','D11','F13']}
+        dates=set() if aux else {ref.get(k) for k in ['H2','H4','H13']}
+        names.discard(None);names.discard('');dates.discard(None);dates.discard('')
         manual={'Z0':dict.fromkeys('F7 B9 C11 D11 E11 H11 A13 B13 C13 F13 A15'.split()),
                 '首页':dict.fromkeys('F17 H21'.split()),
                 '函证生成':dict.fromkeys('J5 J6 J7 J8 J9 J10'.split())}

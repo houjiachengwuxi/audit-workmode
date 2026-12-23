@@ -38,6 +38,26 @@ def verify(root,complete=True):
     for n in BOOKS[:3 if complete else 2]:
         if not (w/DIRS[1]/n).is_file():raise ValueError('工作簿缺失 '+n)
     return w/DIRS[1]
+def render_dashboard(template,dest,sections):
+    from zipfile import ZipFile,ZIP_DEFLATED
+    from xml.etree import ElementTree as ET
+    ns='{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'
+    with ZipFile(template) as src,ZipFile(dest,'x',ZIP_DEFLATED) as dst:
+        for n in src.namelist():
+            b=src.read(n)
+            if n in sections:
+                sheet=ET.fromstring(b)
+                data=sheet.find(ns+'sheetData')
+                for row in list(data)[1:]:data.remove(row)
+                for j,values in enumerate(sections[n],2):
+                    row=ET.SubElement(data,ns+'row',r=str(j),ht='26',customHeight='1')
+                    for col,value in zip('AB',values):
+                        cell=ET.SubElement(row,ns+'c',r=col+str(j),t='inlineStr')
+                        if col=='A':cell.set('s','4')
+                        ET.SubElement(ET.SubElement(cell,ns+'is'),ns+'t').text=str(value)
+                b=ET.tostring(sheet,encoding='UTF-8',xml_declaration=True)
+            dst.writestr(n,b)
+
 def dashboard(root,initial=False):
     folder=verify(root,not initial)
     target=folder/BOOKS[2]
@@ -49,15 +69,11 @@ def dashboard(root,initial=False):
     links=[[d,'..\\'+d+'\\'] for d in DIRS]+[[n,n] for n in BOOKS[:2]]
     from collections import Counter
     data=dict(meta=[['项目',m['company']],['编号',m['project_id']],['期间',m['period']],['制度',m['policy']],['刷新',datetime.datetime.now().isoformat(timespec='seconds')],['数据来源','待办台账快照，详见待办、进度和文件导航']],links=links,tasks=tasks or [['待办','暂无登记，不代表完成']],counts=list(map(list,Counter(t['status'] for t in ledger['todos']).items())) or [['状态','暂无登记']])
-    node=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/node'
     from donglin import staging
+    template=Path(__file__).resolve().parents[1]/'templates/donglin/00_项目工作台.xlsx'
     with staging(folder.parent.parent.parent) as tmp:
         base=Path(tmp)
-        js=base/'dashboard.mjs'
-        entry=subprocess.check_output([node/'bin/node.exe','-e',"console.log(require.resolve('@oai/artifact-tool',{paths:[process.argv[1]]}))",node],encoding='utf8').strip()
-        js.write_text(Path(__file__).with_name(js.name).read_text('utf8').replace("'@oai/artifact-tool'",json.dumps(Path(entry).as_uri())),'utf8')
-        save(base/'in.json',data)
-        subprocess.run([node/'bin/node.exe',js,base/'in.json',base/'out.xlsx'],check=True)
+        render_dashboard(template,base/'out.xlsx',{f'xl/worksheets/sheet{i}.xml':data[key] for i,key in [(1,'meta'),(2,'tasks'),(4,'counts')]})
         os.replace(base/'out.xlsx',target)
 def locate(root):
     if (root/'初始化.json').is_file() and not (root/CO/'初始化.json').exists() and not (root/WORK/DIRS[1]/BOOKS[2]).exists():return root/'初始化.json',root
