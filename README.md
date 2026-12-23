@@ -24,19 +24,25 @@ audit-workmode/
 │   ├── lead/SOUL.md            #   财务报表审计的负责人
 │   ├── docs/SOUL.md            #   文档处理
 │   ├── preparer/SOUL.md        #   底稿编制人
-│   └── reviewer/SOUL.md        #   总审
-├── skills/                     # 审计技能（每个 <id>/SKILL.md），27 个已脱敏入仓
+│   ├── reviewer/SOUL.md        #   总审
+│   ├── planner/SOUL.md         #   计划与风险分析
+│   ├── delivery/SOUL.md        #   底稿排版与交付
+│   └── engagement/SOUL.md      #   项目承揽（业务约定书/报价函，2026-12-23 新增）
+├── skills/                     # 审计技能（每个 <id>/SKILL.md），34 个已脱敏入仓
 │   ├── README.md               #   脱敏记录 + 新增/修改技能自查清单
-│   └── manifest.json           #   27 个技能登记（status 全部 ready）+ 默认归属角色
+│   └── manifest.json           #   34 个技能登记（status 全部 ready）+ 默认归属角色
 ├── toolkit/                    # _toolkit 的可移植发布落点
 │   ├── README.md               #   发布条件 / 永不入库清单 / 编码坑
-│   └── bin/*.cmd.tmpl          #   12 个启动器模板（占位符版）
+│   ├── engagement.py           #   项目承揽：模板校验、字段校验、渲染、PDF、关键词分类
+│   ├── test_engagement.py      #   项目承揽虚构数据测试
+│   └── bin/*.cmd.tmpl          #   15 个启动器模板（占位符版）
 ├── mcp/
 │   ├── rea-workbench.template.json   # Orca .orca\bot-tools.json 形态的 MCP 配置模板
 │   └── README.md
 ├── tasks/                      # 母版：任务模板、验收标准、复核清单
 │   ├── dispatch-envelope.template.json   # 9 字段派单信封
 │   ├── unit.template.json                # 作业单元 unit
+│   ├── engagement-intake.template.json   # 项目承揽《委托信息确认单》模板
 │   ├── acceptance-criteria.md            # 门禁 / 通用验收 / 角色验收 / 必须停
 │   ├── review-checklist.md               # 一级复核 + 二三級/终审清单 + 一票否决
 │   ├── workmode-record.template.json     # 每个项目的“所用 workmode 版本”记录
@@ -46,6 +52,10 @@ audit-workmode/
 │   ├── MEMORY.template.md
 │   ├── README.md
 │   └── .gitignore              # 除上述文件外全部挡在 Git 外
+├── templates/                  # 空白模板（已脱敏、参数化）
+│   ├── README.md               # 空白模板快速部署
+│   ├── donglin/                # 东林底稿系统三套母版、空白模板与函证模板
+│   └── engagement/             # 项目承揽约定书/报价函参数化模板 + manifest（含 reference 先例稿）
 ├── install/
 │   ├── workmode.json           # 角色 → 提示词 → 默认技能集合
 │   ├── targets.example.json    # 角色 → Orca bot 目录映射示例（复制为 targets.local.json）
@@ -61,7 +71,8 @@ audit-workmode/
 ├── .githooks/
 │   └── pre-commit              # 调 install\preflight.ps1；启用：git config core.hooksPath .githooks
 ├── docs/
-│   └── onboarding.md           # 给非技术同事的一页上手说明
+│   ├── onboarding.md           # 给非技术同事的一页上手说明
+│   └── engagement.md           # 项目承揽 Bot（业务约定书/报价函）操作手册
 ├── .gitignore                  # 密钥 / 客户文件 / 本机配置兜底
 └── .gitattributes              # LF 入库，.cmd 成品 CRLF
 ```
@@ -191,7 +202,8 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 | 项 | 状态 | 说明 |
 |---|---|---|
 | 四个角色提示词 | ✅ 已入仓 | 取自四个 bot 家目录 2026-12-20 现行 `SOUL.md`；机器路径改 `{{TOOLKIT}}`，本所模板名改 `所内底稿模板`（3 处）；其余同现行版 |
-| 技能（27 个） | ✅ 已脱敏入仓 | 27 个目录 / 248 个文件，`manifest.json` 全部 `ready`；删 5 个含客户内容的文件、去重 2 份旧文档；公司名/客户数据/个人信息/私有链接/本机路径全部清除或改占位，详见 `skills\README.md` |
+| 角色提示词（7 个） | ✅ 已入仓 | 2026-12-23 新增 `engagement`（项目承揽，业务约定书/报价函） |
+| 技能（34 个） | ✅ 已脱敏入仓 | 27 个原有 + 2026-12-23 新增 `audit-engagement`；详见 `skills\README.md` |
 | 启动器模板 12 个 | ✅ 已入仓 | `toolkit\bin\*.cmd.tmpl` |
 | MCP 模板 | ✅ 已入仓 | `mcp\rea-workbench.template.json` |
 | 任务 / 验收 / 复核 / 版本记录模板 | ✅ 已入仓 | `tasks\` |
@@ -261,3 +273,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\update.ps1 -Check
 | 派单 / 验收 / 复核怎么用 | `tasks/README.md`、`tasks/acceptance-criteria.md`、`tasks/review-checklist.md` |
 | 每个角色干什么 | `roles/<role>/SOUL.md` |
 | 日常更新 / 发版 / 提交前自查 / 看谁没更新 | `install\update.ps1`、`release.ps1`、`preflight.ps1`、`status.ps1`（§4.4） |
+| 项目承揽 Bot（业务约定书/报价函）怎么用 | `docs/engagement.md`、`skills/audit-engagement/SKILL.md`、`templates/engagement/README.md` |

@@ -11,6 +11,15 @@
 
 ## [Unreleased]
 
+### Added
+- 新增 Orca 角色「项目承揽」：`roles/engagement/SOUL.md`、技能 `skills/audit-engagement/`（业务类型判定、模板映射、检查清单、飞书知识入口）、`docs/engagement.md`、`tasks/engagement-intake.template.json`。
+- 新增 `templates/engagement/` 参数化模板库（8 个 docx + `manifest.json`）：财务报表审计、高企专审、验资（变更/新设）、税所企业所得税与研发加计、报价函；另含 `special-audit-reference` 参考先例稿（须复核）。
+- 新增 `toolkit/engagement.py`（模板 SHA256 校验、字段/金额/日期校验、渲染、PDF 预览、关键词业务分类）与 `toolkit/test_engagement.py`；`audit_ops.py` 增加 `engagement` 子命令代理。
+- `install/workmode.json` 增加 `engagement` 角色；`install/targets.example.json` 预留 `engagement -> bot-8`；`orca.ps1` 对 `engagement` 校验 Bot 身份名。
+
+### Changed
+- `README.md`、`skills/manifest.json` 登记新角色/技能；技能总数 34。
+
 ## [0.3.1] - 2026-12-20
 
 ### Fixed

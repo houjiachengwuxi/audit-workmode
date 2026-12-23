@@ -148,6 +148,23 @@
       "mcp_servers": [
         "rea-workbench"
       ]
+    },
+    "engagement": {
+      "title": "项目承揽",
+      "soul": "roles/engagement/SOUL.md",
+      "skills": [
+        "audit-engagement",
+        "audit-conventions",
+        "audit-standards",
+        "de-ai-writing",
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "agent": "dsh",
+      "mcp_servers": [
+        "rea-workbench"
+      ]
     }
   }
 }

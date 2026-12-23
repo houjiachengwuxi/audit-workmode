@@ -7,6 +7,7 @@
     "preparer": "bot-4",
     "reviewer": "bot-5",
     "planner": "bot-6",
-    "delivery": "bot-7"
+    "delivery": "bot-7",
+    "engagement": "bot-8"
   }
 }

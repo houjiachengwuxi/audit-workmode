@@ -156,7 +156,7 @@ foreach ($role in $selected) {
     $total.warnings++
     continue
   }
-  if ($role -in @('planner','delivery')) {
+  if ($role -in @('planner','delivery','engagement')) {
     $identityPath = Join-Path $botHome "bot.json"
     if (!(Test-Path -LiteralPath $identityPath) -or
         (Get-Prop (Read-JsonFile $identityPath) "name") -ne $roleTitle) {

@@ -1,0 +1,550 @@
+{
+  "schema": "audit-workmode.engagement@1",
+  "updated_at": "2026-12-23",
+  "note": "项目承揽（业务约定书/报价函）参数化模板。模板已脱敏清洗；运行时不改写条款，只替换占位符。reference 状态模板仅供起草参考，须负责人/法务复核。",
+  "templates": [
+    {
+      "id": "financial-audit",
+      "title": "财务报表审计业务约定书",
+      "business_type": "财务报表审计",
+      "entity": "无锡东林会计师事务所有限公司",
+      "file": "financial-audit.docx",
+      "status": "approved",
+      "version": "1.0",
+      "source": "0_单户审计/3_项目承揽/东林会所业务约定书_财务报表审计_空白.docx（清洗参数化）",
+      "output_prefix": "业务约定书_财务报表审计",
+      "fields": [
+        {
+          "name": "编号",
+          "required": false,
+          "allow_blank": true,
+          "blank": "          ",
+          "desc": "项目/合同编号"
+        },
+        {
+          "name": "甲方",
+          "required": true,
+          "desc": "被审计单位全称"
+        },
+        {
+          "name": "基准日",
+          "required": true,
+          "format": "cn_date",
+          "desc": "如 2025年12月31日"
+        },
+        {
+          "name": "审计年度",
+          "required": true,
+          "format": "year",
+          "desc": "如 2025"
+        },
+        {
+          "name": "编制基础",
+          "required": true,
+          "desc": "企业会计准则 / 《企业会计制度》及相关企业会计准则 / 小企业会计准则 / 国际财务报告准则"
+        },
+        {
+          "name": "报表清单",
+          "required": false,
+          "default": "利润表、所有者权益变动表、现金流量表",
+          "desc": "按适用制度保留经批准报表清单"
+        },
+        {
+          "name": "资料提供截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "费用大写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________"
+        },
+        {
+          "name": "费用小写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "税率",
+          "required": false,
+          "default": "6%"
+        },
+        {
+          "name": "报告份数",
+          "required": false,
+          "default": "叁份"
+        }
+      ],
+      "sha256": "1b7b63652cf9d6062acf997dd976150de2e1053347e999a931a0f051557a7bf2"
+    },
+    {
+      "id": "high-tech-special",
+      "title": "高新技术企业认定专项审计业务约定书",
+      "business_type": "高企专审",
+      "entity": "无锡东林会计师事务所有限公司",
+      "file": "high-tech-special.docx",
+      "status": "approved",
+      "version": "1.0",
+      "source": "0_单户审计/3_项目承揽/东林会所业务约定书_高企专审_空白.docx 第二份协议（拆分、纠错、参数化）",
+      "output_prefix": "业务约定书_高企专审",
+      "fields": [
+        {
+          "name": "编号",
+          "required": false,
+          "allow_blank": true,
+          "blank": "          "
+        },
+        {
+          "name": "甲方",
+          "required": true
+        },
+        {
+          "name": "研发费用年度列表",
+          "required": true,
+          "desc": "如 2023年度、2024年度、2025年度"
+        },
+        {
+          "name": "高新收入年度",
+          "required": true,
+          "format": "year_cn",
+          "desc": "如 2025年度"
+        },
+        {
+          "name": "资料提供截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "出具报告截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "费用大写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________"
+        },
+        {
+          "name": "费用小写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "研发专项费用",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "高新收入专项费用",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "税率",
+          "required": false,
+          "default": "6%"
+        },
+        {
+          "name": "报告份数",
+          "required": false,
+          "default": "叁份"
+        }
+      ],
+      "sha256": "a62b87865b43157319008ad242b4ce5a02f65a71db287686a324bbaa8a6897af"
+    },
+    {
+      "id": "capital-verification-change",
+      "title": "验资业务约定书（变更验资）",
+      "business_type": "验资-变更验资",
+      "entity": "无锡东林会计师事务所有限公司",
+      "file": "capital-verification-change.docx",
+      "status": "approved",
+      "version": "1.0",
+      "source": "0_单户审计/3_项目承揽/东林会所_验资业务约定书（变更验资）_空白.docx（清洗参数化）",
+      "output_prefix": "业务约定书_验资变更",
+      "fields": [
+        {
+          "name": "甲方",
+          "required": true
+        },
+        {
+          "name": "验资截止日",
+          "required": true,
+          "format": "cn_date"
+        },
+        {
+          "name": "变更情况",
+          "required": false,
+          "default": "变更"
+        },
+        {
+          "name": "审验起始日",
+          "required": true,
+          "format": "cn_date"
+        },
+        {
+          "name": "审验截止日",
+          "required": true,
+          "format": "cn_date"
+        },
+        {
+          "name": "增资或减资",
+          "required": true,
+          "desc": "增资 或 减资"
+        },
+        {
+          "name": "增减资范围补充",
+          "required": false,
+          "default": "",
+          "desc": "减资时补充债务清偿或担保等审验范围；增资可留空"
+        },
+        {
+          "name": "资料提供截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "出具报告截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "费用大写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________"
+        },
+        {
+          "name": "费用小写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "税率",
+          "required": false,
+          "default": "6%"
+        },
+        {
+          "name": "报告份数",
+          "required": false,
+          "default": "叁份"
+        }
+      ],
+      "sha256": "654e626f3814b153198ba73964932cbc697d9e3f5c1db8154937f2b469adc33f"
+    },
+    {
+      "id": "capital-verification-new",
+      "title": "验资业务约定书（新设验资）",
+      "business_type": "验资-新设验资",
+      "entity": "无锡东林会计师事务所有限公司",
+      "file": "capital-verification-new.docx",
+      "status": "approved",
+      "version": "1.0",
+      "source": "同类项目实际使用模板（新设验资，清洗参数化）",
+      "output_prefix": "业务约定书_验资新设",
+      "fields": [
+        {
+          "name": "甲方",
+          "required": true
+        },
+        {
+          "name": "验资截止日",
+          "required": true,
+          "format": "cn_date"
+        },
+        {
+          "name": "资料提供截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "出具报告截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "费用大写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________"
+        },
+        {
+          "name": "费用小写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "税率",
+          "required": false,
+          "default": "6%"
+        },
+        {
+          "name": "报告份数",
+          "required": false,
+          "default": "叁份"
+        }
+      ],
+      "sha256": "53788b966e4b93b6acfa79a87f82c3bfd3dfdc8a7855494a47d54bc0381f6c17"
+    },
+    {
+      "id": "tax-cit",
+      "title": "企业所得税年度纳税申报准备咨询协议",
+      "business_type": "税所-企业所得税汇算清缴",
+      "entity": "无锡东林税务师事务所有限公司",
+      "file": "tax-cit.docx",
+      "status": "approved",
+      "version": "1.0",
+      "source": "0_单户审计/3_项目承揽/东林税所业务约定书_空白.docx 第一份协议（拆分、参数化）",
+      "output_prefix": "业务约定书_税所企业所得税",
+      "fields": [
+        {
+          "name": "编号",
+          "required": false,
+          "allow_blank": true,
+          "blank": "          "
+        },
+        {
+          "name": "甲方",
+          "required": true
+        },
+        {
+          "name": "纳税年度",
+          "required": true,
+          "format": "year"
+        },
+        {
+          "name": "资料提供截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "费用大写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________"
+        },
+        {
+          "name": "费用小写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "税率",
+          "required": false,
+          "default": "6%"
+        },
+        {
+          "name": "报告份数",
+          "required": false,
+          "default": "贰份"
+        }
+      ],
+      "sha256": "1b6f2d67314ecc6acb8029f2a1f3d3805950a8555fac3eae0c3cfdbbdd1093a6"
+    },
+    {
+      "id": "tax-rd",
+      "title": "研究开发费用企业所得税税前加计扣除申报准备咨询委托协议",
+      "business_type": "税所-研发费用加计扣除",
+      "entity": "无锡东林税务师事务所有限公司",
+      "file": "tax-rd.docx",
+      "status": "approved",
+      "version": "1.0",
+      "source": "0_单户审计/3_项目承揽/东林税所业务约定书_空白.docx 第二份协议（拆分、参数化）",
+      "output_prefix": "业务约定书_税所研发加计",
+      "fields": [
+        {
+          "name": "编号",
+          "required": false,
+          "allow_blank": true,
+          "blank": "          "
+        },
+        {
+          "name": "甲方",
+          "required": true
+        },
+        {
+          "name": "纳税年度",
+          "required": true,
+          "format": "year"
+        },
+        {
+          "name": "资料提供截止日",
+          "required": false,
+          "allow_blank": true,
+          "blank": "       年     月     日"
+        },
+        {
+          "name": "费用大写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________"
+        },
+        {
+          "name": "费用小写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "税率",
+          "required": false,
+          "default": "6%"
+        },
+        {
+          "name": "报告份数",
+          "required": false,
+          "default": "叁份"
+        }
+      ],
+      "sha256": "f21bcdc89778f05bb53c87f49068affa535a3146552a6f06cfa5eb98a91b35bc"
+    },
+    {
+      "id": "quotation",
+      "title": "报价函",
+      "business_type": "报价函",
+      "entity": "无锡东林会计师事务所有限公司",
+      "file": "quotation.docx",
+      "status": "approved",
+      "version": "1.0",
+      "source": "0_单户审计/3_项目承揽/东林报价函_空白.docx（清洗参数化）",
+      "output_prefix": "报价函",
+      "fields": [
+        {
+          "name": "致",
+          "required": true
+        },
+        {
+          "name": "服务对象及内容",
+          "required": true,
+          "desc": "接在“对”之后、“，并出具报告”之前"
+        },
+        {
+          "name": "项目名称",
+          "required": true
+        },
+        {
+          "name": "份数",
+          "required": false,
+          "default": "1"
+        },
+        {
+          "name": "报价大写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________"
+        },
+        {
+          "name": "报价小写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "税率",
+          "required": false,
+          "default": "6%"
+        },
+        {
+          "name": "联系人",
+          "required": true
+        },
+        {
+          "name": "日期",
+          "required": true
+        }
+      ],
+      "sha256": "22066a09a3076d19dda43239a13029a1754d79a06d838e8bd8600175b2ddd34c"
+    },
+    {
+      "id": "special-audit-reference",
+      "title": "专项审计业务约定书（参考先例稿）",
+      "business_type": "专项审计/专项审核",
+      "entity": "无锡东林会计师事务所有限公司",
+      "file": "special-audit-reference.docx",
+      "status": "reference",
+      "version": "1.0",
+      "source": "同类项目已用专项审计约定书先例（清洗参数化；非正式通用模板，须负责人复核）",
+      "output_prefix": "待复核-业务约定书_专项审计",
+      "fields": [
+        {
+          "name": "编号",
+          "required": false,
+          "allow_blank": true,
+          "blank": "          "
+        },
+        {
+          "name": "甲方",
+          "required": true
+        },
+        {
+          "name": "专项审计对象",
+          "required": true
+        },
+        {
+          "name": "审核期间",
+          "required": true
+        },
+        {
+          "name": "完成工作日数",
+          "required": false,
+          "default": "7"
+        },
+        {
+          "name": "付款工作日数",
+          "required": false,
+          "default": "7"
+        },
+        {
+          "name": "费用大写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________"
+        },
+        {
+          "name": "费用小写",
+          "required": false,
+          "allow_blank": true,
+          "blank": "________",
+          "format": "money"
+        },
+        {
+          "name": "税率",
+          "required": false,
+          "default": "6%"
+        },
+        {
+          "name": "报告份数",
+          "required": false,
+          "default": "叁份"
+        }
+      ],
+      "sha256": "c847567c8f25dd0399aabf940d9af74bdcd4171783545a23501f88bd73f45ba9"
+    }
+  ]
+}

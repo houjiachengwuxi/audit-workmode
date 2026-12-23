@@ -1,8 +1,16 @@
 {
   "schema": "audit-workmode.skills@1",
-  "updated_at": "2026-12-20",
-  "note": "27 个技能已于 0.2.0 全部脱敏导入本仓库（skills/<id>/SKILL.md）。roles 为默认归属（与 install/workmode.json 对应，空数组=暂未分派、按需使用）。",
+  "updated_at": "2026-12-23",
+  "note": "34 个技能已脱敏入仓（skills/<id>/SKILL.md），含 2026-12-23 新增的 audit-engagement（项目承揽）。roles 为默认归属（与 install/workmode.json 对应，空数组=暂未分派、按需使用）。",
   "skills": [
+    {
+      "id": "audit-engagement",
+      "origin": "local",
+      "status": "ready",
+      "roles": [
+        "engagement"
+      ]
+    },
     {
       "id": "audit-letters",
       "origin": "local",

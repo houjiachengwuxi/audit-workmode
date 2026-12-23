@@ -113,7 +113,7 @@ def handover(pid,task,src=None):
  return v
 if __name__=='__main__':
  a=sys.argv[1:]
- if a and a[0] in ('donglin','letters','layout'):
+ if a and a[0] in ('donglin','letters','layout','engagement'):
   sys.argv=sys.argv[1:]
   runpy.run_path(str(HOME/'toolkit'/(a[0]+'.py')),run_name='__main__')
   sys.exit(0)

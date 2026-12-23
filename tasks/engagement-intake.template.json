@@ -1,0 +1,49 @@
+{
+  "schema": "audit-workmode.engagement-intake@1",
+  "note": "项目承揽的委托信息确认单模板。所有字段值为占位说明或空；实际使用时保存到项目 3_项目承揽/ 的本次草稿目录，不写入仓库。",
+  "project": {
+    "project_id": "<项目编号或待分配>",
+    "project_folder": "<项目文件夹名>",
+    "client_name": "<委托方/甲方全称>",
+    "subject_name": "<被审计、审核或调查对象全称>",
+    "business_type": "<财务报表审计 | 高企专审 | 验资-变更验资 | 验资-新设验资 | 税所-企业所得税汇算清缴 | 税所-研发费用加计扣除 | 报价函 | 专项审计/专项审核 | 其他/未配置>",
+    "engagement_purpose": "<委托目的>",
+    "period": "<审计/审核期间或基准日>",
+    "accounting_basis": "<企业会计准则 | 企业会计制度 | 小企业会计准则 | 政府会计准则/制度 | 其他 | 不适用>",
+    "report_type": "<报告名称/类型>",
+    "report_copies": "<待确认或具体份数>"
+  },
+  "evidence": [
+    {
+      "fact": "<事实项>",
+      "value": "<值>",
+      "source": "<项目内相对路径 + 段落/页码/摘要>",
+      "checked_at": "<YYYY-MM-DD>"
+    }
+  ],
+  "template_choice": {
+    "template_id": "<manifest.json 中的 id>",
+    "status": "<approved | reference>",
+    "reason": "<匹配理由；reference 必须注明先例来源与须复核>",
+    "conflicts": ["<未解决冲突或歧义>"],
+    "questions_for_user": ["<最少澄清问题>"]
+  },
+  "fields": {
+    "<字段名>": "<值或留空>"
+  },
+  "unconfirmed": ["<收费金额>", "<资料提供截止日>", "<报告出具日期>", "<联系人>", "<其他>"],
+  "outputs": {
+    "draft_dir": "<项目 3_项目承揽 下的本次草稿目录>",
+    "docx": "<路径>",
+    "pdf": "<路径>",
+    "sha256": "<输出 docx SHA256>",
+    "spec": "<spec.json 路径>"
+  },
+  "checks": {
+    "engagement_check": "<通过/失败>",
+    "pdf_preview": "<通过/失败/未生成>",
+    "residual_placeholders": "<无/有>",
+    "notes": ["<校验警告>"]
+  },
+  "boundary": "草稿待用户/负责人复核；未签发、未盖章、未对外发送。"
+}
