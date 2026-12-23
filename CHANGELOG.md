@@ -12,6 +12,7 @@
 ## [Unreleased]
 
 ### Changed
+- 明确专项审计/审核约定书的起草原则：只写乙方实际执行的有限程序、不主动扩大乙方责任与压力，同时写清甲乙双方责任划分与乙方责任边界；同步写入 `skills/audit-engagement/references/template-map.md` 与 `review-checklist.md`。
 - 项目承揽模板 `special-audit-reference` 页眉统一为“无锡东林事务所业务约定书”（去掉 `■` 装饰符号与旧称），同步更新 `manifest.json`（v1.1、SHA256）、`templates/engagement/README.md`、技能检查清单与字段映射说明。
 
 ### Added
