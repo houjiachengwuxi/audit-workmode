@@ -1,0 +1,62 @@
+{
+  "schema": "workpaper-alias/1",
+  "file_aliases": {
+    "固定资产明细表": {
+      "stem": "固定资产、累计折旧及减值准备明细表",
+      "evidence": "WP1320 AuditItem=固定资产；WorkPaperData 26330016.74 == .exl 解出值",
+      "source": "WorkPaperID=1320 的文件名后缀匹配 + 值级核对（26330016.74）"
+    }
+  },
+  "template_aliases": {
+    "(通用审定表-借方)": {
+      "kind": "base",
+      "master_id": "ecpa__通用审定表-借方",
+      "evidence": "名称去括号后与基础母版 name/id 完全一致；仅定义态；命名区域取自同名 wp_templates/audit_debit.json（FHR/FHRQ/SJSM/SJTZ/SYH/ZXR/ZXRQ 等 8 个）",
+      "source": "wp_templates/audit_debit.json"
+    },
+    "(通用审定表-贷方)": {
+      "kind": "base",
+      "master_id": "ecpa__通用审定表-贷方",
+      "evidence": "名称去括号后与基础母版 name/id 完全一致；仅定义态；命名区域取自同名 wp_templates/audit_credit.json",
+      "source": "wp_templates/audit_credit.json"
+    },
+    "(通用审定表-损益借方)": {
+      "kind": "base",
+      "master_id": "ecpa__通用审定表-损益借方",
+      "evidence": "名称去括号后与基础母版 name/id 完全一致；仅定义态；命名区域取自同名 wp_templates/audit_pl_debit.json",
+      "source": "wp_templates/audit_pl_debit.json"
+    },
+    "(通用审定表-损益贷方)": {
+      "kind": "base",
+      "master_id": "ecpa__通用审定表-损益贷方",
+      "evidence": "名称去括号后与基础母版 name/id 完全一致；仅定义态；命名区域取自同名 wp_templates/audit_pl_credit.json",
+      "source": "wp_templates/audit_pl_credit.json"
+    },
+    "(通用明细表)": {
+      "kind": "base",
+      "master_id": "ecpa__通用明细表",
+      "evidence": "名称去括号后与基础母版 name/id 完全一致；仅定义态；命名区域取自同名 wp_templates/detail_debit.json",
+      "source": "wp_templates/detail_debit.json"
+    },
+    "(通用明细表-损益)": {
+      "kind": "base",
+      "master_id": "ecpa__通用明细表-损益",
+      "evidence": "名称去括号后与基础母版 name/id 完全一致；仅定义态；命名区域取自同名 wp_templates/detail_credit.json",
+      "source": "wp_templates/detail_credit.json"
+    },
+    "(通用凭证检查情况表-单列金额)": {
+      "kind": "base",
+      "master_id": "ecpa__模板科目凭证抽查表(单列金额)",
+      "region_template": "voucher_single",
+      "evidence": "系统名『通用凭证检查情况表(单列金额)』与 wp_templates/voucher_single 同名；基础母版 11 个列标签（记账日期/凭证编号/业务内容/对应科目/金额/核对内容1-5/备注）与之一致；仅定义态",
+      "source": "wp_templates/voucher_single.json"
+    },
+    "(通用凭证检查情况表-分借贷方)": {
+      "kind": "base",
+      "master_id": "ecpa__模板科目凭证抽查表(分借贷方)",
+      "region_template": "voucher_split",
+      "evidence": "系统名『通用凭证检查情况表(分借贷方)』与 wp_templates/voucher_split 同名；基础母版 12 个列标签（含借方金额/贷方金额）与之一致；仅定义态",
+      "source": "wp_templates/voucher_split.json"
+    }
+  }
+}

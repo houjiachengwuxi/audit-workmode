@@ -87,3 +87,18 @@ desktop.ini
 *.local.mjs
 .orca/
 *.jsonl
+
+# --- 7. Vendored runtime / local state -----------------------------------
+workbench/.venv/
+workbench/.env
+workbench/输出/
+workbench/_runtime/
+workbench/*.egg-info/
+workbench/**/*.egg-info/
+mcp/_runtime/
+toolkit/config/engine.json
+toolkit/projects.json
+
+# Verbatim bundled report/workpaper templates (tracked despite *.docx/*.xlsx)
+!workbench/workbench/rules/wp_reports/*.docx
+!workbench/workbench/rules/workpaper_templates/statements_template.xlsx

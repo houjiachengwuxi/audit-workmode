@@ -1,0 +1,24 @@
+{
+  "schema": "special-dynamic-workpapers/1",
+  "note": "eCPA 动态生成层模版（示例账套 514 份中的 8 份空底稿）——模板不在静态语料库，由底稿工厂按母版生成。本表声明「底稿名 → 母版 + 科目选择规则」，未匹配母版者如实登记 no_master（不编造）。",
+  "items": [
+    {"id": 517, "name": "费用类科目分月明细表", "master_id": "ecpa__通用明细表-损益",
+     "account_rule": "profit_family", "note": "费用类=损益科目族；分月发生额由明细表引擎展开"},
+    {"id": 518, "name": "损益类明细表模版(借方)", "master_id": "ecpa__通用明细表-损益",
+     "account_rule": "profit_family", "note": "借方口径"},
+    {"id": 519, "name": "损益类明细表模版(贷方)", "master_id": "ecpa__通用明细表-损益",
+     "account_rule": "profit_family", "note": "贷方口径"},
+    {"id": 522, "name": "外币科目本期增加减少(借方)", "master_id": null,
+     "account_rule": "forex_family",
+     "note": "no_master：安装库无「外币科目增减」网格母版（仅外汇收支情况表，口径不同）；需外币核算账套+母版补齐"},
+    {"id": 523, "name": "外币科目本期增加减少(贷方)", "master_id": null,
+     "account_rule": "forex_family", "note": "同上（贷方口径）"},
+    {"id": 529, "name": "审定表借方(损益)", "master_id": "ecpa__通用审定表-损益借方",
+     "account_rule": "profit_family", "note": "损益审定表专用母版已存在"},
+    {"id": 530, "name": "审定表贷方(损益)", "master_id": "ecpa__通用审定表-损益贷方",
+     "account_rule": "profit_family", "note": "损益审定表专用母版已存在"},
+    {"id": 534, "name": "比例趋势分析表(审定数)", "master_id": null,
+     "account_rule": "profit_family",
+     "note": "no_master：安装库无「比例趋势分析」网格母版；分析程序表以 CheckListItem 文本承载"}
+  ]
+}

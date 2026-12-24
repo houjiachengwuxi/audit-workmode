@@ -1,51 +1,31 @@
-# toolkit/ — `_toolkit` 的可移植发布
+# toolkit/ — 审计工具链（随仓库分发）
 
-本目录是工具链进入本仓库的**发布落点**，不等于 `_toolkit` 工作目录的镜像。
+本目录现在是 `_toolkit` 的可运行子集，克隆后即可由 `install\bootstrap.ps1` 与 `install\orca.ps1` 直接使用，不需要再额外准备 `..\_toolkit`。
 
-## 现在有什么（自 0.1.0 起；0.2.x 未变）
+## 目录
 
-只有 `bin/*.cmd.tmpl`：12 个启动器模板。它们是 `_toolkit\bin\*.cmd` 和 `deploy-bots.ps1` 里写死的命令的“占位符版”，由安装脚本渲染后写到每个 bot 的 `<bot home>\bin\*.cmd`：
-
-| 模板 | 用途 | 需要的占位符 |
-|---|---|---|
-| `engine.cmd.tmpl` | 引擎命令行（`tools\engine.mjs`），带 `REA_WB_PORT` | `{{NODE}}` `{{TOOLKIT}}` `{{ENGINE_PORT}}` |
-| `engine-up.cmd.tmpl` | 拉起引擎（`tools\engine-up.ps1`） | `{{TOOLKIT}}` |
-| `gates.cmd.tmpl` | 门禁（`tools\gates.mjs`），退出码即结论 | `{{NODE}}` `{{TOOLKIT}}` `{{ENGINE_PORT}}` |
-| `spine.cmd.tmpl` | 任务池 / 待办（`spine.mjs`） | `{{NODE}}` `{{TOOLKIT}}` |
-| `orca-worker.cmd.tmpl` | 起 worker（`bin\orca-worker-start.mjs`） | `{{NODE}}` `{{TOOLKIT}}` |
-| `wb.cmd.tmpl` | 工作台 Python CLI（`-m workbench.cli`） | `{{PYTHON}}` |
-| `ocr.cmd.tmpl` | OCR（`tools\ocr_run.py`） | `{{PYTHON}}` `{{TOOLKIT}}` |
-| `xlsx-fp.cmd.tmpl` | 工作簿指纹（`tools\xlsx_fp.py`） | `{{PYTHON}}` `{{TOOLKIT}}` |
-| `tb.cmd.tmpl` | 余额表构建（`tools\tb_build.py`） | `{{PYTHON}}` `{{TOOLKIT}}` |
-| `a4wp.cmd.tmpl` | A4 报告式底稿导出（`tools\a4wp\a4wp.py`） | `{{PYTHON}}` `{{TOOLKIT}}` |
-| `mcp-doctor.cmd.tmpl` | MCP 自检（`server.py --doctor`） | `{{PYTHON}}` `{{MCP_SERVER}}` |
-| `mcp-workbench.cmd.tmpl` | MCP server（只读默认：`REA_WB_WRITE_TOOLS=0`） | `{{PYTHON}}` `{{MCP_SERVER}}` `{{ENGINE_PORT}}` |
-
-渲染时占位符缺值（对应环境变量没设）的启动器会被**跳过**并在输出里说明，不会生成半截路径。
-
-## 还没进仓库的
-
-工具代码本体仍在仓库同级的 `..\_toolkit` 开发与运行，没有复制进来：`tools\`、`spine.mjs`、`tools\a4wp\`、`standards\` 等目前仍带本机路径或体量较大（`standards\` 约 10.5 MB）。等它们满足下面的“发布条件”后作为一次单独变更进 `toolkit/`。
-
-### 发布条件（进 `toolkit/tools` 或 `toolkit/standards` 之前）
-
-1. 本机绝对路径参数化（命令行参数 / 环境变量 / 相对 `_toolkit` 根），不写死 `E:\`、`D:\`、`C:\Users\...`。
-2. 不含客户数据（示例、夹具、默认配置全部脱敏）。
-3. 不带运行产物与缓存（`out/`、`__pycache__/`、日志、临时工作簿）。
-4. 有最小自检（至少 `node --check` / `python -m py_compile` + 一条真实产物断言）。
-
-### 永远不进仓库的 `_toolkit` 内容
-
-| 内容 | 原因 |
+| 路径 | 用途 |
 |---|---|
-| `out/` | OCR / 报表 / 会话测试产物（可能含客户数据） |
-| `config/engine.json` | 项目级配置，含账套路径与项目号 |
-| `projects.json` | 项目登记表，含客户全称与项目绝对路径（如需版本化，改为模板 + 本地 `projects.local.json`） |
-| `bots/` | 12-12 的旧 SOUL 副本，已落后；角色提示词事实源在 `roles/`，此处仅留给旧 `deploy-bots.ps1` 过渡 |
-| `standards/` 下含真实项目名/报告号的内容 | 先脱敏，再谈发布 |
+| `tools/engine.mjs`、`tools/gates.mjs` | 引擎命令行与门禁（连接本机审计引擎 HTTP API） |
+| `tools/engine-up.ps1` | 按 `config/engine.json` 或环境变量后台拉起引擎 |
+| `tools/ocr_run.py`、`tools/xlsx_fp.py`、`tools/tb_build.py` | OCR、工作簿指纹、余额表构建 |
+| `tools/a4wp/` | A4 报告式底稿导出（LaTeX/PDF）工具集 |
+| `standards/` | 审计方法/准则资料与 `json/` 结构化规则 |
+| `contracts/task-pool.md` | 任务池/派单契约 |
+| `spine.mjs`、`audit_ops.py`、`feishu_audit.py`、`layout_guard.py` 等 | 派单、审计操作、知识同步、版式守卫 |
+| `bin/*.cmd.tmpl` | 启动器模板；安装脚本按机器渲染到各 bot 的 `bin\` |
+| `bin/orca-worker-start.mjs`、`bin/ocr.ps1` | 运行时辅助入口 |
+| `config/engine.example.json` | 项目级引擎配置模板；本机 `config/engine.json` 已被忽略 |
 
-## 编码提醒（踩过的坑）
+## 本地专用、不入 Git
 
-- `.cmd` 由 `cmd.exe` 按控制台/ANSI 代码页读取，安装脚本写 `.cmd` 时用系统 ANSI（本机 936/GBK）；模板和 `.ps1`/`.md`/`.json` 一律 UTF-8（无 BOM）、LF。
-- 启动器里的 `%*` 原样透传参数；需要 `& ^ % ! ( )` 等特殊字符路径时改用对应的 PowerShell 入口或 `ocr.ps1`。
-- 别用逐个技能的 junction 去拼 skills 目录（会自己指向自己，deploy-bots.ps1 注释里记过这个坑）；每个 bot 只有一个 `skills\`，再由 `.agents\skills`、`.claude\skills` 两个整目录 junction 指向它。
+- `config/engine.json`：每台机器/每个项目的账套路径与端口，由 `bootstrap.ps1` 生成或手工改；不入 Git。
+- `projects.json`：项目登记表（含客户与路径），不入 Git。
+- `out/`、备份文件与缓存：运行产物，不入 Git。
+- 第三方底稿模板语料 `wp_corpus`（约 200 MB 的 `.xls/.xlsx/.exl` 模板库）不随公开仓库分发；如项目需要，放在 `workbench\workbench\rules\wp_corpus`，引擎按需只读。
+
+## 编码提醒
+
+- 启动器 `.cmd` 由安装脚本写到各 bot 的 `bin\`；模板保持 UTF-8（无 BOM）、LF，脚本写 `.cmd` 时按控制台 ANSI 代码页生成。
+- `.ps1`/`.md`/`.json` 统一 UTF-8；PowerShell 脚本保持 ASCII-only，避免 Windows PowerShell 5.1 按 ANSI 解析。
+- 不要把客户名、金额、账套路径、密钥写进任何模板或文档。

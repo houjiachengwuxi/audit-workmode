@@ -9,7 +9,13 @@
 发版时：改 `VERSION` → 在本文顶部加一节 → `git commit` → `git tag -a v<版本> -m "workmode <版本>"`。
 每个审计项目在开工时记录所用版本（见 `tasks/workmode-record.template.json`）。
 
-## [Unreleased]
+## [0.4.0] - 2026-12-24
+
+### Added (0.4.0)
+- **审计运行时入仓**：`toolkit/` 纳入 `tools/`、`standards/`、`contracts/`、`orca-worker-start.mjs`、`ocr.ps1`、`config/engine.example.json`；`workbench/` 纳入工作台 Python 包与 `rules/`（不含 200MB 第三方 `wp_corpus` 模板语料）及启动/自检脚本、锁定依赖；`mcp/` 纳入 `rea-workbench` MCP server 源码。所有脚本已参数化/脱敏，去掉本机盘符路径、个人/客户名称与真实凭据；`wp_reports` 与 `workpaper_templates` 二进制模板仅保留 6 个并清理作者元数据。
+- **`install/bootstrap.ps1`**：新机器一键配置——检查 Node ≥24.9 与 DSH `0.2.2-rc.5`、创建 `workbench/.venv` 并安装锁定依赖、按 `bot.json` 显示名自动生成 `targets.local.json`（含 7 个岗位导航链接）、生成 `env.local.ps1` / `toolkit/config/engine.json`、执行 `orca.ps1 -Check` → 安装 → `status.ps1`；支持 `-Check`/`-SkipDeps`/`-SkipPip`/`-Source`。
+- **`env.example.ps1` 改为仓库相对路径**：`WORKMODE_TOOLKIT=<repo>/toolkit`、`WORKMODE_PYTHON=<repo>/workbench/.venv/...`、`WORKMODE_MCP_SERVER=<repo>/mcp/server.py`、`WORKMODE_WORKBENCH=<repo>/workbench`、`WORKMODE_REA_HOME=<repo>`；复制到 `env.local.ps1` 即用，无需手改路径。
+- **GitHub 仓库公开开源**（Public，Gitee 同步镜像）；README/onboarding 增加一键配置说明；`preflight` 增加按前缀豁免实体词/路径规则（仅对随仓标准文档与规则资产）并放行 6 个模板二进制；`.gitignore` 增加运行时本地状态忽略。
 
 ### Changed
 - 明确专项审计/审核约定书的起草原则：只写乙方实际执行的有限程序、不主动扩大乙方责任与压力，同时写清甲乙双方责任划分与乙方责任边界；同步写入 `skills/audit-engagement/references/template-map.md` 与 `review-checklist.md`。

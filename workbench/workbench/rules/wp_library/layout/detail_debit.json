@@ -1,0 +1,269 @@
+{
+  "schema": "wp-layout/1",
+  "id": "detail_debit",
+  "name": "通用明细表",
+  "kind": "detail",
+  "direction": null,
+  "pl": false,
+  "library_master": "masters/detail_debit_xls.json",
+  "source": {
+    "xls": "[local-path-omitted]",
+    "xls_sha256": "4a3f897675af62396547a253132e515ac3283075ac762dcdea3ef5c21f6574c9",
+    "relation_set_from": "wp_library/masters"
+  },
+  "layout": {
+    "path": "[local-path-omitted]",
+    "sha256": "4a3f897675af62396547a253132e515ac3283075ac762dcdea3ef5c21f6574c9",
+    "sheet": "明细表",
+    "nrows": 33,
+    "ncols": 8,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "text": "模板科目明细表"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "text": "被审计单位名称   : 【模板单位客户名称】"
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "text": "索引号:"
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "text": "XXX-1"
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "text": "页次:"
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "text": "审计项目名称     : 模板科目"
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "text": "执行人:"
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "text": "日期:"
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "text": "会计期间或截止日 : 2009年12月31日"
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "text": "复核人:"
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "text": "日期:"
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "text": "项目名称"
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "text": "期初余额"
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "text": "本期增加"
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "text": "本期减少"
+      },
+      {
+        "row": 6,
+        "col": 4,
+        "text": "期末余额"
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "text": "审计差异"
+      },
+      {
+        "row": 6,
+        "col": 6,
+        "text": "期末审定"
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "text": "备注"
+      },
+      {
+        "row": 30,
+        "col": 0,
+        "text": "合 计"
+      },
+      {
+        "row": 31,
+        "col": 0,
+        "text": "审计说明及调整分录："
+      },
+      {
+        "row": 32,
+        "col": 3,
+        "text": "调整分录与重分类分录"
+      }
+    ],
+    "merges": [
+      [
+        32,
+        33,
+        0,
+        3
+      ],
+      [
+        32,
+        33,
+        3,
+        8
+      ]
+    ],
+    "merges_available": true,
+    "col_widths": {
+      "0": 18.0,
+      "1": 12.38,
+      "2": 12.38,
+      "3": 12.38,
+      "4": 12.38,
+      "5": 11.75,
+      "6": 12.38,
+      "7": 11.25,
+      "8": 2.38
+    },
+    "row_heights": {
+      "0": 24.0,
+      "1": 12.75,
+      "2": 14.25,
+      "3": 14.25,
+      "4": 14.25,
+      "5": 6.0,
+      "6": 35.25,
+      "7": 15.75,
+      "8": 15.75,
+      "9": 15.75,
+      "10": 15.75,
+      "11": 15.75,
+      "12": 15.75,
+      "13": 15.75,
+      "14": 15.75,
+      "15": 15.75,
+      "16": 15.75,
+      "17": 15.75,
+      "18": 15.75,
+      "19": 15.75,
+      "20": 15.75,
+      "21": 15.75,
+      "22": 15.75,
+      "23": 15.75,
+      "24": 15.75,
+      "25": 15.75,
+      "26": 15.75,
+      "27": 15.75,
+      "28": 15.75,
+      "29": 15.75,
+      "30": 15.75,
+      "31": 20.25,
+      "32": 172.5
+    },
+    "header_row": 6,
+    "header_labels": [
+      "项目名称",
+      "期初余额",
+      "本期增加",
+      "本期减少",
+      "期末余额",
+      "审计差异",
+      "期末审定",
+      "备注"
+    ],
+    "sample_values_skipped": 52
+  },
+  "data_columns": [
+    {
+      "seq": 1,
+      "position": null,
+      "label": "项目名称",
+      "source_code": "1",
+      "role": "item_name"
+    },
+    {
+      "seq": 2,
+      "position": null,
+      "label": "期初余额",
+      "source_code": "0",
+      "role": "opening_balance"
+    },
+    {
+      "seq": 3,
+      "position": null,
+      "label": "本期增加",
+      "source_code": "0",
+      "role": "debit_movement"
+    },
+    {
+      "seq": 4,
+      "position": null,
+      "label": "本期减少",
+      "source_code": "0",
+      "role": "credit_movement"
+    },
+    {
+      "seq": 5,
+      "position": null,
+      "label": "期末余额",
+      "source_code": "0",
+      "role": "closing_balance"
+    },
+    {
+      "seq": 6,
+      "position": null,
+      "label": "审计差异",
+      "source_code": "50",
+      "role": "audit_diff"
+    },
+    {
+      "seq": 7,
+      "position": null,
+      "label": "期末审定",
+      "source_code": "-1",
+      "role": "audited_closing_detail"
+    }
+  ],
+  "columns_source": "xls_header+relation_set",
+  "parse_status": {
+    "layout": "ok",
+    "merges": "ok",
+    "columns": "ok"
+  },
+  "unparsed": [
+    {
+      "kind": "sample_values",
+      "reason": "XLS 中 52 个样例数值（金额/日期）未写入侧车"
+    }
+  ]
+}

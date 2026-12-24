@@ -1,0 +1,233 @@
+{
+  "schema": "wp-master/1",
+  "id": "detail_credit",
+  "name": "通用明细表-损益",
+  "engine": "exl",
+  "category": "明细表及审定表模板",
+  "kind": "detail",
+  "direction": null,
+  "pl": true,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "通用明细表-损益.exl.XML",
+    "master": "通用明细表-损益.exl",
+    "evb": null,
+    "xml_sha256": "5c8a92ae4a038b8d8b67f6f232e45c4eec8ea3bbcc9c5bdd2bcfa7c42781a2ec",
+    "master_bytes": 7103
+  },
+  "workpaper": {
+    "ID": "1006",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "3",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Exl\\通用明细表-损益.exl",
+    "iPosition": "6",
+    "BuildIn": "False",
+    "IndexNo": "XX-6"
+  },
+  "generate_def": {
+    "WorkPaperID": "1006",
+    "SubAreaName": "明细表",
+    "iType": "0",
+    "HeadRow": "1",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "RelatedWPID": "0",
+    "Filtered": "False",
+    "FilterField": "",
+    "FilterNum": "5",
+    "SaveExternal": "False",
+    "KeepFormula": "True",
+    "AreaName": ""
+  },
+  "relation_set": [
+    {
+      "key": "项目名称",
+      "source": "1"
+    },
+    {
+      "key": "上期数",
+      "source": "63"
+    },
+    {
+      "key": "本期数",
+      "source": "6"
+    },
+    {
+      "key": "审计差异",
+      "source": "50"
+    },
+    {
+      "key": "本期审定数",
+      "source": "-1"
+    }
+  ],
+  "check_formulas": [
+    {
+      "id": "A000000658",
+      "type": "1",
+      "formula": "LRJZFS({KM})",
+      "formula2": "MXBData(\"{Name}\",\"本期数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目利润结转发生数'与'{Name}'的'本期数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1006",
+      "is_use": "True"
+    },
+    {
+      "id": "A000000659",
+      "type": "1",
+      "formula": "LRJZFSA({KM})",
+      "formula2": "MXBData(\"{Name}\",\"审定数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目利润结转发生审定数'与'{Name}'的'审定数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1006",
+      "is_use": "True"
+    }
+  ],
+  "check_formula_count": 2,
+  "cross_check": {
+    "relation_columns": 5,
+    "binary_bound_columns": 4,
+    "note": "XML RelationSet 记录**可见表格列位**（如第3列=46），二进制扫描记录**命名列绑定**（如 SYH/DWMC）；两者语义不同，均原样保留。"
+  },
+  "evb_inline_bytes": 0,
+  "evb_inline_sha256": null,
+  "columns": [
+    {
+      "seq": 1,
+      "name": "SYH",
+      "role": "index_no",
+      "byte_offset": 2626
+    },
+    {
+      "seq": 2,
+      "name": "CombineSTR",
+      "role": "combined_label",
+      "byte_offset": 2641
+    },
+    {
+      "seq": 3,
+      "name": "DWMC",
+      "role": "entity_name",
+      "byte_offset": 2663
+    },
+    {
+      "seq": 4,
+      "name": "DQKM",
+      "role": "account_code",
+      "byte_offset": 2679
+    }
+  ],
+  "regions": [
+    {
+      "name": "FHR",
+      "row": 4,
+      "col": 3,
+      "byte_offset": 2746
+    },
+    {
+      "name": "FHRQ",
+      "row": 4,
+      "col": 5,
+      "byte_offset": 2773
+    },
+    {
+      "name": "SJSM",
+      "row": 24,
+      "col": 0,
+      "byte_offset": 2801
+    },
+    {
+      "name": "SJTZ",
+      "row": 24,
+      "col": 2,
+      "byte_offset": 2829
+    },
+    {
+      "name": "SYH",
+      "row": 2,
+      "col": 3,
+      "byte_offset": 2857
+    },
+    {
+      "name": "ZXR",
+      "row": 3,
+      "col": 3,
+      "byte_offset": 2884
+    },
+    {
+      "name": "ZXRQ",
+      "row": 3,
+      "col": 5,
+      "byte_offset": 2911
+    }
+  ],
+  "header_texts": [
+    "会计师事务所有限公司审计工作底稿",
+    "慭敧祔数",
+    "被审计单位名称",
+    "模板单位客户名称】",
+    "审计项目名称",
+    "模板科目",
+    "上期数",
+    "审计差异",
+    "备注"
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ",
+    "SJSM",
+    "SJTZ"
+  ],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "ok",
+    "relation_set": "ok",
+    "check_formulas": "ok",
+    "evb": "none",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "byte_range": [
+        0,
+        2626
+      ],
+      "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+    },
+    {
+      "byte_range": [
+        2975,
+        7103
+      ],
+      "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+    },
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

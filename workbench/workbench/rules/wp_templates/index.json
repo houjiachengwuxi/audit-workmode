@@ -1,0 +1,367 @@
+{
+  "schema": "wp-template/1",
+  "source_dir": "[local-path-omitted]",
+  "template_count": 15,
+  "selection_matrix": {
+    "axes": [
+      "direction(借/贷)",
+      "pl(是否损益)",
+      "has_counterparty(是否往来)"
+    ],
+    "rules": [
+      {
+        "when": {
+          "kind": "audit",
+          "direction": "借",
+          "pl": false
+        },
+        "template": "audit_debit",
+        "basis": "四象限选型（华泰 WPID 500/527）"
+      },
+      {
+        "when": {
+          "kind": "audit",
+          "direction": "贷",
+          "pl": false
+        },
+        "template": "audit_credit",
+        "basis": "四象限选型（华泰 WPID 501/528）"
+      },
+      {
+        "when": {
+          "kind": "audit",
+          "direction": "借",
+          "pl": true
+        },
+        "template": "audit_pl_debit",
+        "basis": "四象限选型（华泰 WPID 502/529）"
+      },
+      {
+        "when": {
+          "kind": "audit",
+          "direction": "贷",
+          "pl": true
+        },
+        "template": "audit_pl_credit",
+        "basis": "四象限选型（华泰 WPID 503/530）"
+      },
+      {
+        "when": {
+          "kind": "detail",
+          "direction": "借",
+          "pl": false
+        },
+        "template": "detail_debit",
+        "basis": "华泰 WPID 506；列：项目名称/期初/本期增加/本期减少/期末"
+      },
+      {
+        "when": {
+          "kind": "detail",
+          "direction": "贷",
+          "pl": true
+        },
+        "template": "detail_credit",
+        "basis": "华泰 WPID 507；同上（损益口径）"
+      },
+      {
+        "when": {
+          "kind": "confirmation_summary"
+        },
+        "template": "confirmation_summary",
+        "basis": "往来类母版（华泰 WPID 537/539）"
+      },
+      {
+        "when": {
+          "kind": "confirmation_reconcile"
+        },
+        "template": "confirmation_reconcile",
+        "basis": "往来类母版（华泰 WPID 545）"
+      },
+      {
+        "when": {
+          "kind": "alternative_test",
+          "direction": "借"
+        },
+        "template": "alternative_receivable",
+        "basis": "应收类替代（华泰 WPID 649）"
+      },
+      {
+        "when": {
+          "kind": "alternative_test",
+          "direction": "贷"
+        },
+        "template": "alternative_payable",
+        "basis": "应付类替代（华泰 WPID 650）"
+      },
+      {
+        "when": {
+          "kind": "voucher_test",
+          "has_counterparty": false
+        },
+        "template": "voucher_split",
+        "basis": "所有科目基础凭证检查（华泰 WPID 505）"
+      },
+      {
+        "when": {
+          "kind": "voucher_test",
+          "has_counterparty": true
+        },
+        "template": "voucher_counterparty",
+        "basis": "往来/项目类（华泰 WPID 1286）"
+      },
+      {
+        "when": {
+          "kind": "program",
+          "pl": false
+        },
+        "template": "program_general",
+        "basis": "非损益程序表"
+      },
+      {
+        "when": {
+          "kind": "program",
+          "pl": true
+        },
+        "template": "program_pl",
+        "basis": "损益程序表"
+      }
+    ],
+    "note": "本矩阵是**数据**，P2 必须按此选型；新增科目类型时改这里并附依据，不得在代码里硬编码。"
+  },
+  "parse_status_summary": {
+    "ok": 40,
+    "heuristic": 13,
+    "unparsed": 15,
+    "not_applicable": 9
+  },
+  "failures": [],
+  "templates": [
+    {
+      "id": "alternative_payable",
+      "name": "应付款替代测试表",
+      "kind": "alternative_test",
+      "file": "应付款替代测试表.exl",
+      "sha256": "b3c77e19796b387a5ce8cd56754e626e131cb825361603b8c8226c5980108070",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "not_applicable",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "alternative_receivable",
+      "name": "应收款替代测试表",
+      "kind": "alternative_test",
+      "file": "应收款替代测试表.exl",
+      "sha256": "0e2cb7cf06ec9b3942e40aacfe9d78ba5085d25d77fa5bd7d50cca1a601cbcdd",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "not_applicable",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "audit_credit",
+      "name": "通用审定表-贷方",
+      "kind": "audit",
+      "file": "通用审定表-贷方.exl",
+      "sha256": "e8e32a838356688046e83bef93d7a3792702b660df7c91222f7a06b8516055b7",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "ok",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "audit_debit",
+      "name": "通用审定表-借方",
+      "kind": "audit",
+      "file": "通用审定表-借方.exl",
+      "sha256": "6e8c956cc66e4f8f22234d0afa016f797a213e140cdf5292193325165e4fbdd1",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "ok",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "audit_pl_credit",
+      "name": "通用审定表-损益贷方",
+      "kind": "audit",
+      "file": "通用审定表-损益贷方.exl",
+      "sha256": "d57e2378c9c2338d92ee1554b66e827bea4da4691e06bef375e3ca567bc52a2c",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "ok",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "audit_pl_debit",
+      "name": "通用审定表-损益借方",
+      "kind": "audit",
+      "file": "通用审定表-损益借方.exl",
+      "sha256": "6177f126bbcfdd51285933461da21fe7500e03a137325a740d4fe3f7bd5bffa7",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "ok",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "confirmation_reconcile",
+      "name": "函证结果调节表",
+      "kind": "confirmation_reconcile",
+      "file": "函证结果调节表.exl",
+      "sha256": "6818f20077a8bdb1ba9616eb406d1a91be8e099096d7ace2511e9f07d1685c81",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "not_applicable",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "confirmation_summary",
+      "name": "往来函证及结果汇总表",
+      "kind": "confirmation_summary",
+      "file": "往来函证及结果汇总表.exl",
+      "sha256": "495a8dc2a0a01155d7c63d7e3acb56d20e78f07fef3c27fa247c405e3b830db4",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "not_applicable",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "detail_credit",
+      "name": "通用明细表-损益",
+      "kind": "detail",
+      "file": "通用明细表-损益.exl",
+      "sha256": "8308598d0304586702569abb4e05bd80b06d0ae5bab7ac0a983eb8a0415f2b89",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "ok",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "detail_debit",
+      "name": "通用明细表",
+      "kind": "detail",
+      "file": "通用明细表.exl",
+      "sha256": "bc98c105a858e93d79e110412385b3db45ec731e3ab1d761294dc099d6edf0c8",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "ok",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "program_general",
+      "name": "程序表",
+      "kind": "program",
+      "file": "程序表.ss6",
+      "sha256": "cf03ec565102710564689d92352e87ca5290074727fad9db5cbb2f0fbcd6627e",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "ok",
+        "formulas": "not_applicable",
+        "merges": "unparsed",
+        "content": "ok"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "program_pl",
+      "name": "程序表-损益",
+      "kind": "program",
+      "file": "程序表-损益.ss6",
+      "sha256": "17832128a61264642fc105a25a3204fc91b50b62b99dddffa956379fd4b9c3a5",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "ok",
+        "formulas": "not_applicable",
+        "merges": "unparsed",
+        "content": "ok"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "voucher_counterparty",
+      "name": "带往来户或项目的凭证抽查表",
+      "kind": "voucher_test",
+      "file": "带往来户或项目的凭证抽查表.exl",
+      "sha256": "3610d3f3f5708d6475abe8da4493bbbe8e96593e69ba4c36e94c34debac49eb3",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "not_applicable",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "voucher_single",
+      "name": "通用凭证检查情况表(单列金额)",
+      "kind": "voucher_test",
+      "file": "通用凭证检查情况表(单列金额).exl",
+      "sha256": "2f9c2e44deb74f39ad502f30dcc81f70576ec01daf52629ee71ef16d6bf99ed5",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "not_applicable",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    },
+    {
+      "id": "voucher_split",
+      "name": "通用凭证检查情况表(分借贷方)",
+      "kind": "voucher_test",
+      "file": "通用凭证检查情况表(分借贷方).exl",
+      "sha256": "9b20be54f0f7cb8141175731c95557a04f114a7d52fa51cc274ea9284db7d996",
+      "parse_status": {
+        "columns": "ok",
+        "regions": "ok",
+        "header_texts": "heuristic",
+        "formulas": "not_applicable",
+        "merges": "unparsed"
+      },
+      "unparsed_count": 3
+    }
+  ]
+}

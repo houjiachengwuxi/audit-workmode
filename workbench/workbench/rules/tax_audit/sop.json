@@ -1,0 +1,56 @@
+{
+ "schema": "tax-audit-sop/1",
+ "status": "skeleton",
+ "type_id": "TL-1",
+ "display_name": "企业所得税汇算清缴",
+ "created_at": "2026-11-20",
+ "note": "骨架版：环节/底稿/门禁参照专项审计 SOP（SPEC-033）范式预留，落地时逐环节补齐后 status→active；不臆造规程细节",
+ "regulatory_basis": [
+  "《中华人民共和国企业所得税法》及其实施条例（名称待法务核对版本）",
+  "国家税务总局关于企业所得税年度纳税申报的公告（表样版本待钉，A100000/A101010... 以申报年度为准）"
+ ],
+ "stages": [
+  {
+   "stage": "1",
+   "name": "接受委托与基准确认",
+   "detail": "确认纳税年度、申报主体类型（一般企业/金融/事业单位）与适用申报表版本",
+   "workpapers": [],
+   "status": "skeleton"
+  },
+  {
+   "stage": "2",
+   "name": "申报表数据取得",
+   "detail": "取得被审计单位年度申报表（A100000 主表 + 各附表），建立申报表数据域（当前软件无此读取器，待 SP2）",
+   "workpapers": [],
+   "status": "skeleton"
+  },
+  {
+   "stage": "3",
+   "name": "审定表编制（G 表）",
+   "detail": "会计未审数 + 会计调整 = 企业申报数；税务审定数行业自适应（G101/G102/G300）——链路见东林OS文档§4.2.4",
+   "workpapers": [],
+   "status": "skeleton"
+  },
+  {
+   "stage": "4",
+   "name": "风险规则核查（53 条）",
+   "detail": "对申报表数据逐条求值触发公式（rules/tax_audit/recon_rules.json），输出 X9 式自检清单；求值引擎待 SP3",
+   "workpapers": [],
+   "status": "skeleton"
+  },
+  {
+   "stage": "5",
+   "name": "沟通调整与报告",
+   "detail": "触发项与委托方沟通、税务调整建议、出具汇算清缴报告（报告骨架待补）",
+   "workpapers": [],
+   "status": "skeleton"
+  }
+ ],
+ "gates": [],
+ "ai_boundary": "AI 只做数据核对与提示，税务调整建议必须经税务复核人确认（与专项审计 ai_boundary 同口径，细则待补）",
+ "human_points": [
+  "申报表版本与表样钉定",
+  "触发项的处理结论（调整/留存/忽略）",
+  "报告签发"
+ ]
+}

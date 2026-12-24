@@ -62,11 +62,15 @@ $allRoles = @($wf.roles.PSObject.Properties | ForEach-Object { $_.Name })
 
 # --- resolve toolkit / node -------------------------------------------------
 if (-not $Toolkit) {
-  $candidate = Join-Path (Split-Path -Parent $Root) "_toolkit"
-  if (Test-Path -LiteralPath (Join-Path $candidate "skills")) { $Toolkit = $candidate }
+  foreach ($candidate in @(
+    (Join-Path $Root "toolkit"),
+    (Join-Path (Split-Path -Parent $Root) "_toolkit")
+  )) {
+    if (Test-Path -LiteralPath (Join-Path $candidate "tools\engine.mjs")) { $Toolkit = $candidate; break }
+  }
 }
 if (-not $Toolkit -or -not (Test-Path -LiteralPath $Toolkit)) {
-  throw "Cannot locate _toolkit. Set WORKMODE_TOOLKIT (or pass -Toolkit) to the toolkit folder."
+  throw "Cannot locate toolkit. Set WORKMODE_TOOLKIT (or pass -Toolkit) to the toolkit folder."
 }
 if (-not $NodeExe) {
   $nodeCmd = Get-Command node -ErrorAction SilentlyContinue
@@ -121,6 +125,9 @@ $launcherNeeds = @{
   "a4wp"          = @("{{TOOLKIT}}", "{{PYTHON}}")
   "mcp-doctor"    = @("{{PYTHON}}", "{{MCP_SERVER}}")
   "mcp-workbench" = @("{{PYTHON}}", "{{MCP_SERVER}}")
+  "audit"         = @("{{PYTHON}}")
+  "knowledge"     = @("{{PYTHON}}")
+  "audit-worker"  = @("{{NODE}}")
 }
 $tmplDir = Join-Path $Root "toolkit\bin"
 $templates = @(Get-ChildItem -LiteralPath $tmplDir -Filter "*.cmd.tmpl" -File | Sort-Object Name)

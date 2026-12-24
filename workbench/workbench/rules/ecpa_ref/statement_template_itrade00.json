@@ -1,0 +1,1151 @@
+{
+  "meta": {
+    "description": "财务报表编制映射模板（行政会计制度）——由 eCPA 报表定义原样转译",
+    "system": "行政会计制度",
+    "standard": "行政会计制度",
+    "source": "eCPA 模板库 model-sys.json：QuickReport(itrade_id=0) + QuickReportItem；SubType 0/1=资产负债表两侧、2=收入支出表",
+    "itrade_id": 0,
+    "kmlevel": "3,2,2,0,0,0",
+    "verified": false,
+    "verification_note": "**源自 eCPA 报表定义，未经真实账套实测**。仅《小企业会计准则》《民间非营利组织会计制度》两套有实测样本。",
+    "translation_rules": "SubType 0→资产方、1→负债与权益方、2→第二张报表；SubItemType=0 取 AccountCode（Relation 0=加/1=减）；SubItemType=1 取 Formula（#N = 组内第 N 行）；NeedSum 仅作留痕，小计关系一律取自公式原文。",
+    "reconstructed_rows": {
+      "资产总计": [
+        "A一、资产类",
+        "A小计",
+        "A五、支出类",
+        "A小计__14",
+        "A其它"
+      ],
+      "负债和净资产总计": [
+        "L小计",
+        "L三、净资产类",
+        "L小计__11",
+        "L四、收入类",
+        "L小计__17"
+      ]
+    },
+    "reconstructed_subtotals": [],
+    "reconstructed_subtotals_note": "eCPA 中这些「XX合计」行是表体固定单元格求和（NeedSum=False、无 QuickReportItem），转译后为空科目行；此处按该行上方未被引用的小节补成小计，不猜测构成。",
+    "reconstructed_note": "eCPA 的 QuickReport 未包含报表「总计」行（软件以表体固定单元格求和）。为便于引擎按同一口径校验，此处按标准报表格式以「各顶层小节（未被任何小计引用的行）之和」重建总计行；重建构成见 reconstructed_rows。",
+    "hidden_rows": 12,
+    "hidden_note": "eCPA 报表含空行占位（原样保留以对齐公式序号），模板中标记 hidden=true，引擎只计算不输出。",
+    "formula_warnings": [],
+    "formula_warnings_note": "公式中出现**组内越界**序号时，该引用无法映射到行，已丢弃并在此逐条登记；未出现的制度表示全部序号合法。",
+    "forward_reference_rows": [],
+    "forward_reference_note": "这些行的公式引用了**排在它之后**的行（报表版式把净额/小计行写在构成行之上）。引擎按依赖迭代求解，可正确取值；此处如实登记，便于人工复核版式。",
+    "generated_at": "2026-10-17"
+  },
+  "balance_sheet": {
+    "name": "资产负债表",
+    "checks": {
+      "total_assets": "资产总计",
+      "total_liab_equity": "负债和净资产总计"
+    },
+    "rows": [
+      {
+        "key": "A一、资产类",
+        "name": "一、资产类",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 826
+        }
+      },
+      {
+        "key": "A现金",
+        "name": "现金",
+        "kind": "item",
+        "accounts": [
+          [
+            "101",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "101",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 827
+        }
+      },
+      {
+        "key": "A银行存款",
+        "name": "银行存款",
+        "kind": "item",
+        "accounts": [
+          [
+            "102",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "102",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 828
+        }
+      },
+      {
+        "key": "A有价证券",
+        "name": "有价证券",
+        "kind": "item",
+        "accounts": [
+          [
+            "103",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "103",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 829
+        }
+      },
+      {
+        "key": "A暂付款",
+        "name": "暂付款",
+        "kind": "item",
+        "accounts": [
+          [
+            "104",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "104",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 830
+        }
+      },
+      {
+        "key": "A库存材料",
+        "name": "库存材料",
+        "kind": "item",
+        "accounts": [
+          [
+            "105",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "105",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 831
+        }
+      },
+      {
+        "key": "A固定资产",
+        "name": "固定资产",
+        "kind": "item",
+        "accounts": [
+          [
+            "106",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "106",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 832
+        }
+      },
+      {
+        "key": "A小计",
+        "name": "小计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A现金",
+            1
+          ],
+          [
+            "A银行存款",
+            1
+          ],
+          [
+            "A有价证券",
+            1
+          ],
+          [
+            "A暂付款",
+            1
+          ],
+          [
+            "A库存材料",
+            1
+          ],
+          [
+            "A固定资产",
+            1
+          ]
+        ],
+        "formula": "sum(#2:#7)",
+        "meta": {
+          "rownum": null,
+          "direction": "借",
+          "need_sum": true,
+          "source_item_id": 833
+        }
+      },
+      {
+        "key": "AR9",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 834
+        },
+        "hidden": true
+      },
+      {
+        "key": "A五、支出类",
+        "name": "五、支出类",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 835
+        }
+      },
+      {
+        "key": "A经费支出",
+        "name": "经费支出",
+        "kind": "item",
+        "accounts": [
+          [
+            "501",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "501",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 836
+        }
+      },
+      {
+        "key": "A拨出经费",
+        "name": "拨出经费",
+        "kind": "item",
+        "accounts": [
+          [
+            "502",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "502",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 837
+        }
+      },
+      {
+        "key": "A结转自筹基建",
+        "name": "结转自筹基建",
+        "kind": "item",
+        "accounts": [
+          [
+            "505",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "505",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 838
+        }
+      },
+      {
+        "key": "A小计__14",
+        "name": "小计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A经费支出",
+            1
+          ],
+          [
+            "A拨出经费",
+            1
+          ],
+          [
+            "A结转自筹基建",
+            1
+          ]
+        ],
+        "formula": "sum(#11:#13)",
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 839
+        }
+      },
+      {
+        "key": "AR15",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 840
+        },
+        "hidden": true
+      },
+      {
+        "key": "A其它",
+        "name": "其它",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 841
+        }
+      },
+      {
+        "key": "AR17",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 842
+        },
+        "hidden": true
+      },
+      {
+        "key": "资产总计",
+        "name": "资产总计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A一、资产类",
+            1
+          ],
+          [
+            "A小计",
+            1
+          ],
+          [
+            "A五、支出类",
+            1
+          ],
+          [
+            "A小计__14",
+            1
+          ],
+          [
+            "A其它",
+            1
+          ]
+        ],
+        "reconstructed": true,
+        "from_roots": [
+          "A一、资产类",
+          "A小计",
+          "A五、支出类",
+          "A小计__14",
+          "A其它"
+        ]
+      },
+      {
+        "key": "L二、负债类",
+        "name": "二、负债类",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 843
+        }
+      },
+      {
+        "key": "L应缴预算款",
+        "name": "应缴预算款",
+        "kind": "item",
+        "accounts": [
+          [
+            "201",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "201",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 844
+        }
+      },
+      {
+        "key": "L应缴财政专户款",
+        "name": "应缴财政专户款",
+        "kind": "item",
+        "accounts": [
+          [
+            "202",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "202",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 845
+        }
+      },
+      {
+        "key": "L暂存款",
+        "name": "暂存款",
+        "kind": "item",
+        "accounts": [
+          [
+            "203",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "203",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 846
+        }
+      },
+      {
+        "key": "L小计",
+        "name": "小计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L二、负债类",
+            1
+          ],
+          [
+            "L应缴预算款",
+            1
+          ],
+          [
+            "L应缴财政专户款",
+            1
+          ],
+          [
+            "L暂存款",
+            1
+          ]
+        ],
+        "formula": "sum(#1:#4)",
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 847
+        }
+      },
+      {
+        "key": "LR6",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 848
+        },
+        "hidden": true
+      },
+      {
+        "key": "L三、净资产类",
+        "name": "三、净资产类",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 849
+        }
+      },
+      {
+        "key": "L固定基金",
+        "name": "固定基金",
+        "kind": "item",
+        "accounts": [
+          [
+            "301",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "301",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 850
+        }
+      },
+      {
+        "key": "L结余",
+        "name": "结余",
+        "kind": "item",
+        "accounts": [
+          [
+            "303",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "303",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 851
+        }
+      },
+      {
+        "key": "LR10",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 852
+        },
+        "hidden": true
+      },
+      {
+        "key": "L小计__11",
+        "name": "小计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L固定基金",
+            1
+          ],
+          [
+            "L结余",
+            1
+          ],
+          [
+            "LR10",
+            1
+          ]
+        ],
+        "formula": "sum(#8:#10)",
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 853
+        }
+      },
+      {
+        "key": "LR12",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 854
+        },
+        "hidden": true
+      },
+      {
+        "key": "L四、收入类",
+        "name": "四、收入类",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 855
+        }
+      },
+      {
+        "key": "L拨入经费",
+        "name": "拨入经费",
+        "kind": "item",
+        "accounts": [
+          [
+            "401",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "401",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 856
+        }
+      },
+      {
+        "key": "L预算外资金收入",
+        "name": "预算外资金收入",
+        "kind": "item",
+        "accounts": [
+          [
+            "404",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "404",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 857
+        }
+      },
+      {
+        "key": "L其他收入",
+        "name": "其他收入",
+        "kind": "item",
+        "accounts": [
+          [
+            "407",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "407",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 858
+        }
+      },
+      {
+        "key": "L小计__17",
+        "name": "小计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L拨入经费",
+            1
+          ],
+          [
+            "L预算外资金收入",
+            1
+          ],
+          [
+            "L其他收入",
+            1
+          ]
+        ],
+        "formula": "sum(#14:#16)",
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 859
+        }
+      },
+      {
+        "key": "负债和净资产总计",
+        "name": "负债和净资产总计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L小计",
+            1
+          ],
+          [
+            "L三、净资产类",
+            1
+          ],
+          [
+            "L小计__11",
+            1
+          ],
+          [
+            "L四、收入类",
+            1
+          ],
+          [
+            "L小计__17",
+            1
+          ]
+        ],
+        "reconstructed": true,
+        "from_roots": [
+          "L小计",
+          "L三、净资产类",
+          "L小计__11",
+          "L四、收入类",
+          "L小计__17"
+        ]
+      }
+    ]
+  },
+  "income_statement": {
+    "name": "收入支出表",
+    "closing_markers": [],
+    "rows": [
+      {
+        "key": "P[收入项目]",
+        "name": "[收入项目]",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 860
+        }
+      },
+      {
+        "key": "P拨入经费",
+        "name": "拨入经费",
+        "kind": "item",
+        "accounts": [
+          [
+            "401",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": null,
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 861
+        }
+      },
+      {
+        "key": "P其中：专项经费",
+        "name": "其中：专项经费",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 862
+        }
+      },
+      {
+        "key": "P预算外资金收入",
+        "name": "预算外资金收入",
+        "kind": "item",
+        "accounts": [
+          [
+            "404",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": null,
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 863
+        }
+      },
+      {
+        "key": "P其中：专项经费__5",
+        "name": "其中：专项经费",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 864
+        }
+      },
+      {
+        "key": "P其他收入",
+        "name": "其他收入",
+        "kind": "item",
+        "accounts": [
+          [
+            "407",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": null,
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 865
+        }
+      },
+      {
+        "key": "PR7",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 866
+        },
+        "hidden": true
+      },
+      {
+        "key": "P收入总计",
+        "name": "收入总计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "P拨入经费",
+            1
+          ],
+          [
+            "P预算外资金收入",
+            1
+          ],
+          [
+            "P其他收入",
+            1
+          ]
+        ],
+        "formula": "#2+#4+#6",
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 867
+        }
+      },
+      {
+        "key": "PR9",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 868
+        },
+        "hidden": true
+      },
+      {
+        "key": "P[支出项目]",
+        "name": "[支出项目]",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 869
+        }
+      },
+      {
+        "key": "P拨出经费",
+        "name": "拨出经费",
+        "kind": "item",
+        "accounts": [
+          [
+            "502",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 870
+        }
+      },
+      {
+        "key": "P经费支出",
+        "name": "经费支出",
+        "kind": "item",
+        "accounts": [
+          [
+            "501",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 871
+        }
+      },
+      {
+        "key": "P其中：经常性支出",
+        "name": "其中：经常性支出",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 872
+        }
+      },
+      {
+        "key": "P专项支出",
+        "name": "专项支出",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 873
+        }
+      },
+      {
+        "key": "PR15",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 874
+        },
+        "hidden": true
+      },
+      {
+        "key": "P结转自筹基建",
+        "name": "结转自筹基建",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 875
+        }
+      },
+      {
+        "key": "P支出总计",
+        "name": "支出总计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "P拨出经费",
+            1
+          ],
+          [
+            "P经费支出",
+            1
+          ],
+          [
+            "P专项支出",
+            1
+          ],
+          [
+            "PR15",
+            1
+          ],
+          [
+            "P结转自筹基建",
+            1
+          ]
+        ],
+        "formula": "#11+#12+#14+#15+#16",
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 876
+        }
+      },
+      {
+        "key": "PR18",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 877
+        },
+        "hidden": true
+      },
+      {
+        "key": "P[结余项目]",
+        "name": "[结余项目]",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 878
+        }
+      },
+      {
+        "key": "PR20",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 884
+        },
+        "hidden": true
+      },
+      {
+        "key": "P结转当年结余",
+        "name": "结转当年结余",
+        "kind": "subtotal",
+        "items": [
+          [
+            "P收入总计",
+            1
+          ],
+          [
+            "P支出总计",
+            -1
+          ]
+        ],
+        "formula": "#8-#17",
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 885
+        }
+      },
+      {
+        "key": "P其中：专项结余",
+        "name": "其中：专项结余",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 886
+        }
+      },
+      {
+        "key": "P以前年度结余",
+        "name": "以前年度结余",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 887
+        }
+      },
+      {
+        "key": "P累计结余",
+        "name": "累计结余",
+        "kind": "subtotal",
+        "items": [
+          [
+            "P结转当年结余",
+            1
+          ],
+          [
+            "P以前年度结余",
+            1
+          ]
+        ],
+        "formula": "#21+#23",
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 888
+        }
+      },
+      {
+        "key": "PR25",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 889
+        },
+        "hidden": true
+      }
+    ]
+  },
+  "cash_flow": {
+    "name": "现金流量表",
+    "cash_accounts": [
+      "101",
+      "102"
+    ],
+    "activities": [
+      {
+        "key": "经营",
+        "name": "经营活动",
+        "prefixes": [
+          "103",
+          "104",
+          "105",
+          "106",
+          "201",
+          "202",
+          "203",
+          "205",
+          "304",
+          "401",
+          "403",
+          "404",
+          "501",
+          "502",
+          "504",
+          "505",
+          "506",
+          "507"
+        ],
+        "note": "参考模板按科目名称关键词自动分类（启发式，未实测）"
+      },
+      {
+        "key": "投资",
+        "name": "投资活动",
+        "prefixes": [
+          "107"
+        ],
+        "note": "参考模板按科目名称关键词自动分类（启发式，未实测）"
+      },
+      {
+        "key": "筹资",
+        "name": "筹资活动",
+        "prefixes": [
+          "301",
+          "302",
+          "303",
+          "402"
+        ],
+        "note": "参考模板按科目名称关键词自动分类（启发式，未实测）"
+      }
+    ],
+    "default_activity": "经营",
+    "mapping_note": "参考级模板：活动分类由科目名称关键词启发式生成（非 eCPA 原数据），仅作初稿，必须在获得真实账套后逐条复核；引擎仍按科目对应法分摊。"
+  }
+}

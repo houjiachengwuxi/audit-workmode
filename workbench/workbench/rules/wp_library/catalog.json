@@ -1,0 +1,486 @@
+{
+  "schema": "wp-master/1",
+  "library_root": "[local-path-omitted]",
+  "templates_ini": {
+    "categories": [
+      {
+        "name": "明细表及审定表模板",
+        "kind": "audit_or_detail",
+        "files": [
+          {
+            "file": "通用明细表",
+            "description": "适用于资产负债表科目的通用明细表格式。"
+          },
+          {
+            "file": "通用明细表-损益",
+            "description": "适用于利润表科目的通用明细表格式。"
+          },
+          {
+            "file": "往来科目明细表(三年帐龄)",
+            "description": "在小企业模板中默认使用此格式，提供了外币、帐龄（三年）、往来户外币检查等多个附加的实用功能。"
+          },
+          {
+            "file": "往来科目明细表(五年帐龄)",
+            "description": "提供提供外币、帐龄（五年）、帐龄调整等多个附加的实用功能。"
+          },
+          {
+            "file": "通用审定表-借方",
+            "description": "适用于资产负债表借方科目的通用审定表格式。"
+          },
+          {
+            "file": "通用审定表-贷方",
+            "description": "适用于资产负债表贷方科目的通用审定表格式。"
+          },
+          {
+            "file": "通用审定表-损益借方",
+            "description": "适用于利润表借方科目的通用审定表格式。"
+          },
+          {
+            "file": "通用审定表-损益贷方",
+            "description": "适用于利润表贷方科目的通用审定表格式。"
+          }
+        ]
+      },
+      {
+        "name": "可选格式的询证函",
+        "kind": "unknown",
+        "files": [
+          {
+            "file": "函证清单及函证结果汇总表(中注协)",
+            "description": "在中注协指南模板和小企业模板中默认使用此格式，并有选择函证金额和编号格式的功能。"
+          },
+          {
+            "file": "往来款项函询情况表(传统格式)",
+            "description": "比较老的经典函证格式。"
+          },
+          {
+            "file": "往来款项函询情况表(混合格式)",
+            "description": "混合了应收应付项目的经典函证格式，注意：本底稿生成时，只能生成当前科目的数据，其他科目如有串户需要手工补充。"
+          },
+          {
+            "file": "往来款项函询情况表(中英文)",
+            "description": "推荐给外资企业使用的外币询证函格式，请先通过工具菜单下的其他工具检查是否正确设置了事务所英文名称等信息。（本表格由苏州安信会计师事务所提供）。"
+          }
+        ]
+      },
+      {
+        "name": "可选格式的凭证抽查表",
+        "kind": "unknown",
+        "files": [
+          {
+            "file": "模板科目凭证抽查表(单列金额)",
+            "description": "默认凭证抽查表格式，显示对应科目及本科目发生额。"
+          },
+          {
+            "file": "模板科目凭证抽查表(分借贷方)",
+            "description": "默认凭证抽查表格式，显示对应科目及本科目分借贷方的发生额。"
+          },
+          {
+            "file": "模板科目凭证抽查表(带往来)",
+            "description": "显示对应科目及本科目分借贷方的发生额，同时显示对应的辅助项目(如果有的话)，适合做往来类科目的抽查。"
+          },
+          {
+            "file": "模板科目凭证抽查表(外币金额)",
+            "description": "除了本位币信息外，还显示了外币金额和对应的外币币种。（此功能需要凭证使用“链接”模式连到查证系统或手工打开查证账套，否则外币部分不能生成）。"
+          },
+          {
+            "file": "模板科目凭证抽查表(自选列)",
+            "description": "通用凭证抽查表，提供了外币、往来、单列、多列等多种方式的自助选择；请双击表格左上角自己设置格式。"
+          },
+          {
+            "file": "模板科目凭证抽查表(完整凭证)",
+            "description": "通用凭证抽查表，显示完整的凭证，提供了一级科目、明细科目（包含往来）、外币、单列、多列等多种方式的自助选择；请双击表格左上角自己设置格式（外币功能需要凭证使用“链接”模式连到查证系统或手工打开查证账套）。"
+          }
+        ]
+      }
+    ],
+    "category_count": 3,
+    "file_count": 18
+  },
+  "master_count": 36,
+  "engine_counts": {
+    "exl": 18,
+    "xls": 18
+  },
+  "kind_counts": {
+    "voucher_test": 12,
+    "audit": 8,
+    "confirmation_letter": 6,
+    "detail_aging": 4,
+    "detail": 4,
+    "confirmation_summary": 2
+  },
+  "check_formula_total": 36,
+  "unknown_files": [],
+  "master_ids": [
+    "aging_3y",
+    "aging_3y",
+    "aging_5y",
+    "aging_5y",
+    "audit_credit",
+    "audit_credit",
+    "audit_debit",
+    "audit_debit",
+    "audit_pl_credit",
+    "audit_pl_credit",
+    "audit_pl_debit",
+    "audit_pl_debit",
+    "confirmation_bilingual",
+    "confirmation_bilingual",
+    "confirmation_mixed",
+    "confirmation_mixed",
+    "confirmation_summary",
+    "confirmation_summary",
+    "confirmation_traditional",
+    "confirmation_traditional",
+    "detail_credit",
+    "detail_credit",
+    "detail_debit",
+    "detail_debit",
+    "voucher_counterparty",
+    "voucher_counterparty",
+    "voucher_custom",
+    "voucher_custom",
+    "voucher_foreign",
+    "voucher_foreign",
+    "voucher_full",
+    "voucher_full",
+    "voucher_single",
+    "voucher_single",
+    "voucher_split",
+    "voucher_split"
+  ],
+  "entries": [
+    {
+      "id": "confirmation_summary",
+      "engine": "exl",
+      "xml": "函证清单及函证结果汇总表(中注协).exl.XML",
+      "master": "函证清单及函证结果汇总表(中注协).exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "confirmation_bilingual",
+      "engine": "exl",
+      "xml": "往来款项函询情况表(中英文).exl.XML",
+      "master": "往来款项函询情况表(中英文).exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "confirmation_traditional",
+      "engine": "exl",
+      "xml": "往来款项函询情况表(传统格式).exl.XML",
+      "master": "往来款项函询情况表(传统格式).exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "confirmation_mixed",
+      "engine": "exl",
+      "xml": "往来款项函询情况表(混合格式).exl.XML",
+      "master": "往来款项函询情况表(混合格式).exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "aging_3y",
+      "engine": "exl",
+      "xml": "往来科目明细表(三年帐龄).exl.XML",
+      "master": "往来科目明细表(三年帐龄).exl",
+      "evb": "往来科目明细表(三年帐龄).exl.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "aging_5y",
+      "engine": "exl",
+      "xml": "往来科目明细表(五年帐龄).exl.XML",
+      "master": "往来科目明细表(五年帐龄).exl",
+      "evb": "往来科目明细表(五年帐龄).exl.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_split",
+      "engine": "exl",
+      "xml": "模板科目凭证抽查表(分借贷方).exl.XML",
+      "master": "模板科目凭证抽查表(分借贷方).exl",
+      "evb": "模板科目凭证抽查表(分借贷方).exl.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_single",
+      "engine": "exl",
+      "xml": "模板科目凭证抽查表(单列金额).exl.XML",
+      "master": "模板科目凭证抽查表(单列金额).exl",
+      "evb": "模板科目凭证抽查表(单列金额).exl.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_foreign",
+      "engine": "exl",
+      "xml": "模板科目凭证抽查表(外币金额).exl.XML",
+      "master": "模板科目凭证抽查表(外币金额).exl",
+      "evb": "模板科目凭证抽查表(外币金额).exl.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_full",
+      "engine": "exl",
+      "xml": "模板科目凭证抽查表(完整凭证).exl.XML",
+      "master": "模板科目凭证抽查表(完整凭证).exl",
+      "evb": "模板科目凭证抽查表(完整凭证).exl.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_counterparty",
+      "engine": "exl",
+      "xml": "模板科目凭证抽查表(带往来).exl.XML",
+      "master": "模板科目凭证抽查表(带往来).exl",
+      "evb": "模板科目凭证抽查表(带往来).exl.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_custom",
+      "engine": "exl",
+      "xml": "模板科目凭证抽查表(自选列).exl.XML",
+      "master": "模板科目凭证抽查表(自选列).exl",
+      "evb": "模板科目凭证抽查表(自选列).exl.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "audit_debit",
+      "engine": "exl",
+      "xml": "通用审定表-借方.exl.XML",
+      "master": "通用审定表-借方.exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "audit_pl_debit",
+      "engine": "exl",
+      "xml": "通用审定表-损益借方.exl.XML",
+      "master": "通用审定表-损益借方.exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "audit_pl_credit",
+      "engine": "exl",
+      "xml": "通用审定表-损益贷方.exl.XML",
+      "master": "通用审定表-损益贷方.exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "audit_credit",
+      "engine": "exl",
+      "xml": "通用审定表-贷方.exl.XML",
+      "master": "通用审定表-贷方.exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "detail_credit",
+      "engine": "exl",
+      "xml": "通用明细表-损益.exl.XML",
+      "master": "通用明细表-损益.exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "detail_debit",
+      "engine": "exl",
+      "xml": "通用明细表.exl.XML",
+      "master": "通用明细表.exl",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "confirmation_summary",
+      "engine": "xls",
+      "xml": "函证清单及函证结果汇总表(中注协).xls.XML",
+      "master": "函证清单及函证结果汇总表(中注协).xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "confirmation_bilingual",
+      "engine": "xls",
+      "xml": "往来款项函询情况表(中英文).xls.XML",
+      "master": "往来款项函询情况表(中英文).xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "confirmation_traditional",
+      "engine": "xls",
+      "xml": "往来款项函询情况表(传统格式).xls.XML",
+      "master": "往来款项函询情况表(传统格式).xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "confirmation_mixed",
+      "engine": "xls",
+      "xml": "往来款项函询情况表(混合格式).xls.XML",
+      "master": "往来款项函询情况表(混合格式).xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "aging_3y",
+      "engine": "xls",
+      "xml": "往来科目明细表(三年帐龄).xls.XML",
+      "master": "往来科目明细表(三年帐龄).xls",
+      "evb": "往来科目明细表(三年帐龄).xls.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "aging_5y",
+      "engine": "xls",
+      "xml": "往来科目明细表(五年帐龄).xls.XML",
+      "master": "往来科目明细表(五年帐龄).xls",
+      "evb": "往来科目明细表(五年帐龄).xls.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_split",
+      "engine": "xls",
+      "xml": "模板科目凭证抽查表(分借贷方).xls.XML",
+      "master": "模板科目凭证抽查表(分借贷方).xls",
+      "evb": "模板科目凭证抽查表(分借贷方).xls.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_single",
+      "engine": "xls",
+      "xml": "模板科目凭证抽查表(单列金额).xls.XML",
+      "master": "模板科目凭证抽查表(单列金额).xls",
+      "evb": "模板科目凭证抽查表(单列金额).xls.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_foreign",
+      "engine": "xls",
+      "xml": "模板科目凭证抽查表(外币金额).xls.XML",
+      "master": "模板科目凭证抽查表(外币金额).xls",
+      "evb": "模板科目凭证抽查表(外币金额).xls.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_full",
+      "engine": "xls",
+      "xml": "模板科目凭证抽查表(完整凭证).xls.XML",
+      "master": "模板科目凭证抽查表(完整凭证).xls",
+      "evb": "模板科目凭证抽查表(完整凭证).xls.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_counterparty",
+      "engine": "xls",
+      "xml": "模板科目凭证抽查表(带往来).xls.XML",
+      "master": "模板科目凭证抽查表(带往来).xls",
+      "evb": "模板科目凭证抽查表(带往来).xls.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "voucher_custom",
+      "engine": "xls",
+      "xml": "模板科目凭证抽查表(自选列).xls.XML",
+      "master": "模板科目凭证抽查表(自选列).xls",
+      "evb": "模板科目凭证抽查表(自选列).xls.evb",
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "audit_debit",
+      "engine": "xls",
+      "xml": "通用审定表-借方.xls.XML",
+      "master": "通用审定表-借方.xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "audit_pl_debit",
+      "engine": "xls",
+      "xml": "通用审定表-损益借方.xls.XML",
+      "master": "通用审定表-损益借方.xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "audit_pl_credit",
+      "engine": "xls",
+      "xml": "通用审定表-损益贷方.xls.XML",
+      "master": "通用审定表-损益贷方.xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "audit_credit",
+      "engine": "xls",
+      "xml": "通用审定表-贷方.xls.XML",
+      "master": "通用审定表-贷方.xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "detail_credit",
+      "engine": "xls",
+      "xml": "通用明细表-损益.xls.XML",
+      "master": "通用明细表-损益.xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    },
+    {
+      "id": "detail_debit",
+      "engine": "xls",
+      "xml": "通用明细表.xls.XML",
+      "master": "通用明细表.xls",
+      "evb": null,
+      "status": "complete",
+      "notes": []
+    }
+  ],
+  "suites": {
+    "package_count": 47,
+    "with_eadt": 21,
+    "with_template_dir": 21,
+    "with_ss6": 20
+  },
+  "honesty_statement": "本目录由安装库 XML 描述符（权威结构）与 .exl 二进制扫描（命名区域/签核位）合成。XML 的 RelationSet 数据源代码词典、合并单元格、.xls 版式未解码，均已逐项登记。"
+}

@@ -1,0 +1,120 @@
+{
+  "schema": "wp-layout/1",
+  "library_dir": "[local-path-omitted]",
+  "layout_root": "[local-path-omitted]",
+  "master_count": 18,
+  "with_layout": 18,
+  "missing_layout": 0,
+  "merge_total": 210,
+  "missing": [],
+  "items": [
+    {
+      "id": "aging_3y",
+      "name": "往来科目明细表(三年帐龄)",
+      "has_layout": true,
+      "columns": 16
+    },
+    {
+      "id": "aging_5y",
+      "name": "往来科目明细表(五年帐龄)",
+      "has_layout": true,
+      "columns": 20
+    },
+    {
+      "id": "audit_credit",
+      "name": "通用审定表-贷方",
+      "has_layout": true,
+      "columns": 8
+    },
+    {
+      "id": "audit_debit",
+      "name": "通用审定表-借方",
+      "has_layout": true,
+      "columns": 8
+    },
+    {
+      "id": "audit_pl_credit",
+      "name": "通用审定表-损益贷方",
+      "has_layout": true,
+      "columns": 6
+    },
+    {
+      "id": "audit_pl_debit",
+      "name": "通用审定表-损益借方",
+      "has_layout": true,
+      "columns": 6
+    },
+    {
+      "id": "confirmation_bilingual",
+      "name": "往来款项函询情况表(中英文)",
+      "has_layout": true,
+      "columns": 3
+    },
+    {
+      "id": "confirmation_mixed",
+      "name": "往来款项函询情况表(混合格式)",
+      "has_layout": true,
+      "columns": 10
+    },
+    {
+      "id": "confirmation_summary",
+      "name": "函证清单及函证结果汇总表(中注协)",
+      "has_layout": true,
+      "columns": 9
+    },
+    {
+      "id": "confirmation_traditional",
+      "name": "往来款项函询情况表(传统格式)",
+      "has_layout": true,
+      "columns": 3
+    },
+    {
+      "id": "detail_credit",
+      "name": "通用明细表-损益",
+      "has_layout": true,
+      "columns": 5
+    },
+    {
+      "id": "detail_debit",
+      "name": "通用明细表",
+      "has_layout": true,
+      "columns": 7
+    },
+    {
+      "id": "voucher_counterparty",
+      "name": "模板科目凭证抽查表(带往来)",
+      "has_layout": true,
+      "columns": 13
+    },
+    {
+      "id": "voucher_custom",
+      "name": "模板科目凭证抽查表(自选列)",
+      "has_layout": true,
+      "columns": 17
+    },
+    {
+      "id": "voucher_foreign",
+      "name": "模板科目凭证抽查表(外币金额)",
+      "has_layout": true,
+      "columns": 13
+    },
+    {
+      "id": "voucher_full",
+      "name": "模板科目凭证抽查表(完整凭证)",
+      "has_layout": true,
+      "columns": 17
+    },
+    {
+      "id": "voucher_single",
+      "name": "模板科目凭证抽查表(单列金额)",
+      "has_layout": true,
+      "columns": 11
+    },
+    {
+      "id": "voucher_split",
+      "name": "模板科目凭证抽查表(分借贷方)",
+      "has_layout": true,
+      "columns": 12
+    }
+  ]
+}

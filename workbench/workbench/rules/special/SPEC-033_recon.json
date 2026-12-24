@@ -1,0 +1,35 @@
+{
+ "schema": "special-recon/1",
+ "type_id": "SPEC-033",
+ "items": [
+  {
+   "rule_id": "R-S01",
+   "name": "归集表分项合计=研发费用总额",
+   "kind": "parts_sum",
+   "workpaper": "33-01",
+   "severity": "stop"
+  },
+  {
+   "rule_id": "R-S02",
+   "name": "高新收入占比≥60%",
+   "kind": "ratio_min",
+   "workpaper": "33-03",
+   "severity": "stop"
+  },
+  {
+   "rule_id": "R-S03",
+   "name": "费用化+资本化=研发支出合计",
+   "kind": "cross_equal",
+   "workpaper": "33-01",
+   "severity": "一般"
+  },
+  {
+   "rule_id": "R-S04",
+   "name": "抽查金额合计 ≤ 直接投入发生额",
+   "kind": "sample_le_base",
+   "workpaper": "33-02",
+   "base_expr": "QMYE(\"43010102\")",
+   "severity": "一般"
+  }
+ ]
+}

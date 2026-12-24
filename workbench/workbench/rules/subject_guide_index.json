@@ -1,0 +1,539 @@
+{
+ "schema": "workbench/subject_guide_index@1",
+ "source": "[local-path-omitted]",
+ "stats": {
+  "items": 106
+ },
+ "items": [
+  {
+   "level": 2,
+   "code": "",
+   "title": "通用规范"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "一、工作表结构总览"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "二、标题区域规范（行1-7通用）"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "三、程序说明区域规范（行8-9，或有）"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "四、工作记录区域规范（行10起）"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "五、审计说明区域规范"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "六、审计结论区域规范"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "一、货币资金"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "A1",
+   "title": "货币资金审定表"
+  },
+  {
+   "level": 3,
+   "code": "A1-2",
+   "title": "货币资金明细表"
+  },
+  {
+   "level": 3,
+   "code": "A1-3",
+   "title": "现金盘点表"
+  },
+  {
+   "level": 3,
+   "code": "A1-5",
+   "title": "开户清单核对表"
+  },
+  {
+   "level": 3,
+   "code": "A1-6",
+   "title": "银行存款未达账项查验记录"
+  },
+  {
+   "level": 3,
+   "code": "A1-8",
+   "title": "受限货币资金明细表"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二、应收账款"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "A6",
+   "title": "应收账款审定表"
+  },
+  {
+   "level": 3,
+   "code": "A6-2",
+   "title": "应收账款明细表"
+  },
+  {
+   "level": 3,
+   "code": "A6-3",
+   "title": "应收账款函证情况汇总表"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "三、存货"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "A10",
+   "title": "存货审定表"
+  },
+  {
+   "level": 3,
+   "code": "A10-5",
+   "title": "存货出入库截止测试"
+  },
+  {
+   "level": 3,
+   "code": "A10-8",
+   "title": "-1 存货监盘/盘点表"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "四、固定资产"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "A24-3",
+   "title": "固定资产折旧计算表"
+  },
+  {
+   "level": 3,
+   "code": "A24-7",
+   "title": "权证检查"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "五、营业收入"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "D1",
+   "title": "营业收入审定表"
+  },
+  {
+   "level": 3,
+   "code": "D1-1",
+   "title": "主营业务收入明细表（按产品按月）"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "六、营业成本"
+  },
+  {
+   "level": 3,
+   "code": "D2",
+   "title": "营业成本审定表"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "七、费用类（D3-D7）"
+  },
+  {
+   "level": 3,
+   "code": "D3",
+   "title": "-D7 审定表通用列结构"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "八、其他损益类（D8-D17）"
+  },
+  {
+   "level": 3,
+   "code": "D8",
+   "title": "-D17 审定表通用列结构（同损益类审定表）"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "九、应付账款"
+  },
+  {
+   "level": 3,
+   "code": "B6",
+   "title": "应付账款明细表"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十、应付职工薪酬"
+  },
+  {
+   "level": 3,
+   "code": "B9",
+   "title": "应付职工薪酬明细表"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十一、应交税费"
+  },
+  {
+   "level": 3,
+   "code": "B10",
+   "title": "应交税费明细表"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十二、实收资本"
+  },
+  {
+   "level": 3,
+   "code": "C1",
+   "title": "实收资本明细表"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十三、应收利息"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十四、应收股利"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十五、其他流动资产"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十六、投资性房地产"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十七、工程物资"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十八、固定资产清理"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "十九、开发支出"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十、商誉"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十一、待处理财产损溢"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十二、应付票据"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十三、预收款项"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "工作底稿组成"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十四、应付利息"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十五、应付股利"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十六、其他应付款"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十七、应付债券"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十八、长期应付款"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "二十九、递延所得税负债"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "三十、资产减值损失"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "三十一、公允价值变动损益"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "三十二、投资收益"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "三十三、营业外收入"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "三十四、营业外支出"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "三十五、所得税费用"
+  },
+  {
+   "level": 3,
+   "code": "",
+   "title": "实质性程序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "核心控制表"
+  },
+  {
+   "level": 3,
+   "code": "Z6",
+   "title": "审计调整及重分类分录汇总表"
+  },
+  {
+   "level": 3,
+   "code": "Z9",
+   "title": "试算平衡表工作底稿"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "辅系统"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "审计执行顺序"
+  },
+  {
+   "level": 2,
+   "code": "",
+   "title": "数据流"
+  }
+ ]
+}

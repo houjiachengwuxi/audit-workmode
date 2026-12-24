@@ -1,0 +1,733 @@
+{
+  "schema": "wp-template/1",
+  "id": "program_general",
+  "name": "程序表",
+  "kind": "program",
+  "direction": null,
+  "pl": false,
+  "period_field": "BBRQ",
+  "selection_rule": "非损益科目",
+  "source": {
+    "file": "程序表.ss6",
+    "kind": "ss6",
+    "bytes": 39285,
+    "sha256": "cf03ec565102710564689d92352e87ca5290074727fad9db5cbb2f0fbcd6627e",
+    "ecpa_wp_id": null
+  },
+  "columns": [
+    {
+      "seq": 1,
+      "name": "audit_objective",
+      "role": "audit_objective",
+      "label": "审计目标",
+      "row": 2,
+      "col": 16,
+      "value_col": 17
+    },
+    {
+      "seq": 2,
+      "name": "program_item",
+      "role": "program_item",
+      "label": "可供选择的审计程序",
+      "row": 3,
+      "col": 16,
+      "value_col": 17
+    },
+    {
+      "seq": 3,
+      "name": "selected",
+      "role": "selected",
+      "label": "是否选择",
+      "row": 12,
+      "col": 16,
+      "value_col": 17
+    },
+    {
+      "seq": 4,
+      "name": "risk_level",
+      "role": "risk_level",
+      "label": "popup_风险水平",
+      "row": 13,
+      "col": 12,
+      "value_col": 17
+    },
+    {
+      "seq": 5,
+      "name": "index_no",
+      "role": "index_no",
+      "label": "索引号",
+      "row": 13,
+      "col": 16,
+      "value_col": 17
+    }
+  ],
+  "regions": [
+    {
+      "name": "pos_fhrq",
+      "row": 10,
+      "col": 6,
+      "byte_offset": 39037
+    },
+    {
+      "name": "pos_indexno",
+      "row": 12,
+      "col": 6,
+      "byte_offset": 39064
+    },
+    {
+      "name": "pos_itemname",
+      "row": 10,
+      "col": 4,
+      "byte_offset": 39094
+    },
+    {
+      "name": "pos_kjqj",
+      "row": 3,
+      "col": 5,
+      "byte_offset": 39125
+    },
+    {
+      "name": "pos_lblkjqj",
+      "row": 3,
+      "col": 6,
+      "byte_offset": 39152
+    },
+    {
+      "name": "pos_name",
+      "row": 2,
+      "col": 6,
+      "byte_offset": 39182
+    },
+    {
+      "name": "pos_unitname",
+      "row": 3,
+      "col": 2,
+      "byte_offset": 39209
+    },
+    {
+      "name": "pos_zxr",
+      "row": 3,
+      "col": 4,
+      "byte_offset": 39240
+    },
+    {
+      "name": "pos_zxrq",
+      "row": 10,
+      "col": 5,
+      "byte_offset": 39266
+    }
+  ],
+  "layout": {
+    "cells": [
+      {
+        "row": 3,
+        "col": 2,
+        "width": 129,
+        "height": 34,
+        "text": "{Name}",
+        "control": "label",
+        "byte_offset": 30459
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "width": 640,
+        "height": 20,
+        "text": "被审计单位名称",
+        "control": "label",
+        "byte_offset": 30650
+      },
+      {
+        "row": 9,
+        "col": 4,
+        "width": 130,
+        "height": 68,
+        "text": "索引号",
+        "control": "label",
+        "byte_offset": 30961
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "width": 640,
+        "height": 20,
+        "text": "审计项目　名称",
+        "control": "label",
+        "byte_offset": 31153
+      },
+      {
+        "row": 9,
+        "col": 5,
+        "width": 130,
+        "height": 68,
+        "text": "执行人",
+        "control": "label",
+        "byte_offset": 31426
+      },
+      {
+        "row": 11,
+        "col": 5,
+        "width": 130,
+        "height": 68,
+        "text": "日期",
+        "control": "label",
+        "byte_offset": 31537
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "width": 640,
+        "height": 20,
+        "text": "会　计　期　间",
+        "control": "label",
+        "byte_offset": 31739
+      },
+      {
+        "row": 9,
+        "col": 6,
+        "width": 130,
+        "height": 68,
+        "text": "复核人",
+        "control": "label",
+        "byte_offset": 32038
+      },
+      {
+        "row": 11,
+        "col": 6,
+        "width": 130,
+        "height": 68,
+        "text": "日期",
+        "control": "label",
+        "byte_offset": 32149
+      },
+      {
+        "row": 2,
+        "col": 9,
+        "width": 129,
+        "height": 34,
+        "text": "审计目标",
+        "control": "label",
+        "byte_offset": 32526
+      },
+      {
+        "row": 9,
+        "col": 9,
+        "width": 129,
+        "height": 34,
+        "text": "财务报表认定",
+        "control": "label",
+        "byte_offset": 33139
+      },
+      {
+        "row": 9,
+        "col": 10,
+        "width": 4165,
+        "height": 34,
+        "text": "存在",
+        "control": "label",
+        "byte_offset": 34215
+      },
+      {
+        "row": 10,
+        "col": 10,
+        "width": 4165,
+        "height": 34,
+        "text": "完整性",
+        "control": "label",
+        "byte_offset": 34314
+      },
+      {
+        "row": 11,
+        "col": 10,
+        "width": 4165,
+        "height": 34,
+        "text": "权利和义务",
+        "control": "label",
+        "byte_offset": 34415
+      },
+      {
+        "row": 12,
+        "col": 10,
+        "width": 4165,
+        "height": 34,
+        "text": "计价和分摊",
+        "control": "label",
+        "byte_offset": 34520
+      },
+      {
+        "row": 13,
+        "col": 10,
+        "width": 4165,
+        "height": 34,
+        "text": "列报",
+        "control": "label",
+        "byte_offset": 34625
+      },
+      {
+        "row": 2,
+        "col": 11,
+        "width": 4676,
+        "height": 18,
+        "text": "1、审计目标",
+        "control": "label",
+        "byte_offset": 34737
+      },
+      {
+        "row": 4,
+        "col": 11,
+        "width": 4676,
+        "height": 18,
+        "text": "1、审计目标",
+        "control": "label",
+        "byte_offset": 34891
+      },
+      {
+        "row": 9,
+        "col": 11,
+        "width": 129,
+        "height": 34,
+        "text": "A",
+        "control": "label",
+        "byte_offset": 35237
+      },
+      {
+        "row": 10,
+        "col": 11,
+        "width": 129,
+        "height": 34,
+        "text": "B",
+        "control": "label",
+        "byte_offset": 35317
+      },
+      {
+        "row": 11,
+        "col": 11,
+        "width": 129,
+        "height": 34,
+        "text": "C",
+        "control": "label",
+        "byte_offset": 35397
+      },
+      {
+        "row": 12,
+        "col": 11,
+        "width": 129,
+        "height": 34,
+        "text": "D",
+        "control": "label",
+        "byte_offset": 35477
+      },
+      {
+        "row": 13,
+        "col": 11,
+        "width": 129,
+        "height": 34,
+        "text": "E",
+        "control": "label",
+        "byte_offset": 35557
+      },
+      {
+        "row": 2,
+        "col": 12,
+        "width": 4676,
+        "height": 18,
+        "text": "2、需从实质性程序获取的保证程度",
+        "control": "label",
+        "byte_offset": 35666
+      },
+      {
+        "row": 8,
+        "col": 12,
+        "width": 129,
+        "height": 34,
+        "text": "popup_风险水平",
+        "control": "control",
+        "byte_offset": 36096
+      },
+      {
+        "row": 9,
+        "col": 12,
+        "width": 129,
+        "height": 34,
+        "text": "popup_风险水平",
+        "control": "control",
+        "byte_offset": 36189
+      },
+      {
+        "row": 10,
+        "col": 12,
+        "width": 129,
+        "height": 34,
+        "text": "popup_风险水平",
+        "control": "control",
+        "byte_offset": 36282
+      },
+      {
+        "row": 11,
+        "col": 12,
+        "width": 129,
+        "height": 34,
+        "text": "popup_风险水平",
+        "control": "control",
+        "byte_offset": 36375
+      },
+      {
+        "row": 12,
+        "col": 12,
+        "width": 129,
+        "height": 34,
+        "text": "popup_风险水平",
+        "control": "control",
+        "byte_offset": 36468
+      },
+      {
+        "row": 13,
+        "col": 12,
+        "width": 129,
+        "height": 34,
+        "text": "popup_风险水平",
+        "control": "control",
+        "byte_offset": 36561
+      },
+      {
+        "row": 2,
+        "col": 13,
+        "width": 4676,
+        "height": 18,
+        "text": "注：注：“需从实质性程序获取的保证程度”取自审计工作底稿第3200“重要交易、账户余额和披露的认定层次重大错报风险评估结果汇总表”。",
+        "control": "label",
+        "byte_offset": 36645
+      },
+      {
+        "row": 2,
+        "col": 16,
+        "width": 129,
+        "height": 34,
+        "text": "审计目标",
+        "control": "label",
+        "byte_offset": 37158
+      },
+      {
+        "row": 3,
+        "col": 16,
+        "width": 129,
+        "height": 34,
+        "text": "可供选择的审计程序",
+        "control": "label",
+        "byte_offset": 37261
+      },
+      {
+        "row": 12,
+        "col": 16,
+        "width": 4165,
+        "height": 34,
+        "text": "是否选择",
+        "control": "label",
+        "byte_offset": 37832
+      },
+      {
+        "row": 13,
+        "col": 16,
+        "width": 4165,
+        "height": 34,
+        "text": "索引号",
+        "control": "label",
+        "byte_offset": 37935
+      },
+      {
+        "row": 2,
+        "col": 17,
+        "width": 4676,
+        "height": 18,
+        "text": "{b.goals}",
+        "control": "label",
+        "byte_offset": 38049
+      },
+      {
+        "row": 3,
+        "col": 17,
+        "width": 4676,
+        "height": 18,
+        "text": "{b.CheckProgram}",
+        "control": "label",
+        "byte_offset": 38137
+      },
+      {
+        "row": 12,
+        "col": 17,
+        "width": 129,
+        "height": 34,
+        "text": "{b.Planed}",
+        "control": "label",
+        "byte_offset": 38744
+      },
+      {
+        "row": 13,
+        "col": 17,
+        "width": 129,
+        "height": 34,
+        "text": "{b.indexno}",
+        "control": "label",
+        "byte_offset": 38833
+      }
+    ],
+    "placeholders": [
+      {
+        "token": "Name",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "token": "popup_风险水平",
+        "row": 8,
+        "col": 12
+      },
+      {
+        "token": "popup_风险水平",
+        "row": 9,
+        "col": 12
+      },
+      {
+        "token": "popup_风险水平",
+        "row": 10,
+        "col": 12
+      },
+      {
+        "token": "popup_风险水平",
+        "row": 11,
+        "col": 12
+      },
+      {
+        "token": "popup_风险水平",
+        "row": 12,
+        "col": 12
+      },
+      {
+        "token": "popup_风险水平",
+        "row": 13,
+        "col": 12
+      },
+      {
+        "token": "b.goals",
+        "row": 2,
+        "col": 17
+      },
+      {
+        "token": "b.CheckProgram",
+        "row": 3,
+        "col": 17
+      },
+      {
+        "token": "b.Planed",
+        "row": 12,
+        "col": 17
+      },
+      {
+        "token": "b.indexno",
+        "row": 13,
+        "col": 17
+      }
+    ],
+    "anchors": [
+      {
+        "name": "pos_fhr",
+        "row": 17,
+        "col": null,
+        "byte_offset": 39011
+      },
+      {
+        "name": "pos_fhrq",
+        "row": 10,
+        "col": 6,
+        "byte_offset": 39037
+      },
+      {
+        "name": "pos_indexno",
+        "row": 12,
+        "col": 6,
+        "byte_offset": 39064
+      },
+      {
+        "name": "pos_itemname",
+        "row": 10,
+        "col": 4,
+        "byte_offset": 39094
+      },
+      {
+        "name": "pos_kjqj",
+        "row": 3,
+        "col": 5,
+        "byte_offset": 39125
+      },
+      {
+        "name": "pos_lblkjqj",
+        "row": 3,
+        "col": 6,
+        "byte_offset": 39152
+      },
+      {
+        "name": "pos_name",
+        "row": 2,
+        "col": 6,
+        "byte_offset": 39182
+      },
+      {
+        "name": "pos_unitname",
+        "row": 3,
+        "col": 2,
+        "byte_offset": 39209
+      },
+      {
+        "name": "pos_zxr",
+        "row": 3,
+        "col": 4,
+        "byte_offset": 39240
+      },
+      {
+        "name": "pos_zxrq",
+        "row": 10,
+        "col": 5,
+        "byte_offset": 39266
+      }
+    ],
+    "grid_rows": 13,
+    "grid_cols": 17,
+    "format_records": {
+      "0x45": 1,
+      "empty_cell": 13,
+      "0x4C": 5,
+      "0x44": 44
+    }
+  },
+  "coordinate_note": "row/col 为 .exl 原样存储值（以 0 基为主，个别区域可能 1 基）；P2 渲染时统一按 +1 偏移落格，不做语义归一（避免掩盖源差异）",
+  "header_texts": [
+    "{Name}",
+    "被审计单位名称",
+    "索引号",
+    "审计项目　名称",
+    "执行人",
+    "日期",
+    "会　计　期　间",
+    "复核人",
+    "日期",
+    "审计目标",
+    "财务报表认定",
+    "存在",
+    "完整性",
+    "权利和义务",
+    "计价和分摊",
+    "列报",
+    "1、审计目标",
+    "1、审计目标",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "2、需从实质性程序获取的保证程度",
+    "popup_风险水平",
+    "popup_风险水平",
+    "popup_风险水平",
+    "popup_风险水平",
+    "popup_风险水平",
+    "popup_风险水平",
+    "注：注：“需从实质性程序获取的保证程度”取自审计工作底稿第3200“重要交易、账户余额和披露的认定层次重大错报风险评估结果汇总表”。",
+    "审计目标",
+    "可供选择的审计程序",
+    "是否选择",
+    "索引号",
+    "{b.goals}",
+    "{b.CheckProgram}",
+    "{b.Planed}",
+    "{b.indexno}"
+  ],
+  "header_texts_source": "utf16-scan(heuristic)",
+  "formulas": {},
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "BBRQ"
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHRQ"
+  ],
+  "merges": [],
+  "parse_status": {
+    "columns": "ok",
+    "regions": "ok",
+    "header_texts": "ok",
+    "formulas": "not_applicable",
+    "merges": "unparsed",
+    "content": "ok"
+  },
+  "unparsed": [
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "格式记录/空单元格未解码（边框、列宽、行高）：0x44×44、0x45×1、0x4C×5、empty_cell×13"
+    },
+    {
+      "byte_range": null,
+      "scope": "anchor_table",
+      "reason": "以下锚点未能确定 row/col：pos_fhr"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——P1 未解码；不影响单元格文本/锚点/占位符"
+    }
+  ],
+  "program_identifiers": [
+    "System",
+    "Serif",
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "January",
+    "February",
+    "March",
+    "April",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December",
+    "Cancel",
+    "gfffff",
+    "gffff",
+    "popup_",
+    "gfffff6",
+    "goals",
+    "CheckProgram",
+    "Planed",
+    "indexno",
+    "col_index",
+    "line_goal",
+    "line_program",
+    "pos_fhr",
+    "pos_fhrq",
+    "pos_indexno",
+    "pos_itemname",
+    "pos_kjqj",
+    "pos_lblkjqj",
+    "pos_name",
+    "pos_unitname",
+    "pos_zxr",
+    "pos_zxrq"
+  ],
+  "content_model": {
+    "table": "edt::CheckListItem",
+    "list_table": "edt::CheckListAudit",
+    "tag_table": "edt::CheckListTagData"
+  }
+}

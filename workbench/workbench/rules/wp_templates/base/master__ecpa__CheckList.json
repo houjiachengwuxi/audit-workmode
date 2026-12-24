@@ -1,0 +1,199 @@
+{
+  "schema": "wp-template-base/1",
+  "id": "ecpa__CheckList",
+  "name": "CheckList",
+  "kind": "program",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "ss6": "CheckList.ss6",
+    "ss6_sha256": "4d6e0b9b54874d3183298b85845aaee4a636496fa4c2d800b09de0a8d2c47a29",
+    "root": "[local-path-omitted]"
+  },
+  "ecpa": {
+    "sub_area": "程序表",
+    "workpaper_id": null
+  },
+  "columns": [
+    {
+      "seq": 1,
+      "name": "audit_objective",
+      "role": "audit_objective",
+      "label": "审计目标",
+      "row": 2,
+      "col": 7
+    },
+    {
+      "seq": 2,
+      "name": "index_no",
+      "role": "index_no",
+      "label": "索引号",
+      "row": 2,
+      "col": 15
+    },
+    {
+      "seq": 3,
+      "name": "program_item",
+      "role": "program_item",
+      "label": "审计程序",
+      "row": 3,
+      "col": 15
+    },
+    {
+      "seq": 4,
+      "name": "plan",
+      "role": "plan",
+      "label": "审计计划",
+      "row": 6,
+      "col": 15
+    },
+    {
+      "seq": 5,
+      "name": "execution",
+      "role": "execution",
+      "label": "执行情况",
+      "row": 7,
+      "col": 15
+    }
+  ],
+  "check_formulas": [],
+  "layout": {
+    "cells": [
+      {
+        "row": 2,
+        "col": 2,
+        "width": 129,
+        "height": 34,
+        "text": "货币资金审计程序表",
+        "control": "label",
+        "byte_offset": 1659
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "审计目标",
+        "control": "label",
+        "byte_offset": 2474
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "实现与否",
+        "control": "label",
+        "byte_offset": 2599
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "审计目标",
+        "control": "label",
+        "byte_offset": 2686
+      },
+      {
+        "row": 8,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "实现与否",
+        "control": "label",
+        "byte_offset": 2849
+      },
+      {
+        "row": 2,
+        "col": 12,
+        "width": 640,
+        "height": 18,
+        "text": "审计重点：",
+        "control": "label",
+        "byte_offset": 5015
+      },
+      {
+        "row": 2,
+        "col": 15,
+        "width": 129,
+        "height": 34,
+        "text": "索引号",
+        "control": "label",
+        "byte_offset": 6416
+      },
+      {
+        "row": 3,
+        "col": 15,
+        "width": 129,
+        "height": 34,
+        "text": "审计程序",
+        "control": "label",
+        "byte_offset": 6501
+      },
+      {
+        "row": 6,
+        "col": 15,
+        "width": 129,
+        "height": 34,
+        "text": "审计计划",
+        "control": "label",
+        "byte_offset": 6716
+      },
+      {
+        "row": 7,
+        "col": 15,
+        "width": 129,
+        "height": 34,
+        "text": "执行情况",
+        "control": "label",
+        "byte_offset": 6803
+      },
+      {
+        "row": 8,
+        "col": 15,
+        "width": 129,
+        "height": 34,
+        "text": "执行人",
+        "control": "label",
+        "byte_offset": 6890
+      }
+    ],
+    "anchors": [],
+    "placeholders": [],
+    "grid_rows": 8,
+    "grid_cols": 15,
+    "merges": []
+  },
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBQJ"
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ"
+  ],
+  "parse_status": {
+    "structure": "ok",
+    "columns": "ok",
+    "layout": "ok",
+    "merges": "unparsed",
+    "checks": "not_defined"
+  },
+  "unparsed": [
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "格式记录/空单元格未解码（边框、列宽、行高）：0x0D×5、0x44×49、0x45×1、0x4C×4"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——P1 未解码；不影响单元格文本/锚点/占位符"
+    }
+  ]
+}

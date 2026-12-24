@@ -1,0 +1,113 @@
+{
+  "schema": "statement-patches/1",
+  "description": "对 eCPA 转译报表模板的显式补丁。只补充源模板缺失的标准行/兜底范围，不改写已有映射；每条补丁都带来源与 patched 标记。",
+  "patches": {
+    "32": {
+      "standard": "新会计准则科目(2006年)",
+      "why": "eCPA 2006 模板的 QuickReport 未定义「长期待摊费用」等标准行，且「其他流动资产/其他非流动资产/其他流动负债/其他非流动负债」为空科目行，导致未映射科目被静默漏出报表；补丁改为 catch_all 并补标准行。",
+      "catch_all_scopes": {
+        "asset_current": {
+          "name": "其他流动资产",
+          "classes": ["1"],
+          "code_before": "1500",
+          "direction": "借"
+        },
+        "asset_noncurrent": {
+          "name": "其他非流动资产",
+          "classes": ["1"],
+          "code_from": "1500",
+          "direction": "借"
+        },
+        "liability_current": {
+          "name": "其他流动负债",
+          "classes": ["2"],
+          "code_before": "2500",
+          "direction": "贷"
+        },
+        "liability_noncurrent": {
+          "name": "其他非流动负债",
+          "classes": ["2"],
+          "code_from": "2500",
+          "direction": "贷"
+        },
+        "equity_other": {
+          "name": "其他所有者权益",
+          "classes": ["4"],
+          "direction": "贷"
+        }
+      },
+      "operations": [
+        {
+          "op": "set",
+          "key": "A其他流动资产",
+          "kind": "catch_all",
+          "scope": "asset_current"
+        },
+        {
+          "op": "set",
+          "key": "A其他非流动资产",
+          "kind": "catch_all",
+          "scope": "asset_noncurrent"
+        },
+        {
+          "op": "set",
+          "key": "L其他流动负债",
+          "kind": "catch_all",
+          "scope": "liability_current"
+        },
+        {
+          "op": "set",
+          "key": "L其他非流动负债",
+          "kind": "catch_all",
+          "scope": "liability_noncurrent"
+        },
+        {
+          "op": "insert_before",
+          "anchor": "A其他非流动资产",
+          "row": {
+            "key": "A长期待摊费用",
+            "name": "长期待摊费用",
+            "kind": "item",
+            "accounts": [["1801", 1]],
+            "meta": {
+              "rownum": "33.1",
+              "direction": "借",
+              "need_sum": false,
+              "patched": true,
+              "patch_source": "CAS2006 标准报表行；eCPA 2006 QuickReport 未定义"
+            }
+          }
+        },
+        {
+          "op": "subtotal_add",
+          "key": "A非流动资产合计",
+          "item": "A长期待摊费用",
+          "sign": 1
+        },
+        {
+          "op": "insert_before",
+          "anchor": "L所有者权益(或股东权益)合计",
+          "row": {
+            "key": "L其他所有者权益",
+            "name": "其他所有者权益",
+            "kind": "catch_all",
+            "scope": "equity_other",
+            "meta": {
+              "rownum": "66.1",
+              "direction": "贷",
+              "need_sum": false,
+              "patched": true,
+              "patch_source": "未映射的 4xxx 权益科目（如 4102 一般风险准备）兜底"
+            }
+          }
+        },
+        {
+          "op": "subtotal_add",
+          "key": "L所有者权益(或股东权益)合计",
+          "item": "L其他所有者权益",
+          "sign": 1
+        }
+      ]
+    }
+  }
+}

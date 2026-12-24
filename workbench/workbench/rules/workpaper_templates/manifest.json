@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "statements_default",
+      "name": "三表底稿（内建版式，无需模板文件）",
+      "kind": "generated",
+      "template": "",
+      "required_sheets": ["资产负债表", "利润表", "现金流量表"],
+      "entity_field": "entity",
+      "period_field": "period",
+      "metrics": ["资产总计", "负债合计", "营业收入", "净利润"]
+    },
+    {
+      "id": "statements_template",
+      "name": "三表底稿（模板版式，含占位符与行循环）",
+      "kind": "xlsx",
+      "template": "statements_template.xlsx",
+      "required_sheets": ["资产负债表", "利润表", "现金流量表"],
+      "entity_field": "entity",
+      "period_field": "period",
+      "metrics": ["资产总计", "负债合计", "营业收入", "净利润"]
+    }
+  ]
+}

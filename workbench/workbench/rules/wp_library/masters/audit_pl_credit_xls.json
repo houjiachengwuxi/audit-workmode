@@ -1,0 +1,130 @@
+{
+  "schema": "wp-master/1",
+  "id": "audit_pl_credit",
+  "name": "通用审定表-损益贷方",
+  "engine": "xls",
+  "category": "明细表及审定表模板",
+  "kind": "audit",
+  "direction": "贷",
+  "pl": true,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "通用审定表-损益贷方.xls.XML",
+    "master": "通用审定表-损益贷方.xls",
+    "evb": null,
+    "xml_sha256": "0de20f0be3a1fb84b50787d22ea204d29db3f578088c4435a0cf4cfbe493c4d0",
+    "master_bytes": 20480
+  },
+  "workpaper": {
+    "ID": "1004",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "1",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Excel\\通用审定表-损益贷方.xls",
+    "iPosition": "4",
+    "BuildIn": "False",
+    "IndexNo": "XX-4"
+  },
+  "generate_def": {
+    "WorkPaperID": "1004",
+    "SubAreaName": "审定表",
+    "iType": "0",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "RelatedWPID": "0",
+    "Filtered": "False",
+    "FilterField": "",
+    "FilterNum": "5",
+    "SaveExternal": "False",
+    "KeepFormula": "True",
+    "AreaName": ""
+  },
+  "relation_set": [
+    {
+      "key": "第1列",
+      "source": "1"
+    },
+    {
+      "key": "第2列",
+      "source": "6"
+    },
+    {
+      "key": "第3列",
+      "source": "46"
+    },
+    {
+      "key": "第4列",
+      "source": "47"
+    },
+    {
+      "key": "第5列",
+      "source": "64"
+    },
+    {
+      "key": "第6列",
+      "source": "63"
+    }
+  ],
+  "check_formulas": [
+    {
+      "id": "A000000654",
+      "type": "1",
+      "formula": "LRJZFS({KM})",
+      "formula2": "MXBData(\"{Name}\",\"本期未审数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目利润结转发生数'与'{Name}'的'本期未审数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1004",
+      "is_use": "True"
+    },
+    {
+      "id": "A000000655",
+      "type": "1",
+      "formula": "LRJZFSA({KM})",
+      "formula2": "MXBData(\"{Name}\",\"本期审定数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目利润结转发生审定数'与'{Name}'的'本期审定数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1004",
+      "is_use": "True"
+    }
+  ],
+  "check_formula_count": 2,
+  "cross_check": {},
+  "evb_inline_bytes": 0,
+  "evb_inline_sha256": null,
+  "columns": [],
+  "regions": [],
+  "header_texts": [],
+  "signature_slots": [],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "not_parsed_xls",
+    "relation_set": "ok",
+    "check_formulas": "ok",
+    "evb": "none",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

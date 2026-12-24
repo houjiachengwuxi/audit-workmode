@@ -1,0 +1,204 @@
+{
+  "schema": "auditpine.template_contract/1",
+  "template_id": "WP-CONFIRMATION",
+  "version": "1.0.0",
+  "family": "函证",
+  "name": "函证清单及函证结果汇总表（中注协）",
+  "sheet": "函证清单及函证结果汇总表(中注协)",
+  "description": "逐户列示账面金额、函证方式/日期、回函金额、调节后差异和调节表索引；必须补‘函证结果汇总’段，汇总发函/回函/差异/替代程序，不能只有清单没有结论。",
+  "input_columns": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "I"
+  ],
+  "yellow_fill": "FFFFF2CC",
+  "layout": {
+    "header_rows": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "data_region": "A10:I472",
+    "data_end_rule": "last_nonempty_row",
+    "protected_ranges": [
+      "A1:I9",
+      "A473:I485"
+    ],
+    "print_area": "A1:I485"
+  },
+  "columns": [
+    {
+      "key": "counterparty",
+      "header": "单位名称",
+      "col": "A",
+      "header_row": 8,
+      "role": "detail_key",
+      "source": "ledger.subledger.name",
+      "editable": false,
+      "required": true,
+      "meaning": "被函证单位；与明细表往来户一一对应"
+    },
+    {
+      "key": "letter_no",
+      "header": "询证函编号",
+      "col": "B",
+      "header_row": 8,
+      "role": "text",
+      "editable": true,
+      "required": true,
+      "meaning": "询证函唯一编号，便于回函 tracking"
+    },
+    {
+      "key": "method",
+      "header": "函证方式",
+      "col": "C",
+      "header_row": 8,
+      "role": "text",
+      "editable": true,
+      "required": true,
+      "meaning": "积极/消极/电子函证；影响证据强度"
+    },
+    {
+      "key": "first_date",
+      "header": "第一次",
+      "col": "D",
+      "header_row": 9,
+      "role": "text",
+      "editable": true,
+      "required": false,
+      "meaning": "第一次发函日期"
+    },
+    {
+      "key": "second_date",
+      "header": "第二次",
+      "col": "E",
+      "header_row": 9,
+      "role": "text",
+      "editable": true,
+      "required": false,
+      "meaning": "第二次发函/跟函日期"
+    },
+    {
+      "key": "book_amount",
+      "header": "账面金额",
+      "col": "F",
+      "header_row": 8,
+      "role": "ledger_balance",
+      "source": "ledger.subledger.closing",
+      "editable": false,
+      "required": true,
+      "meaning": "该往来户账面余额；与明细表 E 列一致"
+    },
+    {
+      "key": "reply_amount",
+      "header": "回函金额",
+      "col": "G",
+      "header_row": 8,
+      "role": "evidence_ref",
+      "editable": true,
+      "required": false,
+      "meaning": "客户回函确认金额；未回函留空并做替代程序"
+    },
+    {
+      "key": "difference",
+      "header": "经调节后是否存在差异",
+      "col": "H",
+      "header_row": 8,
+      "role": "derived",
+      "editable": false,
+      "required": true,
+      "meaning": "回函金额与账面金额经调节后是否存在差异；必须为公式"
+    },
+    {
+      "key": "recon_index",
+      "header": "调节表索引号",
+      "col": "I",
+      "header_row": 8,
+      "role": "cross_reference",
+      "editable": true,
+      "required": false,
+      "meaning": "差异调节表索引；有差异时必填"
+    }
+  ],
+  "formula_templates": {
+    "H": "=IF(G{r}=\"\",\"\",IF(ABS(F{r}-G{r})<0.01,\"否\",\"是\"))",
+    "total.F": "=SUM(F10:F472)",
+    "total.G": "=SUM(G10:G472)"
+  },
+  "sections": [
+    {
+      "key": "summary",
+      "label": "函证结果汇总",
+      "range": "A475:I485",
+      "placement": "after_data",
+      "offset": 3,
+      "required": true,
+      "min_chars": 20,
+      "meaning": "发函数量/回函数量/回函率/差异户数/替代程序结论"
+    },
+    {
+      "key": "audit_note",
+      "label": "审计说明",
+      "range": "A473:I474",
+      "placement": "after_data",
+      "offset": 1,
+      "required": true,
+      "min_chars": 20,
+      "meaning": "函证范围、选择标准、未回函替代程序、总体结论"
+    }
+  ],
+  "evidence_requirements": [
+    {
+      "key": "confirmation_letters",
+      "label": "询证函及发函记录",
+      "required": true,
+      "source": "confirmation.letters"
+    },
+    {
+      "key": "replies",
+      "label": "回函原件/电子回函",
+      "required": false,
+      "source": "confirmation.replies"
+    },
+    {
+      "key": "alternative_procedures",
+      "label": "未回函替代程序",
+      "required": true,
+      "source": "alternative.workpaper"
+    },
+    {
+      "key": "reconciliation",
+      "label": "差异调节表",
+      "required": false,
+      "source": "reconciliation.workpaper"
+    }
+  ],
+  "allowed_ops": [
+    "insert_rows",
+    "delete_rows",
+    "fill_formula_down"
+  ],
+  "validation": [
+    "H 列必须为公式，不允许填死数",
+    "G 列有回函金额时，H 必须给出‘是/否’",
+    "有差异的行必须填调节表索引号",
+    "未回函行必须有替代程序说明",
+    "函证结果汇总段不得为空"
+  ],
+  "lock": {
+    "locked": true,
+    "hash": "tc:70d72c9cdb74d5089a889551cacd1f634164f91baa1eaf5d28fd1f3c9babe4fd",
+    "baseline_id": "firm-baseline-2026-11",
+    "locked_by": "JIACH",
+    "locked_at": "2026-11-21T01:22:00+08:00"
+  }
+}

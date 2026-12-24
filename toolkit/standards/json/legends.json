@@ -1,0 +1,46 @@
+{
+  "$schema": "audit.legends@1",
+  "count": 10,
+  "legends": [
+    {
+      "mark": "√",
+      "meaning": "核对一致/已执行并确认"
+    },
+    {
+      "mark": "B",
+      "meaning": "与总账/余额表核对"
+    },
+    {
+      "mark": "G",
+      "meaning": "与明细账/辅助核算核对"
+    },
+    {
+      "mark": "<",
+      "meaning": "已抽凭检查"
+    },
+    {
+      "mark": "S",
+      "meaning": "已发函证/函证回函"
+    },
+    {
+      "mark": "F",
+      "meaning": "函证不符/实施替代程序"
+    },
+    {
+      "mark": "T",
+      "meaning": "截止性测试已执行"
+    },
+    {
+      "mark": "C",
+      "meaning": "已计算/测算"
+    },
+    {
+      "mark": "⚠",
+      "meaning": "异常/警示事项（须升级复核）"
+    },
+    {
+      "mark": "（贷）",
+      "meaning": "贷方余额"
+    }
+  ]
+}

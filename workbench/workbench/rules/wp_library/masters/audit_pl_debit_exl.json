@@ -1,0 +1,244 @@
+{
+  "schema": "wp-master/1",
+  "id": "audit_pl_debit",
+  "name": "通用审定表-损益借方",
+  "engine": "exl",
+  "category": "明细表及审定表模板",
+  "kind": "audit",
+  "direction": "借",
+  "pl": true,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "通用审定表-损益借方.exl.XML",
+    "master": "通用审定表-损益借方.exl",
+    "evb": null,
+    "xml_sha256": "230252702c8f91b6e97075b608dc7538bc8bb508ddb1489f8e8eeaf0a1f6e71d",
+    "master_bytes": 7712
+  },
+  "workpaper": {
+    "ID": "1003",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "3",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Exl\\通用审定表-损益借方.exl",
+    "iPosition": "3",
+    "BuildIn": "False",
+    "IndexNo": "XX-3"
+  },
+  "generate_def": {
+    "WorkPaperID": "1003",
+    "SubAreaName": "审定表",
+    "iType": "0",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "RelatedWPID": "0",
+    "Filtered": "False",
+    "FilterField": "",
+    "FilterNum": "5",
+    "SaveExternal": "False",
+    "KeepFormula": "True",
+    "AreaName": ""
+  },
+  "relation_set": [
+    {
+      "key": "第1列",
+      "source": "1"
+    },
+    {
+      "key": "第2列",
+      "source": "6"
+    },
+    {
+      "key": "第3列",
+      "source": "46"
+    },
+    {
+      "key": "第4列",
+      "source": "47"
+    },
+    {
+      "key": "第5列",
+      "source": "64"
+    },
+    {
+      "key": "第6列",
+      "source": "63"
+    }
+  ],
+  "check_formulas": [
+    {
+      "id": "A000000652",
+      "type": "1",
+      "formula": "LRJZFS({KM})",
+      "formula2": "MXBData(\"{Name}\",\"本期未审数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目利润结转发生数'与'{Name}'的'本期未审数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1003",
+      "is_use": "True"
+    },
+    {
+      "id": "A000000653",
+      "type": "1",
+      "formula": "LRJZFSA({KM})",
+      "formula2": "MXBData(\"{Name}\",\"本期审定数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目利润结转发生审定数'与'{Name}'的'本期审定数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1003",
+      "is_use": "True"
+    }
+  ],
+  "check_formula_count": 2,
+  "cross_check": {
+    "relation_columns": 6,
+    "binary_bound_columns": 4,
+    "note": "XML RelationSet 记录**可见表格列位**（如第3列=46），二进制扫描记录**命名列绑定**（如 SYH/DWMC）；两者语义不同，均原样保留。"
+  },
+  "evb_inline_bytes": 0,
+  "evb_inline_sha256": null,
+  "columns": [
+    {
+      "seq": 1,
+      "name": "SYH",
+      "role": "index_no",
+      "byte_offset": 2719
+    },
+    {
+      "seq": 2,
+      "name": "CombineSTR",
+      "role": "combined_label",
+      "byte_offset": 2734
+    },
+    {
+      "seq": 3,
+      "name": "DWMC",
+      "role": "entity_name",
+      "byte_offset": 2756
+    },
+    {
+      "seq": 4,
+      "name": "DQKM",
+      "role": "account_code",
+      "byte_offset": 2772
+    }
+  ],
+  "regions": [
+    {
+      "name": "FHR",
+      "row": 4,
+      "col": 4,
+      "byte_offset": 2851
+    },
+    {
+      "name": "FHRQ",
+      "row": 4,
+      "col": 6,
+      "byte_offset": 2878
+    },
+    {
+      "name": "SJJL",
+      "row": 27,
+      "col": 1,
+      "byte_offset": 2968
+    },
+    {
+      "name": "SJSM",
+      "row": 26,
+      "col": 0,
+      "byte_offset": 2996
+    },
+    {
+      "name": "SYH",
+      "row": 2,
+      "col": 4,
+      "byte_offset": 3052
+    },
+    {
+      "name": "ZXR",
+      "row": 3,
+      "col": 4,
+      "byte_offset": 3079
+    },
+    {
+      "name": "ZXRQ",
+      "row": 3,
+      "col": 6,
+      "byte_offset": 3106
+    }
+  ],
+  "header_texts": [
+    "损益审定表嚌嘀",
+    "审定表;",
+    "本期未审数",
+    "本期审定数",
+    "上期审定数",
+    "页，共",
+    "审计底稿软件打印",
+    "被审计单位名称",
+    "模板单位客户名称】",
+    "执行人:",
+    "复核人:",
+    "项目名称",
+    "账项调整",
+    "索引号",
+    "审计说明及调整分录：",
+    "审计结论："
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ",
+    "SJJL",
+    "SJSM"
+  ],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "ok",
+    "relation_set": "ok",
+    "check_formulas": "ok",
+    "evb": "none",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "byte_range": [
+        0,
+        2719
+      ],
+      "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+    },
+    {
+      "byte_range": [
+        3170,
+        7712
+      ],
+      "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+    },
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "auditpine.template_contract/1",
+  "template_id": "WP-DETAIL-PL",
+  "version": "1.0.0",
+  "family": "明细表",
+  "name": "损益类通用明细表",
+  "sheet": "通用明细表-损益",
+  "description": "损益类明细表：上期数、本期数、审计差异、本期审定数、备注；G 列必须为 =E+F 公式。",
+  "input_columns": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "yellow_fill": "FFFFF2CC",
+  "layout": {
+    "header_rows": [
+      1,
+      3,
+      4,
+      5,
+      7
+    ],
+    "data_region": "A8:G23",
+    "data_end_rule": "last_nonempty_row",
+    "protected_ranges": [
+      "A1:G7"
+    ],
+    "print_area": "A1:H25",
+    "total_row_label": "合 计"
+  },
+  "columns": [
+    {
+      "key": "detail_key",
+      "header": "项目名称",
+      "col": "A",
+      "header_row": 7,
+      "role": "detail_key",
+      "source": "ledger.subledger.name",
+      "editable": false,
+      "required": true,
+      "meaning": "损益明细项目/产品/客户，明细表主键"
+    },
+    {
+      "key": "opening",
+      "header": "上期数",
+      "col": "B",
+      "header_row": 7,
+      "role": "ledger_opening",
+      "source": "prior_year.amount",
+      "editable": false,
+      "required": true,
+      "meaning": "上期数；与上期报表/明细账核对"
+    },
+    {
+      "key": "increase",
+      "header": "本期数",
+      "col": "C",
+      "header_row": 7,
+      "role": "ledger_movement",
+      "source": "ledger.subledger.amount",
+      "editable": false,
+      "required": true,
+      "meaning": "账套本期发生额"
+    },
+    {
+      "key": "audit_difference",
+      "header": "审计差异",
+      "col": "D",
+      "header_row": 7,
+      "role": "audit_difference",
+      "source": "adjustment/reclass.difference",
+      "editable": true,
+      "required": true,
+      "meaning": "审计调整/重分类对该明细的净影响；无差异填 0"
+    },
+    {
+      "key": "audited",
+      "header": "本期审定数",
+      "col": "E",
+      "header_row": 7,
+      "role": "derived",
+      "editable": true,
+      "required": true,
+      "meaning": "本期审定数；应与审定表 E 列一致"
+    },
+    {
+      "key": "note",
+      "header": "备注",
+      "col": "F",
+      "header_row": 7,
+      "role": "note",
+      "editable": true,
+      "required": false,
+      "meaning": "证据/异常/调整说明"
+    }
+  ],
+  "formula_templates": {
+    "G": "=E{r}+F{r}"
+  },
+  "sections": [
+    {
+      "key": "audit_note",
+      "label": "审计说明及调整分录",
+      "range": "A25:G26",
+      "placement": "after_total",
+      "offset": 1,
+      "required": true,
+      "min_chars": 20,
+      "meaning": "明细口径、本期数来源、差异原因、调整/重分类说明"
+    },
+    {
+      "key": "adjustment_note",
+      "label": "调整分录与重分类分录",
+      "range": "D25:G25",
+      "placement": "after_total",
+      "offset": 1,
+      "required": false,
+      "min_chars": 5,
+      "meaning": "如本明细涉及调整，列示分录索引"
+    }
+  ],
+  "evidence_requirements": [
+    {
+      "key": "subledger",
+      "label": "明细账/辅助账",
+      "required": true,
+      "source": "ledger.subledger"
+    },
+    {
+      "key": "adjustment_support",
+      "label": "调整/重分类依据",
+      "required": true,
+      "source": "adjustment.workpaper"
+    }
+  ],
+  "allowed_ops": [
+    "insert_rows",
+    "delete_rows",
+    "fill_formula_down"
+  ],
+  "validation": [
+    "G 列必须为 =E+F 公式，不允许填死数",
+    "C 列必须与账套本期发生额一致",
+    "D 列有调整时必须能追溯到调整/重分类依据",
+    "数据区内 A 列不得为空",
+    "审计说明不得为空"
+  ],
+  "lock": {
+    "locked": true,
+    "hash": "tc:108d87074fdef59124ed22082eaef35eb2065f647db0cca945628ff918b01e19",
+    "baseline_id": "firm-baseline-2026-11",
+    "locked_by": "system",
+    "locked_at": "2026-11-21T02:43:04+08:00"
+  }
+}

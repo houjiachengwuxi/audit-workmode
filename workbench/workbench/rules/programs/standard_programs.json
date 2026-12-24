@@ -1,0 +1,544 @@
+{
+  "schema": "auditpine.program_library/1",
+  "library_id": "STD-CAS-2026.1",
+  "name": "标准审计程序库（方法论模板）",
+  "source": "methodology",
+  "source_note": "本库是事务所审计方法论模板，不是客户证据，也不代表程序已执行。项目组必须按风险评估结果裁剪，执行后填写执行人、日期并形成审计结论；系统不代签、不代填结论。",
+  "basis": [
+    "《中国注册会计师审计准则第1211号——重大错报风险的识别和评估》",
+    "《中国注册会计师审计准则第1312号——函证》",
+    "《中国注册会计师审计准则第1314号——审计抽样》",
+    "《中国注册会计师审计准则第1301号——审计证据》",
+    "《企业会计准则》及《企业会计制度》相关核算规定"
+  ],
+  "ref_suffix": {
+    "audit": 1,
+    "detail": 2,
+    "voucher": 3,
+    "confirmation": 5
+  },
+  "categories": {
+    "cash": {
+      "name": "货币资金",
+      "codes": ["1001", "1002", "1012"],
+      "procedures": [
+        {
+          "objective": "存在/完整性",
+          "procedure": "获取库存现金日记账、总账及报表，核对期末余额；实施现金监盘并倒轧至资产负债表日，记录盘点时间、范围、差异及处理。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "存在/权利与义务",
+          "procedure": "函证银行存款（含零余额、已注销及保证金账户），核对回函金额与账面余额；获取企业信用报告和银行开户清单，检查账户完整性。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "准确性",
+          "procedure": "获取并复核银行存款余额调节表，检查未达账项性质、金额及期后清账情况，确认调节后账面余额与银行对账单余额一致。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "截止/期间归属",
+          "procedure": "执行货币资金截止性测试，检查资产负债表日前后大额收付凭证的日期、银行回单及入账期间，评价跨期事项。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "抽查大额货币资金收付凭证，核对合同、发票、审批单、银行回单与记账凭证，检查授权审批和账务处理。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "列报与披露",
+          "procedure": "检查货币资金受限情况（质押、冻结、保证金、专款专用），评价列报与披露是否恰当。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        },
+        {
+          "objective": "存在/完整性",
+          "procedure": "检查现金收支是否符合现金管理规定及库存限额，关注大额、异常现金收支和白条抵库。",
+          "applicable": "按风险裁剪",
+          "refs": ["voucher"]
+        }
+      ]
+    },
+    "receivable": {
+      "name": "应收及预付款项",
+      "codes": ["1121", "1122", "1123", "1131", "1132", "1133", "1221"],
+      "procedures": [
+        {
+          "objective": "存在/完整性",
+          "procedure": "获取应收款项明细表，与总账、报表核对；复核账龄划分标准，抽取明细与明细账、凭证核对。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "存在/权利与义务",
+          "procedure": "对应收款项实施函证，控制函证发出与回收；对未回函项目实施替代程序（合同、发票、出库/签收单、期后回款）。",
+          "applicable": "适用",
+          "refs": ["confirmation", "detail", "voucher"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "检查坏账准备计提政策、组合及单项计提依据，复核计算结果；检查核销审批、会计处理及期后收回。",
+          "applicable": "适用",
+          "refs": ["detail", "audit"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "抽查大额交易凭证，核对合同、发票、出库单、运输单、签收单与记账凭证，评价交易真实性与科目归属。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "截止/期间归属",
+          "procedure": "执行截止性测试，检查资产负债表日前后销售、收款、退货的期间归属及跨期事项。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "列报与披露",
+          "procedure": "检查预收与应收、其他应收与费用的重分类，评价列报与披露；关注关联方往来及资金占用性质。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        }
+      ]
+    },
+    "inventory": {
+      "name": "存货与生产",
+      "codes": ["1401", "1402", "1403", "1404", "1405", "1407", "1408", "1411", "1421", "4001", "4101", "4301", "4401", "4403"],
+      "procedures": [
+        {
+          "objective": "存在/完整性",
+          "procedure": "获取存货明细表，与总账、报表核对；检查存货分类、计价方法及本期增减变动。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "存在/权利与义务",
+          "procedure": "参与存货监盘，记录盘点范围、抽盘比例、盘点差异及倒轧过程；对未监盘存货执行替代程序（出入库单据、函证、期后销售）。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "执行存货计价测试（先进先出/加权平均/个别计价），核对采购发票、入库单及成本计算单，检查成本结转。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "检查存货跌价准备计提依据，复核可变现净值（估计售价、至完工估计成本、销售费用及相关税费）。",
+          "applicable": "适用",
+          "refs": ["detail", "audit"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "抽查采购入库、生产领用、销售出库凭证，核对合同、发票、入库单、领料单、出库单及授权审批。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "列报与披露",
+          "procedure": "检查存货权属（寄售、代管、质押、在途）及列报；关注闲置、毁损、过期存货。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        },
+        {
+          "objective": "准确性",
+          "procedure": "对生产成本执行分析程序，复核成本归集、分配及完工产品结转，检查与收入配比。",
+          "applicable": "按风险裁剪",
+          "refs": ["detail", "voucher"]
+        }
+      ]
+    },
+    "long_asset": {
+      "name": "长期资产",
+      "codes": ["1511", "1601", "1602", "1604", "1605", "1606", "1621", "1622", "1701", "1702", "1801", "1901"],
+      "procedures": [
+        {
+          "objective": "存在/完整性",
+          "procedure": "获取长期资产明细表/台账，与总账、报表核对；检查本期增加、减少、报废及审批手续。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "存在/权利与义务",
+          "procedure": "实地检查重要长期资产，记录位置、使用状态、闲置及减值迹象；核对权属证明（房产证、土地证、车辆登记证、专利证书）。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "复核折旧/摊销政策及计算，检查折旧分配去向；比较会计折旧与税法折旧差异。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "抽查购置、建造、处置凭证，核对合同、发票、验收单、付款凭证及资本化/费用化判断。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "检查在建工程转固时点、依据及利息资本化；评价长期资产减值迹象，复核减值测试关键假设。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        },
+        {
+          "objective": "列报与披露",
+          "procedure": "检查长期资产抵押、担保、受限情况及列报披露。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        }
+      ]
+    },
+    "liability": {
+      "name": "借款及应付款项",
+      "codes": ["2001", "2176", "2201", "2202", "2203", "2211", "2221", "2231", "2232", "2241", "2401", "2501", "2701"],
+      "procedures": [
+        {
+          "objective": "完整性/准确性",
+          "procedure": "获取明细表，与总账、报表核对；复核账龄、重分类及长期负债一年内到期部分。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "存在/权利与义务",
+          "procedure": "函证重要借款及应付款项，控制函证发出与回收；未回函执行替代程序（合同、发票、付款记录、期后结算）。",
+          "applicable": "适用",
+          "refs": ["confirmation", "detail", "voucher"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "抽查大额采购、付款、借款凭证，核对合同、发票、入库单、付款审批及记账凭证。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "检查借款合同利率、期限、担保、逾期及限制性条款，复核利息计提与支付。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "检查应交税费计提与纳税申报表、完税凭证一致，复核税金及附加；检查增值税进项转出、所得税汇算清缴。",
+          "applicable": "适用",
+          "refs": ["detail", "audit"]
+        },
+        {
+          "objective": "完整性/准确性",
+          "procedure": "检查应付职工薪酬计提、发放、社保/公积金及个税代扣代缴，核对工资表与银行发放记录。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "截止/期间归属",
+          "procedure": "执行截止性测试，检查资产负债表日前后采购、费用、借款入账期间及预提事项。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "列报与披露",
+          "procedure": "检查预收账款与收入确认匹配、关联方资金往来、担保及列报披露。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        }
+      ]
+    },
+    "equity": {
+      "name": "所有者权益",
+      "codes": ["3001", "3002", "3101", "3103", "3104"],
+      "procedures": [
+        {
+          "objective": "存在/权利与义务",
+          "procedure": "获取公司章程、股东会/董事会决议、验资报告及工商登记，核对实收资本/股本及股权结构。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "完整性/准确性",
+          "procedure": "检查资本公积、盈余公积形成依据、使用审批及会计处理，核对明细账与报表。",
+          "applicable": "适用",
+          "refs": ["detail", "audit"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "复核利润分配决议、分配金额及会计处理，检查应付股利/利润的支付。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "准确性/列报",
+          "procedure": "检查本年利润结转、以前年度损益调整及所有者权益变动表与明细账、报表勾稽。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        }
+      ]
+    },
+    "revenue": {
+      "name": "收入",
+      "codes": ["5001", "5051", "5301"],
+      "procedures": [
+        {
+          "objective": "完整性/准确性",
+          "procedure": "获取收入明细表，与总账、报表核对；执行月度/年度分析程序（趋势、毛利率、主要客户及产品结构）。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "抽查大额销售合同、订单、发票、出库单、签收单，评价收入确认时点及控制权转移是否符合准则。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "截止/期间归属",
+          "procedure": "执行截止性测试，检查资产负债表日前后发货、签收、开票、收款的期间归属及跨期收入。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "存在/准确性",
+          "procedure": "函证主要客户或执行替代程序（对账单、期后回款、物流记录），核对收入真实性与完整性。",
+          "applicable": "按风险裁剪",
+          "refs": ["confirmation", "voucher"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "检查销售退回、折让、返利及异常交易，评价会计处理及期末截止。",
+          "applicable": "适用",
+          "refs": ["voucher", "detail"]
+        },
+        {
+          "objective": "列报与披露",
+          "procedure": "检查关联方销售、分部信息及收入披露，评价列报是否恰当。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        }
+      ]
+    },
+    "cost": {
+      "name": "成本费用",
+      "codes": ["5401", "5402", "5403", "5601", "5602", "5603", "5711", "5801"],
+      "procedures": [
+        {
+          "objective": "完整性/准确性",
+          "procedure": "获取明细表，与总账、报表核对；执行分析程序（月度趋势、费用率、毛利率、同行业对比）。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "抽查大额成本费用凭证，核对合同、发票、审批、受益期间及记账凭证。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "准确性",
+          "procedure": "检查成本与收入配比、存货结转及成本计算，复核完工产品与销售成本结转。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "截止/期间归属",
+          "procedure": "执行截止性测试，检查费用/成本入账期间及预提、待摊、跨期事项。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "准确性",
+          "procedure": "检查税金及附加与纳税申报表、完税凭证一致；复核所得税费用与会计利润、纳税调整的勾稽。",
+          "applicable": "适用",
+          "refs": ["detail", "audit"]
+        },
+        {
+          "objective": "列报与披露",
+          "procedure": "检查关联方交易、异常费用及列报披露，关注资本化与费用化边界。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        }
+      ]
+    },
+    "investment": {
+      "name": "投资及投资收益",
+      "codes": ["1101", "1501", "5111"],
+      "procedures": [
+        {
+          "objective": "存在/权利与义务",
+          "procedure": "获取投资协议、被投资单位章程、出资凭证及权属证明，核对初始投资成本。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "检查后续计量方法（成本法/权益法/公允价值）及计算，核对被投资单位财务报表和分红决议。",
+          "applicable": "适用",
+          "refs": ["detail", "audit"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "检查投资收益/股利确认依据、收款凭证及会计处理，核对银行流水。",
+          "applicable": "适用",
+          "refs": ["voucher", "detail"]
+        },
+        {
+          "objective": "计价/准确性",
+          "procedure": "评价投资减值迹象，复核减值测试关键假设及计提；检查投资受限、质押情况。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        }
+      ]
+    },
+    "other": {
+      "name": "其他资产及以前年度损益",
+      "codes": ["5901"],
+      "procedures": [
+        {
+          "objective": "完整性/准确性",
+          "procedure": "获取明细表，与总账、报表核对；检查本期发生额、结转及期末余额。",
+          "applicable": "适用",
+          "refs": ["detail"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "抽查大额凭证，核对合同、发票、审批及原始单据，检查会计处理。",
+          "applicable": "适用",
+          "refs": ["voucher"]
+        },
+        {
+          "objective": "发生/准确性",
+          "procedure": "检查以前年度损益调整事项依据（法院判决、税务处理、前期差错说明）及追溯调整会计处理。",
+          "applicable": "适用",
+          "refs": ["detail", "voucher"]
+        },
+        {
+          "objective": "列报与披露",
+          "procedure": "评价调整事项对期初留存收益及报表的影响，检查列报与披露。",
+          "applicable": "适用",
+          "refs": ["audit", "detail"]
+        }
+      ]
+    }
+  },
+  "subject_extras": {
+    "1001": [
+      {
+        "objective": "存在/准确性",
+        "procedure": "检查现金日记账与总账、报表核对情况，关注大额现金收支、白条抵库及库存现金限额执行。",
+        "applicable": "按风险裁剪",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "1002": [
+      {
+        "objective": "存在/完整性",
+        "procedure": "检查银行账户开立、变更、撤销审批及银行对账单完整性，核对日记账与对账单。",
+        "applicable": "适用",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "1122": [
+      {
+        "objective": "权利与义务/列报",
+        "procedure": "检查应收账款保理、质押、转让及债务重组情况，评价终止确认与列报。",
+        "applicable": "按风险裁剪",
+        "refs": ["detail", "audit"]
+      }
+    ],
+    "1123": [
+      {
+        "objective": "计价/列报",
+        "procedure": "检查预付账款长期挂账原因及转入费用/存货的依据，评价可收回性和列报。",
+        "applicable": "按风险裁剪",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "1405": [
+      {
+        "objective": "存在/准确性",
+        "procedure": "检查存货盘点差异处理、盘盈盘亏审批及会计处理，关注异常差异。",
+        "applicable": "适用",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "1604": [
+      {
+        "objective": "计价/列报",
+        "procedure": "检查在建工程利息资本化、停工损失及转固时点，评价资本化政策。",
+        "applicable": "适用",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "1701": [
+      {
+        "objective": "计价/列报",
+        "procedure": "检查研发支出资本化条件、开发阶段支出归集及摊销政策。",
+        "applicable": "按风险裁剪",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "2211": [
+      {
+        "objective": "完整性/准确性",
+        "procedure": "检查应付职工薪酬跨期、奖金计提依据及发放，核对个税申报与工资表。",
+        "applicable": "适用",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "2221": [
+      {
+        "objective": "完整性/准确性",
+        "procedure": "检查增值税、企业所得税等税种计提与申报表、完税凭证一致，复核纳税调整。",
+        "applicable": "适用",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "3001": [
+      {
+        "objective": "存在/权利与义务",
+        "procedure": "核对实收资本与注册资本、验资报告、工商登记及股东出资凭证一致。",
+        "applicable": "适用",
+        "refs": ["detail"]
+      }
+    ],
+    "5001": [
+      {
+        "objective": "发生/准确性",
+        "procedure": "检查收入确认政策是否符合准则及行业惯例，评价特殊交易（寄售、代销、退货权）的处理。",
+        "applicable": "适用",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "5401": [
+      {
+        "objective": "准确性",
+        "procedure": "检查主营业务成本结转与收入配比，复核存货发出计价及成本计算。",
+        "applicable": "适用",
+        "refs": ["detail", "voucher"]
+      }
+    ],
+    "5801": [
+      {
+        "objective": "准确性",
+        "procedure": "复核所得税费用与会计利润、纳税调整、递延所得税的勾稽关系。",
+        "applicable": "适用",
+        "refs": ["detail", "audit"]
+      }
+    ],
+    "5901": [
+      {
+        "objective": "发生/列报",
+        "procedure": "检查以前年度损益调整是否经适当审批、依据充分，并正确追溯调整期初留存收益。",
+        "applicable": "适用",
+        "refs": ["detail", "voucher"]
+      }
+    ]
+  }
+}

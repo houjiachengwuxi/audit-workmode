@@ -1,0 +1,1836 @@
+{
+  "meta": {
+    "description": "四层映射管线配置（EnvGB19581/RenameTable/RenameTableField/ConvertTable 分节）",
+    "source_dir": "[local-path-omitted]",
+    "generated_at": "2026-10-15T20:05:21+0800",
+    "section_counts": {
+      "env_gb19581": 46,
+      "rename_table": 9,
+      "rename_table_field": 33,
+      "convert_table": 89
+    }
+  },
+  "sections": {
+    "env_gb19581": [
+      {
+        "ID": "1",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "软件名称",
+        "Field2": "软件名称",
+        "Field3": "基本信息",
+        "Convertion": "",
+        "SortOrder": "1"
+      },
+      {
+        "ID": "2",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "版本号",
+        "Field2": "软件版本",
+        "Field3": "基本信息",
+        "Convertion": "",
+        "SortOrder": "2"
+      },
+      {
+        "ID": "3",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "期间数",
+        "Field2": "期间数",
+        "Field3": "帐务信息",
+        "Convertion": "",
+        "SortOrder": "16"
+      },
+      {
+        "ID": "4",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "启用日期",
+        "Field2": "启用日期",
+        "Field3": "帐务信息",
+        "Convertion": "date",
+        "SortOrder": "12"
+      },
+      {
+        "ID": "5",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "当前会计期",
+        "Field2": "当前会计期",
+        "Field3": "帐务信息",
+        "Convertion": "",
+        "SortOrder": "18"
+      },
+      {
+        "ID": "6",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "电子账簿编号",
+        "Field2": "帐套号",
+        "Field3": "帐套信息",
+        "Convertion": "",
+        "SortOrder": "5"
+      },
+      {
+        "ID": "7",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "电子帐簿名称",
+        "Field2": "帐套名称",
+        "Field3": "帐套信息",
+        "Convertion": "",
+        "SortOrder": "6"
+      },
+      {
+        "ID": "8",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "会计核算单位",
+        "Field2": "单位名称",
+        "Field3": "帐套信息",
+        "Convertion": "",
+        "SortOrder": "7"
+      },
+      {
+        "ID": "9",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "年度",
+        "Field2": "会计年度",
+        "Field3": "帐套信息",
+        "Convertion": "",
+        "SortOrder": "11"
+      },
+      {
+        "ID": "10",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "行业",
+        "Field2": "行业",
+        "Field3": "帐套信息",
+        "Convertion": "",
+        "SortOrder": "9"
+      },
+      {
+        "ID": "11",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "组织机构代码",
+        "Field2": "单位组织机构代码",
+        "Field3": "帐套信息",
+        "Convertion": "",
+        "SortOrder": "10"
+      },
+      {
+        "ID": "12",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "接口版本",
+        "Field2": "版本",
+        "Field3": "基本信息",
+        "Convertion": "",
+        "SortOrder": "3"
+      },
+      {
+        "ID": "13",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "接口提供",
+        "Field2": "接口提供",
+        "Field3": "基本信息",
+        "Convertion": "",
+        "SortOrder": "4"
+      },
+      {
+        "ID": "14",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "科目结构",
+        "Field2": "科目结构",
+        "Field3": "帐务信息",
+        "Convertion": "",
+        "SortOrder": "19"
+      },
+      {
+        "ID": "15",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "启用会计期",
+        "Field2": "启用会计期",
+        "Field3": "帐务信息",
+        "Convertion": "",
+        "SortOrder": "17"
+      },
+      {
+        "ID": "16",
+        "MapTable": "货币",
+        "MapSubTable": "",
+        "Field1": "货币代码",
+        "Field2": "1",
+        "Field3": "CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "17",
+        "MapTable": "货币",
+        "MapSubTable": "",
+        "Field1": "货币名称",
+        "Field2": "1",
+        "Field3": "sName",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "18",
+        "MapTable": "货币",
+        "MapSubTable": "",
+        "Field1": "是否本位币",
+        "Field2": "0",
+        "Field3": "BWB",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "19",
+        "MapTable": "项目",
+        "MapSubTable": "",
+        "Field1": "项目编号",
+        "Field2": "1",
+        "Field3": "CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "20",
+        "MapTable": "项目",
+        "MapSubTable": "",
+        "Field1": "项目名称",
+        "Field2": "1",
+        "Field3": "sName",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "21",
+        "MapTable": "单位",
+        "MapSubTable": "",
+        "Field1": "单位编号",
+        "Field2": "1",
+        "Field3": "CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "22",
+        "MapTable": "单位",
+        "MapSubTable": "",
+        "Field1": "单位名称",
+        "Field2": "1",
+        "Field3": "sName",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "30",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "科目编号",
+        "Field2": "1",
+        "Field3": "KM_CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "31",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "科目名称",
+        "Field2": "1",
+        "Field3": "sName",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "32",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "余额方向",
+        "Field2": "1",
+        "Field3": "YEFX",
+        "Convertion": "1，-1",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "33",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "币种",
+        "Field2": "0",
+        "Field3": "BZ_CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "34",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "计量单位",
+        "Field2": "0",
+        "Field3": "SLDW",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "35",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "往来",
+        "Field2": "0",
+        "Field3": "WL",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "36",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "项目",
+        "Field2": "0",
+        "Field3": "XM",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "37",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "科目类型",
+        "Field2": "0",
+        "Field3": "KMLB",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "38",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "科目属性",
+        "Field2": "0",
+        "Field3": "KMSX",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "39",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "供应商",
+        "Field2": "0",
+        "Field3": "GYS",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "40",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "部门",
+        "Field2": "0",
+        "Field3": "BM",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "41",
+        "MapTable": "会计科目",
+        "MapSubTable": "",
+        "Field1": "个人往来",
+        "Field2": "0",
+        "Field3": "GRWL",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "42",
+        "MapTable": "供应商",
+        "MapSubTable": "",
+        "Field1": "代码",
+        "Field2": "1",
+        "Field3": "CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "43",
+        "MapTable": "供应商",
+        "MapSubTable": "",
+        "Field1": "名称",
+        "Field2": "1",
+        "Field3": "sName",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "44",
+        "MapTable": "部门",
+        "MapSubTable": "",
+        "Field1": "部门编号",
+        "Field2": "1",
+        "Field3": "CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "45",
+        "MapTable": "部门",
+        "MapSubTable": "",
+        "Field1": "部门名称",
+        "Field2": "1",
+        "Field3": "sName",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "46",
+        "MapTable": "个人",
+        "MapSubTable": "",
+        "Field1": "代码",
+        "Field2": "1",
+        "Field3": "CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "47",
+        "MapTable": "个人",
+        "MapSubTable": "",
+        "Field1": "名称",
+        "Field2": "1",
+        "Field3": "sName",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "48",
+        "MapTable": "个人",
+        "MapSubTable": "",
+        "Field1": "部门代码",
+        "Field2": "0",
+        "Field3": "DeptID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "76",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "本位币",
+        "Field2": "本位币",
+        "Field3": "帐务信息",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "77",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "单位性质",
+        "Field2": "单位性质",
+        "Field3": "基本信息",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "78",
+        "MapTable": "baseinf",
+        "MapSubTable": "",
+        "Field1": "开发单位",
+        "Field2": "开发单位",
+        "Field3": "基本信息",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "82",
+        "MapTable": "项目信息",
+        "MapSubTable": "",
+        "Field1": "项目编号",
+        "Field2": "1",
+        "Field3": "CodeID",
+        "Convertion": "",
+        "SortOrder": "0"
+      },
+      {
+        "ID": "83",
+        "MapTable": "项目信息",
+        "MapSubTable": "",
+        "Field1": "项目名称",
+        "Field2": "1",
+        "Field3": "sName",
+        "Convertion": "",
+        "SortOrder": "0"
+      }
+    ],
+    "rename_table": [
+      {
+        "ID": "1",
+        "InterfaceID": "金算盘9-Oracle",
+        "OldTable": "职员",
+        "NewTable": "个人"
+      },
+      {
+        "ID": "3",
+        "InterfaceID": "金算盘9-Oracle",
+        "OldTable": "单位",
+        "NewTable": "客户"
+      },
+      {
+        "ID": "4",
+        "InterfaceID": "金算盘9-Oracle",
+        "OldTable": "项目核算",
+        "NewTable": "项目"
+      },
+      {
+        "ID": "5",
+        "InterfaceID": "金算盘9-Oracle",
+        "OldTable": "余额",
+        "NewTable": "原始余额"
+      },
+      {
+        "ID": "10",
+        "InterfaceID": "金算盘6-Access",
+        "OldTable": "职员",
+        "NewTable": "个人"
+      },
+      {
+        "ID": "11",
+        "InterfaceID": "金算盘6-Access",
+        "OldTable": "单位",
+        "NewTable": "客户"
+      },
+      {
+        "ID": "12",
+        "InterfaceID": "金算盘6-Access",
+        "OldTable": "项目核算",
+        "NewTable": "项目"
+      },
+      {
+        "ID": "13",
+        "InterfaceID": "金算盘6-Access",
+        "OldTable": "余额",
+        "NewTable": "原始余额"
+      },
+      {
+        "ID": "15",
+        "InterfaceID": "天心V2004",
+        "OldTable": "年初金额",
+        "NewTable": "年初余额"
+      }
+    ],
+    "rename_table_field": [
+      {
+        "ID": "1",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "个人",
+        "OldField": "员工编号",
+        "NewField": "个人代码"
+      },
+      {
+        "ID": "2",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "个人",
+        "OldField": "员工姓名",
+        "NewField": "个人名称"
+      },
+      {
+        "ID": "3",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "部门",
+        "OldField": "部门编码",
+        "NewField": "部门代码"
+      },
+      {
+        "ID": "4",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "客户",
+        "OldField": "单位编码",
+        "NewField": "客户代码"
+      },
+      {
+        "ID": "5",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "客户",
+        "OldField": "单位名称",
+        "NewField": "客户名称"
+      },
+      {
+        "ID": "6",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "项目",
+        "OldField": "项目编码",
+        "NewField": "项目代码"
+      },
+      {
+        "ID": "7",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "凭证",
+        "OldField": "单位",
+        "NewField": "客户代码"
+      },
+      {
+        "ID": "8",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "凭证",
+        "OldField": "部门",
+        "NewField": "部门代码"
+      },
+      {
+        "ID": "9",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "凭证",
+        "OldField": "员工",
+        "NewField": "个人代码"
+      },
+      {
+        "ID": "10",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "凭证",
+        "OldField": "项目",
+        "NewField": "项目代码"
+      },
+      {
+        "ID": "11",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "凭证",
+        "OldField": "票据号",
+        "NewField": "业务编号"
+      },
+      {
+        "ID": "12",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "科目",
+        "OldField": "单位核算标志",
+        "NewField": "往来"
+      },
+      {
+        "ID": "13",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "科目",
+        "OldField": "部门核算标志",
+        "NewField": "部门"
+      },
+      {
+        "ID": "14",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "科目",
+        "OldField": "员工核算标志",
+        "NewField": "个人往来"
+      },
+      {
+        "ID": "15",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "科目",
+        "OldField": "统计核算标志2",
+        "NewField": "项目"
+      },
+      {
+        "ID": "16",
+        "InterfaceID": "金算盘9-Oracle",
+        "TableName": "凭证",
+        "OldField": "期间",
+        "NewField": "会计期间"
+      },
+      {
+        "ID": "17",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "个人",
+        "OldField": "员工编号",
+        "NewField": "个人代码"
+      },
+      {
+        "ID": "18",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "个人",
+        "OldField": "员工姓名",
+        "NewField": "个人名称"
+      },
+      {
+        "ID": "19",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "部门",
+        "OldField": "部门编码",
+        "NewField": "部门代码"
+      },
+      {
+        "ID": "20",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "客户",
+        "OldField": "单位编码",
+        "NewField": "客户代码"
+      },
+      {
+        "ID": "21",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "客户",
+        "OldField": "单位名称",
+        "NewField": "客户名称"
+      },
+      {
+        "ID": "22",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "项目",
+        "OldField": "项目编码",
+        "NewField": "项目代码"
+      },
+      {
+        "ID": "23",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "凭证",
+        "OldField": "单位",
+        "NewField": "客户代码"
+      },
+      {
+        "ID": "24",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "凭证",
+        "OldField": "部门",
+        "NewField": "部门代码"
+      },
+      {
+        "ID": "25",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "凭证",
+        "OldField": "员工",
+        "NewField": "个人代码"
+      },
+      {
+        "ID": "26",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "凭证",
+        "OldField": "项目",
+        "NewField": "项目代码"
+      },
+      {
+        "ID": "27",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "凭证",
+        "OldField": "票据号",
+        "NewField": "业务编号"
+      },
+      {
+        "ID": "28",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "科目",
+        "OldField": "单位核算标志",
+        "NewField": "往来"
+      },
+      {
+        "ID": "29",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "科目",
+        "OldField": "部门核算标志",
+        "NewField": "部门"
+      },
+      {
+        "ID": "30",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "科目",
+        "OldField": "员工核算标志",
+        "NewField": "个人往来"
+      },
+      {
+        "ID": "31",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "科目",
+        "OldField": "统计核算标志2",
+        "NewField": "项目"
+      },
+      {
+        "ID": "32",
+        "InterfaceID": "金算盘6-Access",
+        "TableName": "凭证",
+        "OldField": "期间",
+        "NewField": "会计期间"
+      },
+      {
+        "ID": "34",
+        "InterfaceID": "天心V2004",
+        "TableName": "部门",
+        "OldField": "部门代号",
+        "NewField": "部门代码"
+      }
+    ],
+    "convert_table": [
+      {
+        "ID": "1",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "个人",
+        "sSQL": "",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "3",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "客户更新1(凭证)",
+        "sSQL": "UPDATE Raw_Voucherdat INNER JOIN Raw_Customerdat ON Raw_Voucherdat.F_21 = Raw_Customerdat.F_1 SET Raw_Voucherdat.F_21 = [Raw_Customerdat].[f_4]+'-'+[Raw_Customerdat].[f_1]",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "4",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "客户更新2",
+        "sSQL": "update raw_CustomerDat set f_1=f_4 + '-' + f_1",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "5",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "科目分隔符号",
+        "sSQL": "insert into raw_baseinf(Section,key,[value]) values('科目','分隔符','-')",
+        "SortOrder": "4",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "6",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "余额",
+        "sSQL": "INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('余额','Raw_yetxtsss','ye.txt',True) Go  INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('年初客户辅助帐余额','Raw_khyetxtsss','khye.txt',True) Go  INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('年初部门辅助帐余额','Raw_bmyetxtsss','bmye.txt',True) Go  INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('年初个人辅助帐余额','Raw_gryetxtsss','grye.txt',True) Go  INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('年初项目辅助帐余额','Raw_xmyetxtsss','xmye.txt',True) Go",
+        "SortOrder": "5",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "7",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "余额（科目)",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','货币代码','C',6,0,8,True)  Go  Create Table Raw_yetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_yetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4 ORDER BY Raw_Baldat.F_3, Raw_Baldat.F_4",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "10",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "凭证",
+        "sSQL": "UPDATE Raw_Voucherdat LEFT JOIN Raw_VouTypedat ON Raw_Voucherdat.F_3 = Raw_VouTypedat.F_1 SET Raw_Voucherdat.F_3 = [Raw_VouTypedat].[F_2]",
+        "SortOrder": "9",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "16",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "余额（客户)",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','货币代码','C',6,0,8,True)  Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','客户代码','C',0,0,9,True)  Go  Create Table Raw_khyetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     F_9 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_khyetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7,F_9) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7, F_23 As F_9 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) and Raw_Baldat.F_23<>'' GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4, Raw_Baldat.F_23 ORDER BY Raw_Baldat.F_3,  Raw_Baldat.F_23, Raw_Baldat.F_4",
+        "SortOrder": "10",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "17",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "客户更新（余额）",
+        "sSQL": "UPDATE Raw_baldat INNER JOIN Raw_Customerdat ON Raw_baldat.F_23 = Raw_Customerdat.F_1 SET Raw_baldat.F_23 = [Raw_Customerdat].[f_4]+'-'+[Raw_Customerdat].[f_1]",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "18",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "余额（部门)",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','货币代码','C',6,0,8,True)  Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','部门代码','C',0,0,9,True)  Go  Create Table Raw_bmyetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     F_9 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_bmyetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7,F_9) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7, F_24 As F_9 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) and Raw_Baldat.F_24<>'' GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4, Raw_Baldat.F_24 ORDER BY Raw_Baldat.F_3,  Raw_Baldat.F_24, Raw_Baldat.F_4",
+        "SortOrder": "12",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "19",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "余额（个人)",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','货币代码','C',6,0,8,True)  Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','个人代码','C',0,0,9,True)  Go  Create Table Raw_gryetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     F_9 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_gryetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7,F_9) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7, F_25 As F_9 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) and Raw_Baldat.F_25<>'' GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4, Raw_Baldat.F_25 ORDER BY Raw_Baldat.F_3,  Raw_Baldat.F_25, Raw_Baldat.F_4",
+        "SortOrder": "13",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "20",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "余额（项目)",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','货币代码','C',6,0,8,True)  Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','项目代码','C',0,0,9,True)  Go  Create Table Raw_xmyetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     F_9 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_xmyetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7,F_9) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7, F_27 As F_9 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) and Raw_Baldat.F_27<>'' GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4, Raw_Baldat.F_27 ORDER BY Raw_Baldat.F_3,  Raw_Baldat.F_27, Raw_Baldat.F_4",
+        "SortOrder": "14",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "21",
+        "InterfaceID": "金算盘9-Oracle",
+        "Description": "客户代码重复检查",
+        "sSQL": "SELECT Raw_Customerdat.f_1,Raw_Customerdat.f_2 FROM Raw_Customerdat INNER JOIN Raw_Customerdat AS Raw_Customerdat_1 ON Raw_Customerdat.F_1 = Raw_Customerdat_1.F_1 where Raw_Customerdat.id<>Raw_Customerdat_1.id",
+        "SortOrder": "15",
+        "IsCheck": "true",
+        "CheckMsg": "以下客户代码重复，无法导入查证系统，请您手工删除任何一个重复代码，并记录在案。",
+        "EnableDelete": "true",
+        "DeleteTable": "Raw_Customerdat",
+        "DeleteField": "F_1"
+      },
+      {
+        "ID": "22",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "个人",
+        "sSQL": "",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "23",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "客户更新（余额）",
+        "sSQL": "UPDATE Raw_Voucherdat INNER JOIN Raw_Customerdat ON Raw_Voucherdat.F_21 = Raw_Customerdat.F_1 SET Raw_Voucherdat.F_21 = [Raw_Customerdat].[f_4]+'-'+[Raw_Customerdat].[f_1]",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "24",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "客户更新1(凭证)",
+        "sSQL": "update raw_CustomerDat set f_1=f_4 + '-' + f_1",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "25",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "客户更新2",
+        "sSQL": "insert into raw_baseinf(Section,key,[value]) values('科目','分隔符','-')",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "26",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "科目分隔符号",
+        "sSQL": "INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('余额','Raw_yetxtsss','ye.txt',True) Go  INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('年初客户辅助帐余额','Raw_khyetxtsss','khye.txt',True) Go  INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('年初部门辅助帐余额','Raw_bmyetxtsss','bmye.txt',True) Go  INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('年初个人辅助帐余额','Raw_gryetxtsss','grye.txt',True) Go  INSERT INTO Raw_Table (TableName,InternalTableName,SourceFile,BuiltIn) VALUES ('年初项目辅助帐余额','Raw_xmyetxtsss','xmye.txt',True) Go",
+        "SortOrder": "4",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "27",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "余额",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_yetxtsss','货币代码','C',6,0,8,True)  Go  Create Table Raw_yetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_yetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4 ORDER BY Raw_Baldat.F_3, Raw_Baldat.F_4",
+        "SortOrder": "5",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "28",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "余额（科目)",
+        "sSQL": "UPDATE Raw_Voucherdat LEFT JOIN Raw_VouTypedat ON Raw_Voucherdat.F_3 = Raw_VouTypedat.F_1 SET Raw_Voucherdat.F_3 = [Raw_VouTypedat].[F_2]",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "29",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "凭证",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','货币代码','C',6,0,8,True)  Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_khyetxtsss','客户代码','C',0,0,9,True)  Go  Create Table Raw_khyetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     F_9 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_khyetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7,F_9) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7, F_23 As F_9 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) and Raw_Baldat.F_23<>'' GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4, Raw_Baldat.F_23 ORDER BY Raw_Baldat.F_3,  Raw_Baldat.F_23, Raw_Baldat.F_4",
+        "SortOrder": "9",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "30",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "余额（客户)",
+        "sSQL": "UPDATE Raw_baldat INNER JOIN Raw_Customerdat ON Raw_baldat.F_23 = Raw_Customerdat.F_1 SET Raw_baldat.F_23 = [Raw_Customerdat].[f_4]+'-'+[Raw_Customerdat].[f_1]",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "31",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "余额（部门)",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','货币代码','C',6,0,8,True)  Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_bmyetxtsss','部门代码','C',0,0,9,True)  Go  Create Table Raw_bmyetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     F_9 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_bmyetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7,F_9) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7, F_24 As F_9 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) and Raw_Baldat.F_24<>'' GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4, Raw_Baldat.F_24 ORDER BY Raw_Baldat.F_3,  Raw_Baldat.F_24, Raw_Baldat.F_4",
+        "SortOrder": "12",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "32",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "余额（个人)",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','货币代码','C',6,0,8,True)  Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_gryetxtsss','个人代码','C',0,0,9,True)  Go  Create Table Raw_gryetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     F_9 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_gryetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7,F_9) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7, F_25 As F_9 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) and Raw_Baldat.F_25<>'' GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4, Raw_Baldat.F_25 ORDER BY Raw_Baldat.F_3,  Raw_Baldat.F_25, Raw_Baldat.F_4",
+        "SortOrder": "13",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "33",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "余额（项目)",
+        "sSQL": "INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','科目代码','C',20,0,1,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','原币期初借方余额','N',20,5,2,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','本位币期初借方余额','N',20,5,3,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','期初借方数量','N',20,5,4,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','原币期初贷方余额','N',20,5,5,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','本位币期初贷方余额','N',20,5,6,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','期初贷方数量','N',20,5,7,True) Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','货币代码','C',6,0,8,True)  Go  INSERT INTO Raw_TableStructure (InternalTableName,FieldName,FieldType,FieldLength,FieldDecimal,SortOrder,BuiltIn) VALUES ('Raw_xmyetxtsss','项目代码','C',0,0,9,True)  Go  Create Table Raw_xmyetxtsss (     ID counter,     F_1 varchar(50),     F_2 Double,     F_3 Double,     F_4 Double,     F_5 Double,     F_6 Double,     F_7 Double,     F_8 VarChar(20),     F_9 VarChar(20),     Constraint PrimaryKey Primary Key(ID ) ) Go  insert into Raw_xmyetxtsss(F_1,F_8,F_2,F_3,F_4,F_5,F_6,F_7,F_9) SELECT Raw_Baldat.F_3 as F_1, Raw_Baldat.F_4 as F_8, Sum(Raw_Baldat.F_17) AS F_2, Sum(Raw_Baldat.F_18) AS F_3, Sum(Raw_Baldat.F_19) AS F_4, Sum(Raw_Baldat.F_20) AS F_5, Sum(Raw_Baldat.F_21) AS F_6, Sum(Raw_Baldat.F_22) AS F_7, F_27 As F_9 FROM Raw_Baldat WHERE (((Raw_Baldat.F_1)=\"{YEAR}\") AND ((Raw_Baldat.F_2)=\"{QYKJQ}\")) and Raw_Baldat.F_27<>'' GROUP BY Raw_Baldat.F_3, Raw_Baldat.F_4, Raw_Baldat.F_27 ORDER BY Raw_Baldat.F_3,  Raw_Baldat.F_27, Raw_Baldat.F_4",
+        "SortOrder": "14",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "34",
+        "InterfaceID": "金算盘6-Access",
+        "Description": "客户代码重复检查",
+        "sSQL": "SELECT Raw_Customerdat.f_1,Raw_Customerdat.f_2 FROM Raw_Customerdat INNER JOIN Raw_Customerdat AS Raw_Customerdat_1 ON Raw_Customerdat.F_1 = Raw_Customerdat_1.F_1 where Raw_Customerdat.id<>Raw_Customerdat_1.id",
+        "SortOrder": "15",
+        "IsCheck": "true",
+        "CheckMsg": "以下客户代码重复，无法导入查证系统，请您手工删除任何一个重复代码，并记录在案。",
+        "EnableDelete": "true",
+        "DeleteTable": "Raw_Customerdat",
+        "DeleteField": "F_1"
+      },
+      {
+        "ID": "37",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5",
+        "Description": "delete",
+        "sSQL": "delete from raw_HSBMTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "38",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5",
+        "Description": "delete",
+        "sSQL": "delete from raw_HSXMTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "39",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5",
+        "Description": "update",
+        "sSQL": "Update Raw_VOUCHERTXT PZ inner join Raw_ZWPZLXTXT LX on LX.F_1=PZ.F_3 Set PZ.F_3 = LX.F_2",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "40",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5pack3",
+        "Description": "delete",
+        "sSQL": "delete from raw_HSBMTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "41",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5pack3",
+        "Description": "delete",
+        "sSQL": "delete from raw_HSXMTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "42",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5pack3",
+        "Description": "update",
+        "sSQL": "Update Raw_VOUCHERTXT PZ inner join Raw_ZWPZLXTXT LX on LX.F_1=PZ.F_3 Set PZ.F_3 = LX.F_2",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "46",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5pack4",
+        "Description": "delete",
+        "sSQL": "delete from raw_HSBMTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "47",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5pack4",
+        "Description": "delete",
+        "sSQL": "delete from raw_HSXMTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "48",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5pack4",
+        "Description": "update",
+        "sSQL": "Update Raw_VOUCHERTXT PZ inner join Raw_ZWPZLXTXT LX on LX.F_1=PZ.F_3 Set PZ.F_3 = LX.F_2",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "49",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5",
+        "Description": "delete",
+        "sSQL": "delete from raw_WBZDTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "50",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5pack3",
+        "Description": "delete",
+        "sSQL": "delete from raw_WBZDTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "51",
+        "InterfaceID": "浪潮集团山东通用软件有限公司8.5pack4",
+        "Description": "delete",
+        "sSQL": "delete from raw_WBZDTXT",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "52",
+        "InterfaceID": "GB-UF8-Tong",
+        "Description": "复制供应商数据1",
+        "sSQL": "insert into Raw_供应商 Select *  from [Raw_单位] where  [F_3] = '供应商'",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "53",
+        "InterfaceID": "GB-UF8-Tong",
+        "Description": "删除老的单位",
+        "sSQL": "delete from [Raw_单位] where  [F_3] = '供应商'",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "54",
+        "InterfaceID": "GB-UF8-Tong",
+        "Description": "删除项目(重复)",
+        "sSQL": "delete from raw_项目",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "55",
+        "InterfaceID": "GB-BOKE-51",
+        "Description": "删除重复凭证",
+        "sSQL": "delete from [Raw_记账凭证] where  [F_15] = '*'",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "56",
+        "InterfaceID": "易飞ERP",
+        "Description": "修改凭证编号",
+        "sSQL": "Update  [Raw_VOUCHERTXT] set F_3=F_3+left(F_4,4),F_4=mid(f_4,9) where len(F_4)>10",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "57",
+        "InterfaceID": "易飞ERP50",
+        "Description": "修改凭证编号",
+        "sSQL": "Update  [Raw_VOUCHERTXT] set F_3=F_3+left(F_4,4),F_4=mid(f_4,9) where len(F_4)>10",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "58",
+        "InterfaceID": "天心V2004",
+        "Description": "修改凭证编号",
+        "sSQL": "Update  [Raw_VOUCHERTXT] set F_6=mid(F_6,3)",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "59",
+        "InterfaceID": "天心V2004",
+        "Description": "修改分隔符",
+        "sSQL": "Update [Raw_BaseInf] set [Value]='' where [Key]='分隔符'",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "60",
+        "InterfaceID": "天心V2004",
+        "Description": "修改科目",
+        "sSQL": "Delete From [Raw_ACCOUNTTXT] where  len([F_1])=1",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "61",
+        "InterfaceID": "新中大A3",
+        "Description": "",
+        "sSQL": "",
+        "SortOrder": "0",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "62",
+        "InterfaceID": "金算盘软件6x",
+        "Description": "检查客户余额",
+        "sSQL": "Delete From [raw_khyetxt] where  len([F_2])=0",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "63",
+        "InterfaceID": "金算盘软件6x",
+        "Description": "检查部门余额",
+        "sSQL": "Delete From [raw_bmyetxt] where  len([F_2])=0",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "64",
+        "InterfaceID": "金算盘软件6x",
+        "Description": "检查项目余额",
+        "sSQL": "Delete From [raw_xmyetxt] where  len([F_2])=0",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "65",
+        "InterfaceID": "金算盘软件6x",
+        "Description": "检查个人余额",
+        "sSQL": "Delete From [raw_gryetxt] where  len([F_2])=0",
+        "SortOrder": "4",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "66",
+        "InterfaceID": "易飞ERP-ALL_Remove",
+        "Description": "修改凭证编号",
+        "sSQL": "Update  [Raw_VOUCHERTXT] set F_3=F_3+left(F_4,4),F_4=mid(f_4,9) where len(F_4)>10",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "67",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "增加开帐凭证处理",
+        "sSQL": "SELECT v.F_1, v.F_6, Sum([v].[F_7]-[v].[F_8]) AS sumDV into tmp_yifei FROM Raw_VOUCHERTXT AS v where v.F_6 Like '期初开账*' GROUP BY v.F_1, v.F_6",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "68",
+        "InterfaceID": "易飞ERP",
+        "Description": "增加开帐凭证处理",
+        "sSQL": "SELECT v.F_1, v.F_6, Sum([v].[F_7]-[v].[F_8]) AS sumDV into tmp_yifei FROM Raw_VOUCHERTXT AS v where v.F_6 Like '期初开账*' GROUP BY v.F_1, v.F_6",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "69",
+        "InterfaceID": "易飞ERP50",
+        "Description": "增加开帐凭证处理",
+        "sSQL": "SELECT v.F_1, v.F_6, Sum([v].[F_7]-[v].[F_8]) AS sumDV into tmp_yifei FROM Raw_VOUCHERTXT AS v where v.F_6 Like '期初开账*' GROUP BY v.F_1, v.F_6",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "70",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "增加开帐凭证处理2",
+        "sSQL": "UPDATE raw_balancetxt AS b, tmp_yifei AS k, Raw_ACCOUNTTXT AS km SET b.F_2 = b.f_2+km.F_3*sumdv WHERE b.F_1=k.F_1 And b.F_1=km.f_1",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "71",
+        "InterfaceID": "易飞ERP",
+        "Description": "增加开帐凭证处理2",
+        "sSQL": "UPDATE raw_balancetxt AS b, tmp_yifei AS k, Raw_ACCOUNTTXT AS km SET b.F_2 = b.f_2+km.F_3*sumdv WHERE b.F_1=k.F_1 And b.F_1=km.f_1",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "72",
+        "InterfaceID": "易飞ERP50",
+        "Description": "增加开帐凭证处理2",
+        "sSQL": "UPDATE raw_balancetxt AS b, tmp_yifei AS k, Raw_ACCOUNTTXT AS km SET b.F_2 = b.f_2+km.F_3*sumdv WHERE b.F_1=k.F_1 And b.F_1=km.f_1",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "73",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "增加开帐凭证处理3",
+        "sSQL": "delete from Raw_VOUCHERTXT v where v.F_6 Like '期初开账*'",
+        "SortOrder": "4",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "74",
+        "InterfaceID": "易飞ERP",
+        "Description": "增加开帐凭证处理3",
+        "sSQL": "delete from Raw_VOUCHERTXT v where v.F_6 Like '期初开账*'",
+        "SortOrder": "4",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "75",
+        "InterfaceID": "易飞ERP50",
+        "Description": "增加开帐凭证处理3",
+        "sSQL": "delete from Raw_VOUCHERTXT v where v.F_6 Like '期初开账*'",
+        "SortOrder": "4",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "76",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "增加开帐凭证处理4",
+        "sSQL": "drop table tmp_yifei",
+        "SortOrder": "5",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "77",
+        "InterfaceID": "易飞ERP",
+        "Description": "增加开帐凭证处理4",
+        "sSQL": "drop table tmp_yifei",
+        "SortOrder": "5",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "78",
+        "InterfaceID": "易飞ERP50",
+        "Description": "增加开帐凭证处理4",
+        "sSQL": "drop table tmp_yifei",
+        "SortOrder": "5",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "79",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "修改科目全名",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "80",
+        "InterfaceID": "易飞ERP",
+        "Description": "修改科目全名",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "81",
+        "InterfaceID": "易飞ERP50",
+        "Description": "修改科目全名",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "82",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "修改科目全名-重复1",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "83",
+        "InterfaceID": "易飞ERP",
+        "Description": "修改科目全名-重复1",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "84",
+        "InterfaceID": "易飞ERP50",
+        "Description": "修改科目全名-重复1",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "85",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "修改科目全名-重复2",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "86",
+        "InterfaceID": "易飞ERP",
+        "Description": "修改科目全名-重复2",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "87",
+        "InterfaceID": "易飞ERP50",
+        "Description": "修改科目全名-重复2",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "88",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "修改科目全名-重复3",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "89",
+        "InterfaceID": "易飞ERP",
+        "Description": "修改科目全名-重复3",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "90",
+        "InterfaceID": "易飞ERP50",
+        "Description": "修改科目全名-重复3",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "91",
+        "InterfaceID": "易飞ERP-ALL",
+        "Description": "修改科目全名-重复4",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "92",
+        "InterfaceID": "易飞ERP",
+        "Description": "修改科目全名-重复4",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "93",
+        "InterfaceID": "易飞ERP50",
+        "Description": "修改科目全名-重复4",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'-')+1) where instr(f_2,'-')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "94",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目重复",
+        "sSQL": "SELECT DISTINCT s.F_1, s.F_2, s.F_3 INTO tempacc FROM Raw_ACCOUNTTXT s",
+        "SortOrder": "1",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "95",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目重复",
+        "sSQL": "delete from Raw_ACCOUNTTXT",
+        "SortOrder": "2",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "96",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目重复",
+        "sSQL": "insert into raw_accounttxt(f_1,f_2,f_3) select f_1,f_2,f_3 from tempacc",
+        "SortOrder": "3",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "97",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目重复",
+        "sSQL": "drop table tempacc",
+        "SortOrder": "4",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "98",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目全名",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'\\')+1) where instr(f_2,'\\')>0",
+        "SortOrder": "5",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "99",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目全名-重复1",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'\\')+1) where instr(f_2,'\\')>0",
+        "SortOrder": "6",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "100",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目全名-重复2",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'\\')+1) where instr(f_2,'\\')>0",
+        "SortOrder": "7",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "101",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目全名-重复3",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'\\')+1) where instr(f_2,'\\')>0",
+        "SortOrder": "8",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      },
+      {
+        "ID": "102",
+        "InterfaceID": "上海立成",
+        "Description": "修改科目全名-重复4",
+        "sSQL": "update raw_accounttxt set f_2=mid(f_2,instr(f_2,'\\')+1) where instr(f_2,'\\')>0",
+        "SortOrder": "9",
+        "IsCheck": "false",
+        "CheckMsg": "",
+        "EnableDelete": "false",
+        "DeleteTable": "",
+        "DeleteField": ""
+      }
+    ]
+  }
+}

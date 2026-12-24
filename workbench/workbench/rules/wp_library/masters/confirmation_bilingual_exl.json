@@ -1,0 +1,206 @@
+{
+  "schema": "wp-master/1",
+  "id": "confirmation_bilingual",
+  "name": "往来款项函询情况表(中英文)",
+  "engine": "exl",
+  "category": "可选格式的询证函",
+  "kind": "confirmation_letter",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "往来款项函询情况表(中英文).exl.XML",
+    "master": "往来款项函询情况表(中英文).exl",
+    "evb": null,
+    "xml_sha256": "a8c5381ed356928c99afbeb1c061def6f6c6e88f26ba678ef2b9cc2f82473d4a",
+    "master_bytes": 20793
+  },
+  "workpaper": {
+    "ID": "1484",
+    "Folder": "ParentZC",
+    "sName": "模板科目往来款项函询（外币）",
+    "iType": "3",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Exl\\往来款项函询情况表(中英文).exl",
+    "iPosition": "5",
+    "BuildIn": "False",
+    "IndexNo": "111-5"
+  },
+  "generate_def": {
+    "WorkPaperID": "1484",
+    "SubAreaName": "往来询证函",
+    "iType": "-1",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "Filtered": "False",
+    "FilterNum": "0",
+    "SaveExternal": "False",
+    "KeepFormula": "False",
+    "AreaName": ""
+  },
+  "relation_set": [
+    {
+      "key": "第1列",
+      "source": ""
+    },
+    {
+      "key": "第2列",
+      "source": ""
+    },
+    {
+      "key": "第3列",
+      "source": ""
+    }
+  ],
+  "check_formulas": [],
+  "check_formula_count": 0,
+  "cross_check": {
+    "relation_columns": 3,
+    "binary_bound_columns": 5,
+    "note": "XML RelationSet 记录**可见表格列位**（如第3列=46），二进制扫描记录**命名列绑定**（如 SYH/DWMC）；两者语义不同，均原样保留。"
+  },
+  "evb_inline_bytes": 5024,
+  "evb_inline_sha256": "def62da2cc49d94d0110013ba86024f59f1be8e34ef1aa0b2b5649537058bff8",
+  "columns": [
+    {
+      "seq": 1,
+      "name": "BBRQ",
+      "role": "report_date",
+      "byte_offset": 6845
+    },
+    {
+      "seq": 2,
+      "name": "CombineSTR",
+      "role": "combined_label",
+      "byte_offset": 6861
+    },
+    {
+      "seq": 3,
+      "name": "DQKM",
+      "role": "account_code",
+      "byte_offset": 6883
+    },
+    {
+      "seq": 4,
+      "name": "DWMC",
+      "role": "entity_name",
+      "byte_offset": 6899
+    },
+    {
+      "seq": 5,
+      "name": "QMYE",
+      "role": "closing_balance",
+      "byte_offset": 6915
+    }
+  ],
+  "regions": [
+    {
+      "name": "FHR",
+      "row": 4,
+      "col": 8,
+      "byte_offset": 7017
+    },
+    {
+      "name": "FHRQ",
+      "row": 4,
+      "col": 10,
+      "byte_offset": 7044
+    },
+    {
+      "name": "SYH",
+      "row": 2,
+      "col": 8,
+      "byte_offset": 7101
+    },
+    {
+      "name": "ZXR",
+      "row": 3,
+      "col": 8,
+      "byte_offset": 7128
+    },
+    {
+      "name": "ZXRQ",
+      "row": 3,
+      "col": 10,
+      "byte_offset": 7155
+    }
+  ],
+  "header_texts": [
+    "往来询证情况表",
+    "往来款项函询情况表",
+    "索引号:",
+    "日期:",
+    "实施替代审计程序可以确认金额",
+    "单位名称",
+    "可以确认金额",
+    "企业期末",
+    "总金额：",
+    "模板科目样本户数：",
+    "抽取样本占总户数的比例：",
+    "收到回函的样本金额：",
+    "占样本总金额的比例：",
+    "可确认金额占样本总额的比例：",
+    "索引号",
+    "日期",
+    "会计师事务所有限公司为本单位委托进行审计的会计事务所，在其审核本单位账目的过程中，",
+    "欲证明敝公司下列所存在和所结欠贵公司之记录（此函仅为复核账目之用，并非催账结算）：",
+    "截止日期",
+    "备注",
+    "模板科目",
+    "欠贵公司金额",
+    "如上述金额与贵公司账目相符，请于下列",
+    "处列出其明细表。上述账目若在此截止日期后已结清，仍请及时回函为盼：",
+    "日期）"
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ"
+  ],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "ok",
+    "relation_set": "ok",
+    "check_formulas": "none",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "byte_range": [
+        0,
+        6845
+      ],
+      "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+    },
+    {
+      "byte_range": [
+        7219,
+        20793
+      ],
+      "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+    },
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

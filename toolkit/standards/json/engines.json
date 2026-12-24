@@ -1,0 +1,111 @@
+{
+  "$schema": "audit.engines@1",
+  "count": 15,
+  "engines": [
+    {
+      "id": "E01",
+      "name": "重新计算",
+      "standard": "CSA 1301 重新计算",
+      "automation": "全自动",
+      "accounts": "折旧摊销、利息、税金、薪酬、坏账/跌价准备、成本结转"
+    },
+    {
+      "id": "E02",
+      "name": "核对匹配",
+      "standard": "CSA 1301 检查（记录核对）",
+      "automation": "全自动",
+      "accounts": "总账↔明细、账↔表、三单匹配、全部科目"
+    },
+    {
+      "id": "E03",
+      "name": "银行流水核对",
+      "standard": "CSA 1301 / 1141 舞弊应对",
+      "automation": "全自动",
+      "accounts": "货币资金、收入/采购真实性、资金往来"
+    },
+    {
+      "id": "E04",
+      "name": "函证",
+      "standard": "CSA 1312",
+      "automation": "半自动（收发为人工/第三方）",
+      "accounts": "银行存款、应收应付、借款、代管存货"
+    },
+    {
+      "id": "E05",
+      "name": "抽样与细节测试",
+      "standard": "CSA 1314",
+      "automation": "全自动",
+      "accounts": "所有需抽凭的科目"
+    },
+    {
+      "id": "E06",
+      "name": "分录测试（JET）",
+      "standard": "CSA 1141 §管理层凌驾",
+      "automation": "全自动",
+      "accounts": "全部分录（舞弊应对规定动作）"
+    },
+    {
+      "id": "E07",
+      "name": "截止测试",
+      "standard": "CSA 1301 / 1231",
+      "automation": "全自动",
+      "accounts": "收入、费用、采购、收发存"
+    },
+    {
+      "id": "E08",
+      "name": "分析程序",
+      "standard": "CSA 1313",
+      "automation": "全自动",
+      "accounts": "全部科目（风险评估+实质性分析+总体复核）"
+    },
+    {
+      "id": "E09",
+      "name": "文档信息抽取",
+      "standard": "CSA 1301 检查（支撑能力）",
+      "automation": "全自动",
+      "accounts": "凭证/合同/发票/回函/对账单"
+    },
+    {
+      "id": "E10",
+      "name": "外部数据交叉验证",
+      "standard": "CSA 1301 外部证据",
+      "automation": "全自动",
+      "accounts": "关联方识别、地址核验、申报表核对"
+    },
+    {
+      "id": "E11",
+      "name": "监盘支持",
+      "standard": "CSA 1311",
+      "automation": "现场人工+系统支持",
+      "accounts": "存货、固定资产"
+    },
+    {
+      "id": "E12",
+      "name": "会计估计复核",
+      "standard": "CSA 1321",
+      "automation": "半自动",
+      "accounts": "商誉/资产减值、预计负债、公允价值"
+    },
+    {
+      "id": "E13",
+      "name": "关联方与异常交易检测",
+      "standard": "CSA 1323",
+      "automation": "全自动",
+      "accounts": "关联方交易、资金占用、异常对手方"
+    },
+    {
+      "id": "E14",
+      "name": "期后事项与披露核对",
+      "standard": "CSA 1332 / 1501 披露",
+      "automation": "半自动",
+      "accounts": "期后收付款、诉讼、报表披露完整性"
+    },
+    {
+      "id": "E15",
+      "name": "摘要穿透重分类",
+      "standard": "CSA 1313（分析程序·实质性分析）",
+      "automation": "全自动",
+      "accounts": "管理费用/销售费用·摘要关键词→业务实质·科目码归属校验·跨科目重分类·纳税调整联动（见A.14.5）"
+    }
+  ]
+}

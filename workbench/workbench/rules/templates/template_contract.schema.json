@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "auditpine.template_contract/1",
+  "title": "AuditPine 底稿模板契约",
+  "type": "object",
+  "required": [
+    "schema", "template_id", "version", "family", "name", "sheet",
+    "layout", "columns", "formula_templates", "sections",
+    "evidence_requirements", "allowed_ops", "lock"
+  ],
+  "properties": {
+    "schema": {"const": "auditpine.template_contract/1"},
+    "template_id": {"type": "string", "minLength": 3},
+    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "family": {
+      "enum": ["审定表", "明细表", "凭证抽查", "函证", "程序表"]
+    },
+    "name": {"type": "string"},
+    "sheet": {"type": "string"},
+    "description": {"type": "string"},
+    "input_columns": {"type": "array", "items": {"type": "string"}},
+    "yellow_fill": {"type": "string"},
+    "layout": {
+      "type": "object",
+      "required": ["header_rows", "data_region", "protected_ranges"],
+      "properties": {
+        "header_rows": {"type": "array", "items": {"type": "integer"}},
+        "data_region": {"type": "string"},
+        "data_end_rule": {
+          "enum": ["last_nonempty_row", "last_nonempty_row_before_total", "fixed"]
+        },
+        "protected_ranges": {"type": "array", "items": {"type": "string"}},
+        "print_area": {"type": "string"},
+        "total_row_label": {"type": "string"}
+      }
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["key", "header", "col", "role", "header_row"],
+        "properties": {
+          "key": {"type": "string"},
+          "header": {"type": "string"},
+          "col": {"type": "string"},
+          "col_span": {"type": "integer", "minimum": 1},
+          "header_row": {"type": "integer"},
+          "role": {
+            "enum": [
+              "subject", "detail_key", "ledger_opening", "ledger_movement",
+              "ledger_closing", "ledger_balance", "adjustment", "reclass",
+              "audit_difference", "prior_year_audited", "derived",
+              "cross_reference", "evidence_ref", "checklist", "note",
+              "text", "sampling_meta", "procedure"
+            ]
+          },
+          "source": {"type": "string"},
+          "formula": {"type": "string"},
+          "editable": {"type": "boolean"},
+          "required": {"type": "boolean"},
+          "meaning": {"type": "string"}
+        }
+      }
+    },
+    "formula_templates": {
+      "type": "object",
+      "additionalProperties": {"type": "string"}
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "label", "range", "required"],
+        "properties": {
+          "key": {"type": "string"},
+          "label": {"type": "string"},
+          "range": {"type": "string"},
+          "placement": {"enum": ["fixed", "after_data", "after_total"]},
+          "offset": {"type": "integer", "minimum": 0},
+          "required": {"type": "boolean"},
+          "min_chars": {"type": "integer", "minimum": 0},
+          "meaning": {"type": "string"}
+        }
+      }
+    },
+    "evidence_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "label", "required"],
+        "properties": {
+          "key": {"type": "string"},
+          "label": {"type": "string"},
+          "required": {"type": "boolean"},
+          "source": {"type": "string"}
+        }
+      }
+    },
+    "allowed_ops": {
+      "type": "array",
+      "items": {
+        "enum": ["insert_rows", "delete_rows", "insert_cols", "delete_cols",
+                 "fill_formula_down"]
+      }
+    },
+    "validation": {"type": "array", "items": {"type": "string"}},
+    "lock": {
+      "type": "object",
+      "required": ["locked", "hash"],
+      "properties": {
+        "locked": {"type": "boolean"},
+        "hash": {"type": "string"},
+        "baseline_id": {"type": "string"},
+        "locked_by": {"type": "string"},
+        "locked_at": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+%% auditwp.sty -- v3.0 (2026-12-18) report-style audit workpaper style
+%% Single source of truth for the type scale:
+%%   kicker 9.5 / title 16 / section 11.5 / hA 10.8 / hB 10.5 / hC 10.5
+%%   body 10.5 (leading 16.5) / meta 9.5 / table 9.0 (dense 8.0) / statement 8.5
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{auditwp}[2026/12/18 v3.0 report-style audit workpaper]
+\RequirePackage[table]{xcolor}
+\RequirePackage{geometry}
+\RequirePackage{tabularray}
+\RequirePackage{array}
+\RequirePackage{tabularx}
+\RequirePackage{fancyhdr}
+\RequirePackage{needspace}
+\RequirePackage{fontspec}
+\RequirePackage{xeCJK}
+\RequirePackage{ragged2e}
+\RequirePackage{etoolbox}
+
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+\setCJKmainfont{SimSun}[BoldFont=SimHei, ItalicFont=KaiTi]
+\setCJKsansfont{SimHei}
+\setCJKmonofont{FangSong}
+\setCJKfamilyfont{zhsong}{SimSun}
+\setCJKfamilyfont{zhhei}{SimHei}
+\setCJKfamilyfont{zhkai}{KaiTi}
+\setCJKfamilyfont{zhfs}{FangSong}
+\providecommand{\heiti}{\CJKfamily{zhhei}}
+\providecommand{\kaishu}{\CJKfamily{zhkai}}
+\providecommand{\fangsong}{\CJKfamily{zhfs}}
+\xeCJKDeclareCharClass{CJK}{"2010->"2027, "203B->"203B, "2100->"21FF, "2460->"24FF, "25A0->"27BF, "3200->"33FF}
+
+% ---------------------------------------------------------------- palette
+\definecolor{ink}{HTML}{111111}
+\definecolor{muted}{HTML}{555B61}
+\definecolor{rulegray}{HTML}{9AA0A6}
+\definecolor{headerbg}{HTML}{F2F3F4}
+
+% ---------------------------------------------------------------- type scale
+\newcommand{\WPKicker}{\fontsize{9.5pt}{12pt}\selectfont}
+\newcommand{\WPKickerR}{\fontsize{9pt}{11pt}\selectfont}
+\newcommand{\WPTitle}{\heiti\fontsize{16pt}{21pt}\selectfont}
+\newcommand{\WPSub}{\heiti\fontsize{11.5pt}{15pt}\selectfont}
+\newcommand{\WPSec}{\heiti\fontsize{11.5pt}{15pt}\selectfont}
+\newcommand{\WPHa}{\heiti\fontsize{10.8pt}{14.5pt}\selectfont}
+\newcommand{\WPHb}{\heiti\fontsize{10.5pt}{14pt}\selectfont}
+\newcommand{\WPHc}{\bfseries\fontsize{10.5pt}{14pt}\selectfont}
+\newcommand{\WPBody}{\fontsize{10.5pt}{16.6pt}\selectfont}
+\newcommand{\WPMeta}{\fontsize{9.5pt}{13.4pt}\selectfont}
+\newcommand{\WPSmall}{\fontsize{8.6pt}{11.4pt}\selectfont}
+\newcommand{\WPTable}{\fontsize{9pt}{11.5pt}\selectfont}
+\newcommand{\WPTableDense}{\fontsize{8pt}{10.3pt}\selectfont}
+\newcommand{\WPStmt}{\fontsize{8.5pt}{10.6pt}\selectfont}
+\newcommand{\WPRun}{\fontsize{8.6pt}{10.4pt}\selectfont}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\AtBeginDocument{\fontsize{9pt}{11.4pt}\selectfont\color{ink}}
+\emergencystretch=2em
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% ---------------------------------------------------------------- page furniture
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height \headrulewidth\hfill}}
+\fancyhead[L]{\WPRun\color{muted}\runindex\quad\runtitle\quad{\heiti（续）}}
+\fancyhead[R]{\WPRun\color{muted}\runclient}
+\fancyfoot[C]{}
+\fancypagestyle{firstpage}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\renewcommand{\headrule}{}}
+
+% ---------------------------------------------------------------- building blocks
+\newenvironment{firstheader}{}{}
+
+% section band (程序说明 / 程序工作区 / 审计说明及结论)
+\newcommand{\reportsection}[1]{%
+  \par\vspace{3.4mm}\needspace{3\baselineskip}%
+  \noindent{\heiti\WPSec #1}\par\vspace{1.1mm}%
+  \noindent{\color{rulegray}\rule{\linewidth}{0.5pt}}\par\vspace{1.9mm}}
+% source headings
+\newcommand{\wphA}[1]{\par\vspace{2.8mm}\needspace{2.4\baselineskip}\noindent{\heiti\WPHa #1}\par\vspace{1.0mm}}
+\newcommand{\wphB}[1]{\par\vspace{2.0mm}\needspace{2.2\baselineskip}\noindent{\heiti\WPHb #1}\par\vspace{0.7mm}}
+\newcommand{\wphC}[1]{\par\vspace{1.4mm}\needspace{2.0\baselineskip}\noindent{\WPHc #1}\par\vspace{0.5mm}}
+\newcommand{\wpcenter}[1]{\par\vspace{0.8mm}{\centering #1\par}\vspace{0.8mm}}
+\newcommand{\wpnote}[1]{\par\noindent{\WPSmall\color{muted}#1}\par}
+
+% signature blank: at least 3 cm underline wherever the source says 待签
+\newcommand{\signblank}{\mbox{\rule[-1.0pt]{3cm}{0.5pt}}}
+\newcommand{\signblankL}{\mbox{\rule[-1.0pt]{3.2cm}{0.5pt}}}
+
+% prose paragraph: numbered items hang, plain paragraphs indent 2 em (explicit body size)
+\newcommand{\wpplain}[1]{\par\vspace{0.7mm}\begingroup\WPBody\noindent\hspace{2em}#1\par\endgroup}
+\newcommand{\wphang}[1]{\par\vspace{0.7mm}\begingroup\WPBody\noindent\hangindent=2.2em\hangafter=1 #1\par\endgroup}
+
+% ---------------------------------------------------------------- tables
+\DefTblrTemplate{contfoot-text}{default}{}
+\DefTblrTemplate{conthead-text}{default}{}
+\SetTblrDefault{colsep=3.2pt,rowsep=1.1pt}
+\SetTblrStyle{conthead}{font=\WPSmall\color{muted}}
+\endinput

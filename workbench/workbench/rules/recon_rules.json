@@ -1,0 +1,4992 @@
+{
+  "meta": {
+    "description": "勾稽规则包（统一 R3 格式：eCPA CheckFormula + 白皮书附录A.3）",
+    "generated_at": "2026-10-15T20:05:21+0800",
+    "counts": {
+      "ecpa": 114,
+      "whitepaper": 22,
+      "total": 136
+    },
+    "sources": [
+      "[local-path-omitted]",
+      "[local-path-omitted]"
+    ],
+    "mappings": {
+      "ecpa_severity": "Import 字段：0→stop（核心平衡校验），1→warn",
+      "ecpa_level": "CheckType：0→表内，1→表间（依据样例规则推断，原值见 raw）",
+      "whitepaper_severity": "致命→stop，严重→warn，提示→info"
+    },
+    "attribution_rules_note": "attribution_rules 默认空数组，Task 6 按归因规则 rule_id 填充",
+    "assertions_vocabulary": [
+      "存在",
+      "完整性",
+      "准确性",
+      "截止",
+      "分类",
+      "计价与分摊",
+      "权利与义务",
+      "列报"
+    ],
+    "data_requirements_vocabulary": [
+      "报表数据",
+      "报表模板数据",
+      "科目余额表",
+      "凭证",
+      "底稿区域",
+      "附注",
+      "调整台账",
+      "重要性底稿",
+      "未更正错报汇总",
+      "调整分录",
+      "函证记录",
+      "监盘记录",
+      "持续经营评估",
+      "关联方交易清单",
+      "底稿签字记录"
+    ],
+    "enrichment": {
+      "applied_at": "2026-11-14",
+      "version": 1,
+      "fields": [
+        "version",
+        "owner",
+        "assertions",
+        "data_requirements",
+        "enabled",
+        "standards"
+      ],
+      "mapping_note": "由规则名称/表达式关键词确定性推导，词表见 assertions_vocabulary/data_requirements_vocabulary"
+    }
+  },
+  "items": [
+    {
+      "rule_id": "ECPA-A000000001",
+      "name": "期初未审资产不等于负债",
+      "source": "eCPA CheckFormula",
+      "level": "表内",
+      "expression": "BBQC(\"资产总计\") = BBQC(\"负债及股东权益总计\")",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000001",
+        "CheckType": "0",
+        "Formula": "BBQC(\"资产总计\")",
+        "Formula2": "BBQC(\"负债及股东权益总计\")",
+        "Relation": "=",
+        "Message": "期初未审资产不等于负债",
+        "Import": "0",
+        "WorkPaperID": "52",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "底稿区域"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000002",
+      "name": "期末未审资产不等于负债",
+      "source": "eCPA CheckFormula",
+      "level": "表内",
+      "expression": "BBQM(\"资产总计\") = BBQM(\"负债及股东权益总计\")",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000002",
+        "CheckType": "0",
+        "Formula": "BBQM(\"资产总计\")",
+        "Formula2": "BBQM(\"负债及股东权益总计\")",
+        "Relation": "=",
+        "Message": "期末未审资产不等于负债",
+        "Import": "0",
+        "WorkPaperID": "52",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "底稿区域"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000003",
+      "name": "期末审定资产不等于负债",
+      "source": "eCPA CheckFormula",
+      "level": "表内",
+      "expression": "BBQMA(\"资产总计\") = BBQMA(\"负债及股东权益总计\")",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000003",
+        "CheckType": "0",
+        "Formula": "BBQMA(\"资产总计\")",
+        "Formula2": "BBQMA(\"负债及股东权益总计\")",
+        "Relation": "=",
+        "Message": "期末审定资产不等于负债",
+        "Import": "0",
+        "WorkPaperID": "370",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "底稿区域",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000004",
+      "name": "期初审定资产不等于负债",
+      "source": "eCPA CheckFormula",
+      "level": "表内",
+      "expression": "BBQCA(\"资产总计\") = BBQCA(\"负债及股东权益总计\")",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000004",
+        "CheckType": "0",
+        "Formula": "BBQCA(\"资产总计\")",
+        "Formula2": "BBQCA(\"负债及股东权益总计\")",
+        "Relation": "=",
+        "Message": "期初审定资产不等于负债",
+        "Import": "0",
+        "WorkPaperID": "370",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "底稿区域",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000005",
+      "name": "未审资产负债表所示“未分配利润”年初余额与利润表所示“年末未分配利润”（上年数）不一致",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQC(\"未分配利润\",1) = BBQC(\"未分配利润\",2)",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000005",
+        "CheckType": "1",
+        "Formula": "BBQC(\"未分配利润\",1)",
+        "Formula2": "BBQC(\"未分配利润\",2)",
+        "Relation": "=",
+        "Message": "未审资产负债表所示“未分配利润”年初余额与利润表所示“年末未分配利润”（上年数）不一致",
+        "Import": "0",
+        "WorkPaperID": "52",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "科目余额表",
+        "底稿区域"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000006",
+      "name": "未审资产负债表所示“未分配利润”期末余额与审计前利润表所示“期末未分配利润”不一致",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQM(\"未分配利润\",1) = BBQM(\"未分配利润\",2)",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000006",
+        "CheckType": "1",
+        "Formula": "BBQM(\"未分配利润\",1)",
+        "Formula2": "BBQM(\"未分配利润\",2)",
+        "Relation": "=",
+        "Message": "未审资产负债表所示“未分配利润”期末余额与审计前利润表所示“期末未分配利润”不一致",
+        "Import": "0",
+        "WorkPaperID": "52",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "科目余额表",
+        "底稿区域"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000007",
+      "name": "审定资产负债表所示“未分配利润”年初余额与利润表所示“年末未分配利润”（上年数）不一致",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(\"未分配利润\",1) = BBQCA(\"未分配利润\",2)",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000007",
+        "CheckType": "1",
+        "Formula": "BBQCA(\"未分配利润\",1)",
+        "Formula2": "BBQCA(\"未分配利润\",2)",
+        "Relation": "=",
+        "Message": "审定资产负债表所示“未分配利润”年初余额与利润表所示“年末未分配利润”（上年数）不一致",
+        "Import": "0",
+        "WorkPaperID": "370",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "科目余额表",
+        "底稿区域",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000008",
+      "name": "审定资产负债表所示“未分配利润”期末余额与审计前利润表所示“期末未分配利润”不一致",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(\"未分配利润\",1) = BBQMA(\"未分配利润\",2)",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000008",
+        "CheckType": "1",
+        "Formula": "BBQMA(\"未分配利润\",1)",
+        "Formula2": "BBQMA(\"未分配利润\",2)",
+        "Relation": "=",
+        "Message": "审定资产负债表所示“未分配利润”期末余额与审计前利润表所示“期末未分配利润”不一致",
+        "Import": "0",
+        "WorkPaperID": "370",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "科目余额表",
+        "底稿区域",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000009",
+      "name": "未审现金流量表正文部分所示“经营活动产生的现金流量净额”与补充资料所示不一致。",
+      "source": "eCPA CheckFormula",
+      "level": "表内",
+      "expression": "BBQM(\"31\",3) = BBQM(\"57\",3)",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000009",
+        "CheckType": "0",
+        "Formula": "BBQM(\"31\",3)",
+        "Formula2": "BBQM(\"57\",3)",
+        "Relation": "=",
+        "Message": "未审现金流量表正文部分所示“经营活动产生的现金流量净额”与补充资料所示不一致。",
+        "Import": "0",
+        "WorkPaperID": "54",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "底稿区域"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000010",
+      "name": "审定现金流量表正文部分所示“经营活动产生的现金流量净额”与补充资料所示不一致。",
+      "source": "eCPA CheckFormula",
+      "level": "表内",
+      "expression": "BBQMA(\"31\",3) = BBQMA(\"57\",3)",
+      "severity": "stop",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000010",
+        "CheckType": "0",
+        "Formula": "BBQMA(\"31\",3)",
+        "Formula2": "BBQMA(\"57\",3)",
+        "Relation": "=",
+        "Message": "审定现金流量表正文部分所示“经营活动产生的现金流量净额”与补充资料所示不一致。",
+        "Import": "0",
+        "WorkPaperID": "372",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "底稿区域",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000011",
+      "name": "报表所示'货币资金'的'报表审定期初余额(上期数)'与附注部分'货币资金'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(货币资金) = MXBData(\"货币资金\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000011",
+        "CheckType": "1",
+        "Formula": "BBQCA(货币资金)",
+        "Formula2": "MXBData(\"货币资金\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'货币资金'的'报表审定期初余额(上期数)'与附注部分'货币资金'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "473",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000012",
+      "name": "报表所示'货币资金'的'报表审定期末余额(本期数)'与附注部分'货币资金'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(货币资金) = MXBData(\"货币资金\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000012",
+        "CheckType": "1",
+        "Formula": "BBQMA(货币资金)",
+        "Formula2": "MXBData(\"货币资金\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'货币资金'的'报表审定期末余额(本期数)'与附注部分'货币资金'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "473",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000013",
+      "name": "报表所示'应收票据'的'报表审定期初余额(上期数)'与附注部分'应收票据'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应收票据) = MXBData(\"应收票据\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000013",
+        "CheckType": "1",
+        "Formula": "BBQCA(应收票据)",
+        "Formula2": "MXBData(\"应收票据\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收票据'的'报表审定期初余额(上期数)'与附注部分'应收票据'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "474",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000014",
+      "name": "报表所示'应收票据'的'报表审定期末余额(本期数)'与附注部分'应收票据'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应收票据) = MXBData(\"应收票据\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000014",
+        "CheckType": "1",
+        "Formula": "BBQMA(应收票据)",
+        "Formula2": "MXBData(\"应收票据\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收票据'的'报表审定期末余额(本期数)'与附注部分'应收票据'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "474",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000015",
+      "name": "报表所示'应收股利'的'报表审定期初余额(上期数)'与附注部分'应收股利'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应收股利) = MXBData(\"应收股利\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000015",
+        "CheckType": "1",
+        "Formula": "BBQCA(应收股利)",
+        "Formula2": "MXBData(\"应收股利\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收股利'的'报表审定期初余额(上期数)'与附注部分'应收股利'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "475",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000016",
+      "name": "报表所示'应收股利'的'报表审定期末余额(本期数)'与附注部分'应收股利'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应收股利) = MXBData(\"应收股利\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000016",
+        "CheckType": "1",
+        "Formula": "BBQMA(应收股利)",
+        "Formula2": "MXBData(\"应收股利\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收股利'的'报表审定期末余额(本期数)'与附注部分'应收股利'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "475",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000017",
+      "name": "报表所示'应收利息'的'报表审定期初余额(上期数)'与附注部分'应收利息'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应收利息) = MXBData(\"应收利息\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000017",
+        "CheckType": "1",
+        "Formula": "BBQCA(应收利息)",
+        "Formula2": "MXBData(\"应收利息\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收利息'的'报表审定期初余额(上期数)'与附注部分'应收利息'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "476",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000018",
+      "name": "报表所示'应收利息'的'报表审定期末余额(本期数)'与附注部分'应收利息'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应收利息) = MXBData(\"应收利息\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000018",
+        "CheckType": "1",
+        "Formula": "BBQMA(应收利息)",
+        "Formula2": "MXBData(\"应收利息\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收利息'的'报表审定期末余额(本期数)'与附注部分'应收利息'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "476",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000019",
+      "name": "报表所示'应收账款'的'报表期初余额(上期数)'与附注部分'应收账款'的'期初余额-净额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQC(应收账款) = MXBData(\"应收账款\",\"期初余额-净额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000019",
+        "CheckType": "1",
+        "Formula": "BBQC(应收账款)",
+        "Formula2": "MXBData(\"应收账款\",\"期初余额-净额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收账款'的'报表期初余额(上期数)'与附注部分'应收账款'的'期初余额-净额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "477",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000020",
+      "name": "报表所示'应收账款'的'报表审定期末余额(本期数)'与附注部分'应收账款'的'期末余额-净额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应收账款) = MXBData(\"应收账款\",\"期末余额-净额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000020",
+        "CheckType": "1",
+        "Formula": "BBQMA(应收账款)",
+        "Formula2": "MXBData(\"应收账款\",\"期末余额-净额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收账款'的'报表审定期末余额(本期数)'与附注部分'应收账款'的'期末余额-净额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "477",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000021",
+      "name": "报表所示'预付账款'的'报表期初余额(上期数)'与附注部分'预付账款'的'期初余额-净额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQC(预付账款) = MXBData(\"预付账款\",\"期初余额-净额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000021",
+        "CheckType": "1",
+        "Formula": "BBQC(预付账款)",
+        "Formula2": "MXBData(\"预付账款\",\"期初余额-净额\")",
+        "Relation": "=",
+        "Message": "报表所示'预付账款'的'报表期初余额(上期数)'与附注部分'预付账款'的'期初余额-净额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "478",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000022",
+      "name": "报表所示'预付账款'的'报表审定期末余额(本期数)'与附注部分'预付账款'的'期末余额-净额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(预付账款) = MXBData(\"预付账款\",\"期末余额-净额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000022",
+        "CheckType": "1",
+        "Formula": "BBQMA(预付账款)",
+        "Formula2": "MXBData(\"预付账款\",\"期末余额-净额\")",
+        "Relation": "=",
+        "Message": "报表所示'预付账款'的'报表审定期末余额(本期数)'与附注部分'预付账款'的'期末余额-净额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "478",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000023",
+      "name": "报表所示'应收补贴款'的'报表审定期初余额(上期数)'与附注部分'应收补贴款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应收补贴款) = MXBData(\"应收补贴款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000023",
+        "CheckType": "1",
+        "Formula": "BBQCA(应收补贴款)",
+        "Formula2": "MXBData(\"应收补贴款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收补贴款'的'报表审定期初余额(上期数)'与附注部分'应收补贴款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "479",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000024",
+      "name": "报表所示'应收补贴款'的'报表审定期末余额(本期数)'与附注部分'应收补贴款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应收补贴款) = MXBData(\"应收补贴款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000024",
+        "CheckType": "1",
+        "Formula": "BBQMA(应收补贴款)",
+        "Formula2": "MXBData(\"应收补贴款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应收补贴款'的'报表审定期末余额(本期数)'与附注部分'应收补贴款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "479",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000025",
+      "name": "报表所示'其他应收款'的'报表期初余额(上期数)'与附注部分'其他应收款'的'期初余额-净额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQC(其他应收款) = MXBData(\"其他应收款\",\"期初余额-净额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000025",
+        "CheckType": "1",
+        "Formula": "BBQC(其他应收款)",
+        "Formula2": "MXBData(\"其他应收款\",\"期初余额-净额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他应收款'的'报表期初余额(上期数)'与附注部分'其他应收款'的'期初余额-净额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "480",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000026",
+      "name": "报表所示'其他应收款'的'报表审定期末余额(本期数)'与附注部分'其他应收款'的'期末余额-净额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(其他应收款) = MXBData(\"其他应收款\",\"期末余额-净额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000026",
+        "CheckType": "1",
+        "Formula": "BBQMA(其他应收款)",
+        "Formula2": "MXBData(\"其他应收款\",\"期末余额-净额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他应收款'的'报表审定期末余额(本期数)'与附注部分'其他应收款'的'期末余额-净额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "480",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000027",
+      "name": "报表所示'存货'的'报表期初余额(上期数)'与附注部分'存货及存货跌价准备'的'期初余额-净额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQC(存货) = MXBData(\"存货及存货跌价准备\",\"期初余额-净额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000027",
+        "CheckType": "1",
+        "Formula": "BBQC(存货)",
+        "Formula2": "MXBData(\"存货及存货跌价准备\",\"期初余额-净额\")",
+        "Relation": "=",
+        "Message": "报表所示'存货'的'报表期初余额(上期数)'与附注部分'存货及存货跌价准备'的'期初余额-净额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "481",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "计价与分摊",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000028",
+      "name": "报表所示'存货'的'报表审定期末余额(本期数)'与附注部分'存货及存货跌价准备'的'期末余额-净额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(存货) = MXBData(\"存货及存货跌价准备\",\"期末余额-净额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000028",
+        "CheckType": "1",
+        "Formula": "BBQMA(存货)",
+        "Formula2": "MXBData(\"存货及存货跌价准备\",\"期末余额-净额\")",
+        "Relation": "=",
+        "Message": "报表所示'存货'的'报表审定期末余额(本期数)'与附注部分'存货及存货跌价准备'的'期末余额-净额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "481",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "计价与分摊",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000029",
+      "name": "报表所示'待摊费用'的'报表审定期初余额(上期数)'与附注部分'待摊费用'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(待摊费用) = MXBData(\"待摊费用\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000029",
+        "CheckType": "1",
+        "Formula": "BBQCA(待摊费用)",
+        "Formula2": "MXBData(\"待摊费用\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'待摊费用'的'报表审定期初余额(上期数)'与附注部分'待摊费用'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "482",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000030",
+      "name": "报表所示'待摊费用'的'报表审定期末余额(本期数)'与附注部分'待摊费用'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(待摊费用) = MXBData(\"待摊费用\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000030",
+        "CheckType": "1",
+        "Formula": "BBQMA(待摊费用)",
+        "Formula2": "MXBData(\"待摊费用\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'待摊费用'的'报表审定期末余额(本期数)'与附注部分'待摊费用'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "482",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000031",
+      "name": "报表所示'待处理流动资产净损失'的'报表审定期初余额(上期数)'与附注部分'待处理流动资产净损失'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(待处理流动资产净损失) = MXBData(\"待处理流动资产净损失\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000031",
+        "CheckType": "1",
+        "Formula": "BBQCA(待处理流动资产净损失)",
+        "Formula2": "MXBData(\"待处理流动资产净损失\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'待处理流动资产净损失'的'报表审定期初余额(上期数)'与附注部分'待处理流动资产净损失'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "483",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000032",
+      "name": "报表所示'待处理流动资产净损失'的'报表审定期末余额(本期数)'与附注部分'待处理流动资产净损失'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(待处理流动资产净损失) = MXBData(\"待处理流动资产净损失\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000032",
+        "CheckType": "1",
+        "Formula": "BBQMA(待处理流动资产净损失)",
+        "Formula2": "MXBData(\"待处理流动资产净损失\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'待处理流动资产净损失'的'报表审定期末余额(本期数)'与附注部分'待处理流动资产净损失'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "483",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000033",
+      "name": "报表所示'长期投资合计'的'报表审定期初余额(上期数)'与附注部分'长期投资'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(长期投资合计) = MXBData(\"长期投资\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000033",
+        "CheckType": "1",
+        "Formula": "BBQCA(长期投资合计)",
+        "Formula2": "MXBData(\"长期投资\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'长期投资合计'的'报表审定期初余额(上期数)'与附注部分'长期投资'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "484",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000034",
+      "name": "报表所示'长期投资合计'的'报表审定期末余额(本期数)'与附注部分'长期投资'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(长期投资合计) = MXBData(\"长期投资\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000034",
+        "CheckType": "1",
+        "Formula": "BBQMA(长期投资合计)",
+        "Formula2": "MXBData(\"长期投资\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'长期投资合计'的'报表审定期末余额(本期数)'与附注部分'长期投资'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "484",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000037",
+      "name": "报表所示'工程物资'的'报表审定期初余额(上期数)'与附注部分'工程物资'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(工程物资) = MXBData(\"工程物资\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000037",
+        "CheckType": "1",
+        "Formula": "BBQCA(工程物资)",
+        "Formula2": "MXBData(\"工程物资\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'工程物资'的'报表审定期初余额(上期数)'与附注部分'工程物资'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "487",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000038",
+      "name": "报表所示'工程物资'的'报表审定期末余额(本期数)'与附注部分'工程物资'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(工程物资) = MXBData(\"工程物资\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000038",
+        "CheckType": "1",
+        "Formula": "BBQMA(工程物资)",
+        "Formula2": "MXBData(\"工程物资\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'工程物资'的'报表审定期末余额(本期数)'与附注部分'工程物资'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "487",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000039",
+      "name": "报表所示'在建工程'的'报表审定期初余额(上期数)'与附注部分'在建工程'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(在建工程) = MXBData(\"在建工程\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000039",
+        "CheckType": "1",
+        "Formula": "BBQCA(在建工程)",
+        "Formula2": "MXBData(\"在建工程\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'在建工程'的'报表审定期初余额(上期数)'与附注部分'在建工程'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "488",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000040",
+      "name": "报表所示'在建工程'的'报表审定期末余额(本期数)'与附注部分'在建工程'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(在建工程) = MXBData(\"在建工程\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000040",
+        "CheckType": "1",
+        "Formula": "BBQMA(在建工程)",
+        "Formula2": "MXBData(\"在建工程\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'在建工程'的'报表审定期末余额(本期数)'与附注部分'在建工程'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "488",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000041",
+      "name": "报表所示'固定资产清理'的'报表审定期末余额(本期数)'与附注部分'固定资产清理'的'清理账面净值'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(固定资产清理) = MXBData(\"固定资产清理\",\"清理账面净值\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000041",
+        "CheckType": "1",
+        "Formula": "BBQMA(固定资产清理)",
+        "Formula2": "MXBData(\"固定资产清理\",\"清理账面净值\")",
+        "Relation": "=",
+        "Message": "报表所示'固定资产清理'的'报表审定期末余额(本期数)'与附注部分'固定资产清理'的'清理账面净值'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "489",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000042",
+      "name": "报表所示'无形资产'的'报表审定期初余额(上期数)'与附注部分'无形资产'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(无形资产) = MXBData(\"无形资产\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000042",
+        "CheckType": "1",
+        "Formula": "BBQCA(无形资产)",
+        "Formula2": "MXBData(\"无形资产\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'无形资产'的'报表审定期初余额(上期数)'与附注部分'无形资产'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "491",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000043",
+      "name": "报表所示'无形资产'的'报表审定期末余额(本期数)'与附注部分'无形资产'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(无形资产) = MXBData(\"无形资产\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000043",
+        "CheckType": "1",
+        "Formula": "BBQMA(无形资产)",
+        "Formula2": "MXBData(\"无形资产\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'无形资产'的'报表审定期末余额(本期数)'与附注部分'无形资产'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "491",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000044",
+      "name": "报表所示'长期待摊费用'的'报表审定期初余额(上期数)'与附注部分'长期待摊费用'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(长期待摊费用) = MXBData(\"长期待摊费用\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000044",
+        "CheckType": "1",
+        "Formula": "BBQCA(长期待摊费用)",
+        "Formula2": "MXBData(\"长期待摊费用\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'长期待摊费用'的'报表审定期初余额(上期数)'与附注部分'长期待摊费用'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "492",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000045",
+      "name": "报表所示'长期待摊费用'的'报表审定期末余额(本期数)'与附注部分'长期待摊费用'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(长期待摊费用) = MXBData(\"长期待摊费用\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000045",
+        "CheckType": "1",
+        "Formula": "BBQMA(长期待摊费用)",
+        "Formula2": "MXBData(\"长期待摊费用\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'长期待摊费用'的'报表审定期末余额(本期数)'与附注部分'长期待摊费用'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "492",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000046",
+      "name": "报表所示'短期投资'的'报表审定期初余额(上期数)'与附注部分'短期投资'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(短期投资) = MXBData(\"短期投资\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000046",
+        "CheckType": "1",
+        "Formula": "BBQCA(短期投资)",
+        "Formula2": "MXBData(\"短期投资\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'短期投资'的'报表审定期初余额(上期数)'与附注部分'短期投资'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "495",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000047",
+      "name": "报表所示'短期投资'的'报表审定期末余额(本期数)'与附注部分'短期投资'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(短期投资) = MXBData(\"短期投资\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000047",
+        "CheckType": "1",
+        "Formula": "BBQMA(短期投资)",
+        "Formula2": "MXBData(\"短期投资\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'短期投资'的'报表审定期末余额(本期数)'与附注部分'短期投资'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "495",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000048",
+      "name": "报表所示'短期借款'的'报表审定期初余额(上期数)'与附注部分'短期借款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(短期借款) = MXBData(\"短期借款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000048",
+        "CheckType": "1",
+        "Formula": "BBQCA(短期借款)",
+        "Formula2": "MXBData(\"短期借款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'短期借款'的'报表审定期初余额(上期数)'与附注部分'短期借款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "496",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000049",
+      "name": "报表所示'短期借款'的'报表审定期末余额(本期数)'与附注部分'短期借款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(短期借款) = MXBData(\"短期借款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000049",
+        "CheckType": "1",
+        "Formula": "BBQMA(短期借款)",
+        "Formula2": "MXBData(\"短期借款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'短期借款'的'报表审定期末余额(本期数)'与附注部分'短期借款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "496",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000050",
+      "name": "报表所示'应付票据'的'报表审定期初余额(上期数)'与附注部分'应付票据'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应付票据) = MXBData(\"应付票据\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000050",
+        "CheckType": "1",
+        "Formula": "BBQCA(应付票据)",
+        "Formula2": "MXBData(\"应付票据\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付票据'的'报表审定期初余额(上期数)'与附注部分'应付票据'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "497",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000051",
+      "name": "报表所示'应付票据'的'报表审定期末余额(本期数)'与附注部分'应付票据'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应付票据) = MXBData(\"应付票据\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000051",
+        "CheckType": "1",
+        "Formula": "BBQMA(应付票据)",
+        "Formula2": "MXBData(\"应付票据\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付票据'的'报表审定期末余额(本期数)'与附注部分'应付票据'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "497",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000052",
+      "name": "报表所示'应付账款'的'报表审定期初余额(上期数)'与附注部分'应付账款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应付账款) = MXBData(\"应付账款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000052",
+        "CheckType": "1",
+        "Formula": "BBQCA(应付账款)",
+        "Formula2": "MXBData(\"应付账款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付账款'的'报表审定期初余额(上期数)'与附注部分'应付账款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "498",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000053",
+      "name": "报表所示'应付账款'的'报表审定期末余额(本期数)'与附注部分'应付账款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应付账款) = MXBData(\"应付账款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000053",
+        "CheckType": "1",
+        "Formula": "BBQMA(应付账款)",
+        "Formula2": "MXBData(\"应付账款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付账款'的'报表审定期末余额(本期数)'与附注部分'应付账款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "498",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000054",
+      "name": "报表所示'预收账款'的'报表审定期初余额(上期数)'与附注部分'预收账款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(预收账款) = MXBData(\"预收账款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000054",
+        "CheckType": "1",
+        "Formula": "BBQCA(预收账款)",
+        "Formula2": "MXBData(\"预收账款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'预收账款'的'报表审定期初余额(上期数)'与附注部分'预收账款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "499",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000055",
+      "name": "报表所示'预收账款'的'报表审定期末余额(本期数)'与附注部分'预收账款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(预收账款) = MXBData(\"预收账款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000055",
+        "CheckType": "1",
+        "Formula": "BBQMA(预收账款)",
+        "Formula2": "MXBData(\"预收账款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'预收账款'的'报表审定期末余额(本期数)'与附注部分'预收账款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "499",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000056",
+      "name": "报表所示'代销商品款'的'报表审定期初余额(上期数)'与附注部分'代销商品款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(代销商品款) = MXBData(\"代销商品款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000056",
+        "CheckType": "1",
+        "Formula": "BBQCA(代销商品款)",
+        "Formula2": "MXBData(\"代销商品款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'代销商品款'的'报表审定期初余额(上期数)'与附注部分'代销商品款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "500",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000057",
+      "name": "报表所示'代销商品款'的'报表审定期末余额(本期数)'与附注部分'代销商品款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(代销商品款) = MXBData(\"代销商品款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000057",
+        "CheckType": "1",
+        "Formula": "BBQMA(代销商品款)",
+        "Formula2": "MXBData(\"代销商品款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'代销商品款'的'报表审定期末余额(本期数)'与附注部分'代销商品款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "500",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000058",
+      "name": "报表所示'应付工资'的'报表审定期初余额(上期数)'与附注部分'应付工资'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应付工资) = MXBData(\"应付工资\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000058",
+        "CheckType": "1",
+        "Formula": "BBQCA(应付工资)",
+        "Formula2": "MXBData(\"应付工资\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付工资'的'报表审定期初余额(上期数)'与附注部分'应付工资'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "501",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000059",
+      "name": "报表所示'应付工资'的'报表审定期末余额(本期数)'与附注部分'应付工资'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应付工资) = MXBData(\"应付工资\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000059",
+        "CheckType": "1",
+        "Formula": "BBQMA(应付工资)",
+        "Formula2": "MXBData(\"应付工资\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付工资'的'报表审定期末余额(本期数)'与附注部分'应付工资'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "501",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000060",
+      "name": "报表所示'应付福利费'的'报表审定期初余额(上期数)'与附注部分'应付福利费'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应付福利费) = MXBData(\"应付福利费\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000060",
+        "CheckType": "1",
+        "Formula": "BBQCA(应付福利费)",
+        "Formula2": "MXBData(\"应付福利费\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付福利费'的'报表审定期初余额(上期数)'与附注部分'应付福利费'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "502",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000061",
+      "name": "报表所示'应付福利费'的'报表审定期末余额(本期数)'与附注部分'应付福利费'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应付福利费) = MXBData(\"应付福利费\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000061",
+        "CheckType": "1",
+        "Formula": "BBQMA(应付福利费)",
+        "Formula2": "MXBData(\"应付福利费\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付福利费'的'报表审定期末余额(本期数)'与附注部分'应付福利费'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "502",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000062",
+      "name": "报表所示'应付股利'的'报表审定期初余额(上期数)'与附注部分'应付股利'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应付股利) = MXBData(\"应付股利\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000062",
+        "CheckType": "1",
+        "Formula": "BBQCA(应付股利)",
+        "Formula2": "MXBData(\"应付股利\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付股利'的'报表审定期初余额(上期数)'与附注部分'应付股利'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "503",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000063",
+      "name": "报表所示'应付股利'的'报表审定期末余额(本期数)'与附注部分'应付股利'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应付股利) = MXBData(\"应付股利\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000063",
+        "CheckType": "1",
+        "Formula": "BBQMA(应付股利)",
+        "Formula2": "MXBData(\"应付股利\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付股利'的'报表审定期末余额(本期数)'与附注部分'应付股利'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "503",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000064",
+      "name": "报表所示'应交税金'的'报表审定期初余额(上期数)'与附注部分'应交税金'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应交税金) = MXBData(\"应交税金\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000064",
+        "CheckType": "1",
+        "Formula": "BBQCA(应交税金)",
+        "Formula2": "MXBData(\"应交税金\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应交税金'的'报表审定期初余额(上期数)'与附注部分'应交税金'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "504",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000065",
+      "name": "报表所示'应交税金'的'报表审定期末余额(本期数)'与附注部分'应交税金'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应交税金) = MXBData(\"应交税金\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000065",
+        "CheckType": "1",
+        "Formula": "BBQMA(应交税金)",
+        "Formula2": "MXBData(\"应交税金\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应交税金'的'报表审定期末余额(本期数)'与附注部分'应交税金'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "504",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000066",
+      "name": "报表所示'其他应交款'的'报表审定期初余额(上期数)'与附注部分'其他应交款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(其他应交款) = MXBData(\"其他应交款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000066",
+        "CheckType": "1",
+        "Formula": "BBQCA(其他应交款)",
+        "Formula2": "MXBData(\"其他应交款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他应交款'的'报表审定期初余额(上期数)'与附注部分'其他应交款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "505",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000067",
+      "name": "报表所示'其他应交款'的'报表审定期末余额(本期数)'与附注部分'其他应交款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(其他应交款) = MXBData(\"其他应交款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000067",
+        "CheckType": "1",
+        "Formula": "BBQMA(其他应交款)",
+        "Formula2": "MXBData(\"其他应交款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他应交款'的'报表审定期末余额(本期数)'与附注部分'其他应交款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "505",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000068",
+      "name": "报表所示'其他应付款'的'报表审定期初余额(上期数)'与附注部分'其他应付款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(其他应付款) = MXBData(\"其他应付款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000068",
+        "CheckType": "1",
+        "Formula": "BBQCA(其他应付款)",
+        "Formula2": "MXBData(\"其他应付款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他应付款'的'报表审定期初余额(上期数)'与附注部分'其他应付款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "506",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000069",
+      "name": "报表所示'其他应付款'的'报表审定期末余额(本期数)'与附注部分'其他应付款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(其他应付款) = MXBData(\"其他应付款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000069",
+        "CheckType": "1",
+        "Formula": "BBQMA(其他应付款)",
+        "Formula2": "MXBData(\"其他应付款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他应付款'的'报表审定期末余额(本期数)'与附注部分'其他应付款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "506",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000070",
+      "name": "报表所示'预提费用'的'报表审定期初余额(上期数)'与附注部分'预提费用'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(预提费用) = MXBData(\"预提费用\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000070",
+        "CheckType": "1",
+        "Formula": "BBQCA(预提费用)",
+        "Formula2": "MXBData(\"预提费用\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'预提费用'的'报表审定期初余额(上期数)'与附注部分'预提费用'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "507",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000071",
+      "name": "报表所示'预提费用'的'报表审定期末余额(本期数)'与附注部分'预提费用'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(预提费用) = MXBData(\"预提费用\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000071",
+        "CheckType": "1",
+        "Formula": "BBQMA(预提费用)",
+        "Formula2": "MXBData(\"预提费用\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'预提费用'的'报表审定期末余额(本期数)'与附注部分'预提费用'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "507",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000072",
+      "name": "报表所示'一年内到期的长期负债'的'报表审定期初余额(上期数)'与附注部分'一年内到期的长期负债'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(一年内到期的长期负债) = MXBData(\"一年内到期的长期负债\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000072",
+        "CheckType": "1",
+        "Formula": "BBQCA(一年内到期的长期负债)",
+        "Formula2": "MXBData(\"一年内到期的长期负债\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'一年内到期的长期负债'的'报表审定期初余额(上期数)'与附注部分'一年内到期的长期负债'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "508",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000073",
+      "name": "报表所示'一年内到期的长期负债'的'报表审定期末余额(本期数)'与附注部分'一年内到期的长期负债'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(一年内到期的长期负债) = MXBData(\"一年内到期的长期负债\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000073",
+        "CheckType": "1",
+        "Formula": "BBQMA(一年内到期的长期负债)",
+        "Formula2": "MXBData(\"一年内到期的长期负债\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'一年内到期的长期负债'的'报表审定期末余额(本期数)'与附注部分'一年内到期的长期负债'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "508",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000074",
+      "name": "报表所示'其他流动负债'的'报表审定期初余额(上期数)'与附注部分'其他流动负债'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(其他流动负债) = MXBData(\"其他流动负债\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000074",
+        "CheckType": "1",
+        "Formula": "BBQCA(其他流动负债)",
+        "Formula2": "MXBData(\"其他流动负债\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他流动负债'的'报表审定期初余额(上期数)'与附注部分'其他流动负债'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "509",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000075",
+      "name": "报表所示'其他流动负债'的'报表审定期末余额(本期数)'与附注部分'其他流动负债'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(其他流动负债) = MXBData(\"其他流动负债\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000075",
+        "CheckType": "1",
+        "Formula": "BBQMA(其他流动负债)",
+        "Formula2": "MXBData(\"其他流动负债\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他流动负债'的'报表审定期末余额(本期数)'与附注部分'其他流动负债'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "509",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000076",
+      "name": "报表所示'长期借款'的'报表审定期初余额(上期数)'与附注部分'长期借款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(长期借款) = MXBData(\"长期借款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000076",
+        "CheckType": "1",
+        "Formula": "BBQCA(长期借款)",
+        "Formula2": "MXBData(\"长期借款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'长期借款'的'报表审定期初余额(上期数)'与附注部分'长期借款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "510",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000077",
+      "name": "报表所示'长期借款'的'报表审定期末余额(本期数)'与附注部分'长期借款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(长期借款) = MXBData(\"长期借款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000077",
+        "CheckType": "1",
+        "Formula": "BBQMA(长期借款)",
+        "Formula2": "MXBData(\"长期借款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'长期借款'的'报表审定期末余额(本期数)'与附注部分'长期借款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "510",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000078",
+      "name": "报表所示'应付债券'的'报表审定期初余额(上期数)'与附注部分'应付债券'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(应付债券) = MXBData(\"应付债券\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000078",
+        "CheckType": "1",
+        "Formula": "BBQCA(应付债券)",
+        "Formula2": "MXBData(\"应付债券\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付债券'的'报表审定期初余额(上期数)'与附注部分'应付债券'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "511",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000079",
+      "name": "报表所示'应付债券'的'报表审定期末余额(本期数)'与附注部分'应付债券'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(应付债券) = MXBData(\"应付债券\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000079",
+        "CheckType": "1",
+        "Formula": "BBQMA(应付债券)",
+        "Formula2": "MXBData(\"应付债券\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'应付债券'的'报表审定期末余额(本期数)'与附注部分'应付债券'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "511",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000080",
+      "name": "报表所示'长期应付款'的'报表审定期初余额(上期数)'与附注部分'长期应付款'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(长期应付款) = MXBData(\"长期应付款\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000080",
+        "CheckType": "1",
+        "Formula": "BBQCA(长期应付款)",
+        "Formula2": "MXBData(\"长期应付款\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'长期应付款'的'报表审定期初余额(上期数)'与附注部分'长期应付款'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "512",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000081",
+      "name": "报表所示'长期应付款'的'报表审定期末余额(本期数)'与附注部分'长期应付款'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(长期应付款) = MXBData(\"长期应付款\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000081",
+        "CheckType": "1",
+        "Formula": "BBQMA(长期应付款)",
+        "Formula2": "MXBData(\"长期应付款\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'长期应付款'的'报表审定期末余额(本期数)'与附注部分'长期应付款'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "512",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000082",
+      "name": "报表所示'住房周转金'的'报表审定期初余额(上期数)'与附注部分'住房周转金'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(住房周转金) = MXBData(\"住房周转金\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000082",
+        "CheckType": "1",
+        "Formula": "BBQCA(住房周转金)",
+        "Formula2": "MXBData(\"住房周转金\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'住房周转金'的'报表审定期初余额(上期数)'与附注部分'住房周转金'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "513",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000083",
+      "name": "报表所示'住房周转金'的'报表审定期末余额(本期数)'与附注部分'住房周转金'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(住房周转金) = MXBData(\"住房周转金\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000083",
+        "CheckType": "1",
+        "Formula": "BBQMA(住房周转金)",
+        "Formula2": "MXBData(\"住房周转金\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'住房周转金'的'报表审定期末余额(本期数)'与附注部分'住房周转金'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "513",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000084",
+      "name": "报表所示'其他长期负债'的'报表审定期初余额(上期数)'与附注部分'其他长期负债'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(其他长期负债) = MXBData(\"其他长期负债\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000084",
+        "CheckType": "1",
+        "Formula": "BBQCA(其他长期负债)",
+        "Formula2": "MXBData(\"其他长期负债\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他长期负债'的'报表审定期初余额(上期数)'与附注部分'其他长期负债'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "514",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000085",
+      "name": "报表所示'其他长期负债'的'报表审定期末余额(本期数)'与附注部分'其他长期负债'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(其他长期负债) = MXBData(\"其他长期负债\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000085",
+        "CheckType": "1",
+        "Formula": "BBQMA(其他长期负债)",
+        "Formula2": "MXBData(\"其他长期负债\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'其他长期负债'的'报表审定期末余额(本期数)'与附注部分'其他长期负债'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "514",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000086",
+      "name": "报表所示'实收资本'的'报表审定期初余额(上期数)'与附注部分'股本'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(实收资本) = MXBData(\"股本\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000086",
+        "CheckType": "1",
+        "Formula": "BBQCA(实收资本)",
+        "Formula2": "MXBData(\"股本\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'实收资本'的'报表审定期初余额(上期数)'与附注部分'股本'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "516",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000087",
+      "name": "报表所示'实收资本'的'报表审定期末余额(本期数)'与附注部分'股本'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(实收资本) = MXBData(\"股本\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000087",
+        "CheckType": "1",
+        "Formula": "BBQMA(实收资本)",
+        "Formula2": "MXBData(\"股本\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'实收资本'的'报表审定期末余额(本期数)'与附注部分'股本'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "516",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000088",
+      "name": "报表所示'资本公积'的'报表审定期初余额(上期数)'与附注部分'资本公积'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(资本公积) = MXBData(\"资本公积\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000088",
+        "CheckType": "1",
+        "Formula": "BBQCA(资本公积)",
+        "Formula2": "MXBData(\"资本公积\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'资本公积'的'报表审定期初余额(上期数)'与附注部分'资本公积'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "517",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000089",
+      "name": "报表所示'资本公积'的'报表审定期末余额(本期数)'与附注部分'资本公积'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(资本公积) = MXBData(\"资本公积\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000089",
+        "CheckType": "1",
+        "Formula": "BBQMA(资本公积)",
+        "Formula2": "MXBData(\"资本公积\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'资本公积'的'报表审定期末余额(本期数)'与附注部分'资本公积'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "517",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000090",
+      "name": "报表所示'盈余公积'的'报表审定期初余额(上期数)'与附注部分'盈余公积'的'期初余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(盈余公积) = MXBData(\"盈余公积\",\"期初余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000090",
+        "CheckType": "1",
+        "Formula": "BBQCA(盈余公积)",
+        "Formula2": "MXBData(\"盈余公积\",\"期初余额\")",
+        "Relation": "=",
+        "Message": "报表所示'盈余公积'的'报表审定期初余额(上期数)'与附注部分'盈余公积'的'期初余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "518",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000091",
+      "name": "报表所示'盈余公积'的'报表审定期末余额(本期数)'与附注部分'盈余公积'的'期末余额'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(盈余公积) = MXBData(\"盈余公积\",\"期末余额\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000091",
+        "CheckType": "1",
+        "Formula": "BBQMA(盈余公积)",
+        "Formula2": "MXBData(\"盈余公积\",\"期末余额\")",
+        "Relation": "=",
+        "Message": "报表所示'盈余公积'的'报表审定期末余额(本期数)'与附注部分'盈余公积'的'期末余额'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "518",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000092",
+      "name": "报表所示'未分配利润'的'报表审定期末余额(本期数)'与附注部分'未分配利润'的'金额'数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(未分配利润) = MXBData(\"未分配利润\",\"金额\",9)",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000092",
+        "CheckType": "1",
+        "Formula": "BBQMA(未分配利润)",
+        "Formula2": "MXBData(\"未分配利润\",\"金额\",9)",
+        "Relation": "=",
+        "Message": "报表所示'未分配利润'的'报表审定期末余额(本期数)'与附注部分'未分配利润'的'金额'数不符",
+        "Import": "1",
+        "WorkPaperID": "520",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000093",
+      "name": "报表所示'主营业务收入'的'报表审定期初余额(上期数)'与附注部分'主营业务收入'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(主营业务收入) = MXBData(\"主营业务收入\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000093",
+        "CheckType": "1",
+        "Formula": "BBQCA(主营业务收入)",
+        "Formula2": "MXBData(\"主营业务收入\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'主营业务收入'的'报表审定期初余额(上期数)'与附注部分'主营业务收入'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "521",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000094",
+      "name": "报表所示'主营业务收入'的'报表审定期末余额(本期数)'与附注部分'主营业务收入'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(主营业务收入) = MXBData(\"主营业务收入\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000094",
+        "CheckType": "1",
+        "Formula": "BBQMA(主营业务收入)",
+        "Formula2": "MXBData(\"主营业务收入\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'主营业务收入'的'报表审定期末余额(本期数)'与附注部分'主营业务收入'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "521",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000095",
+      "name": "报表所示'主营业务成本'的'报表审定期初余额(上期数)'与附注部分'主营业务成本'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(主营业务成本) = MXBData(\"主营业务成本\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000095",
+        "CheckType": "1",
+        "Formula": "BBQCA(主营业务成本)",
+        "Formula2": "MXBData(\"主营业务成本\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'主营业务成本'的'报表审定期初余额(上期数)'与附注部分'主营业务成本'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "522",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000096",
+      "name": "报表所示'主营业务成本'的'报表审定期末余额(本期数)'与附注部分'主营业务成本'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(主营业务成本) = MXBData(\"主营业务成本\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000096",
+        "CheckType": "1",
+        "Formula": "BBQMA(主营业务成本)",
+        "Formula2": "MXBData(\"主营业务成本\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'主营业务成本'的'报表审定期末余额(本期数)'与附注部分'主营业务成本'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "522",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000097",
+      "name": "报表所示'主营业务税金及附加'的'报表审定期初余额(上期数)'与附注部分'主营业务税金及附加'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(主营业务税金及附加) = MXBData(\"主营业务税金及附加\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000097",
+        "CheckType": "1",
+        "Formula": "BBQCA(主营业务税金及附加)",
+        "Formula2": "MXBData(\"主营业务税金及附加\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'主营业务税金及附加'的'报表审定期初余额(上期数)'与附注部分'主营业务税金及附加'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "523",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000098",
+      "name": "报表所示'主营业务税金及附加'的'报表审定期末余额(本期数)'与附注部分'主营业务税金及附加'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(主营业务税金及附加) = MXBData(\"主营业务税金及附加\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000098",
+        "CheckType": "1",
+        "Formula": "BBQMA(主营业务税金及附加)",
+        "Formula2": "MXBData(\"主营业务税金及附加\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'主营业务税金及附加'的'报表审定期末余额(本期数)'与附注部分'主营业务税金及附加'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "523",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000099",
+      "name": "报表所示'其他业务利润'的'报表期初余额(上期数)'与附注部分'其他业务利润'的'上年数-利润'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQC(其他业务利润) = MXBData(\"其他业务利润\",\"上年数-利润\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000099",
+        "CheckType": "1",
+        "Formula": "BBQC(其他业务利润)",
+        "Formula2": "MXBData(\"其他业务利润\",\"上年数-利润\")",
+        "Relation": "=",
+        "Message": "报表所示'其他业务利润'的'报表期初余额(上期数)'与附注部分'其他业务利润'的'上年数-利润'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "524",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000100",
+      "name": "报表所示'其他业务利润'的'报表审定期末余额(本期数)'与附注部分'其他业务利润'的'本年数-利润'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(其他业务利润) = MXBData(\"其他业务利润\",\"本年数-利润\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000100",
+        "CheckType": "1",
+        "Formula": "BBQMA(其他业务利润)",
+        "Formula2": "MXBData(\"其他业务利润\",\"本年数-利润\")",
+        "Relation": "=",
+        "Message": "报表所示'其他业务利润'的'报表审定期末余额(本期数)'与附注部分'其他业务利润'的'本年数-利润'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "524",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000101",
+      "name": "报表所示'营业费用'的'报表审定期初余额(上期数)'与附注部分'营业费用'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(营业费用) = MXBData(\"营业费用\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000101",
+        "CheckType": "1",
+        "Formula": "BBQCA(营业费用)",
+        "Formula2": "MXBData(\"营业费用\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'营业费用'的'报表审定期初余额(上期数)'与附注部分'营业费用'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "526",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000102",
+      "name": "报表所示'营业费用'的'报表审定期末余额(本期数)'与附注部分'营业费用'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(营业费用) = MXBData(\"营业费用\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000102",
+        "CheckType": "1",
+        "Formula": "BBQMA(营业费用)",
+        "Formula2": "MXBData(\"营业费用\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'营业费用'的'报表审定期末余额(本期数)'与附注部分'营业费用'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "526",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000103",
+      "name": "报表所示'管理费用'的'报表审定期末余额(本期数)'与附注部分'管理费用'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(管理费用) = MXBData(\"管理费用\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000103",
+        "CheckType": "1",
+        "Formula": "BBQMA(管理费用)",
+        "Formula2": "MXBData(\"管理费用\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'管理费用'的'报表审定期末余额(本期数)'与附注部分'管理费用'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "527",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000104",
+      "name": "报表所示'管理费用'的'报表审定期初余额(上期数)'与附注部分'管理费用'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(管理费用) = MXBData(\"管理费用\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000104",
+        "CheckType": "1",
+        "Formula": "BBQCA(管理费用)",
+        "Formula2": "MXBData(\"管理费用\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'管理费用'的'报表审定期初余额(上期数)'与附注部分'管理费用'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "527",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000105",
+      "name": "报表所示'财务费用'的'报表审定期初余额(上期数)'与附注部分'财务费用'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(财务费用) = MXBData(\"财务费用\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000105",
+        "CheckType": "1",
+        "Formula": "BBQCA(财务费用)",
+        "Formula2": "MXBData(\"财务费用\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'财务费用'的'报表审定期初余额(上期数)'与附注部分'财务费用'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "528",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000106",
+      "name": "报表所示'财务费用'的'报表审定期末余额(本期数)'与附注部分'财务费用'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(财务费用) = MXBData(\"财务费用\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000106",
+        "CheckType": "1",
+        "Formula": "BBQMA(财务费用)",
+        "Formula2": "MXBData(\"财务费用\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'财务费用'的'报表审定期末余额(本期数)'与附注部分'财务费用'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "528",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000107",
+      "name": "报表所示'投资收益'的'报表审定期初余额(上期数)'与附注部分'投资收益'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(投资收益) = MXBData(\"投资收益\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000107",
+        "CheckType": "1",
+        "Formula": "BBQCA(投资收益)",
+        "Formula2": "MXBData(\"投资收益\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'投资收益'的'报表审定期初余额(上期数)'与附注部分'投资收益'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "529",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000108",
+      "name": "报表所示'投资收益'的'报表审定期末余额(本期数)'与附注部分'投资收益'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(投资收益) = MXBData(\"投资收益\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000108",
+        "CheckType": "1",
+        "Formula": "BBQMA(投资收益)",
+        "Formula2": "MXBData(\"投资收益\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'投资收益'的'报表审定期末余额(本期数)'与附注部分'投资收益'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "529",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000109",
+      "name": "报表所示'补贴收入'的'报表审定期初余额(上期数)'与附注部分'补贴收入'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(补贴收入) = MXBData(\"补贴收入\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000109",
+        "CheckType": "1",
+        "Formula": "BBQCA(补贴收入)",
+        "Formula2": "MXBData(\"补贴收入\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'补贴收入'的'报表审定期初余额(上期数)'与附注部分'补贴收入'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "530",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000110",
+      "name": "报表所示'补贴收入'的'报表审定期末余额(本期数)'与附注部分'补贴收入'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(补贴收入) = MXBData(\"补贴收入\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000110",
+        "CheckType": "1",
+        "Formula": "BBQMA(补贴收入)",
+        "Formula2": "MXBData(\"补贴收入\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'补贴收入'的'报表审定期末余额(本期数)'与附注部分'补贴收入'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "530",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000111",
+      "name": "报表所示'营业外收入'的'报表审定期初余额(上期数)'与附注部分'营业外收入'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(营业外收入) = MXBData(\"营业外收入\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000111",
+        "CheckType": "1",
+        "Formula": "BBQCA(营业外收入)",
+        "Formula2": "MXBData(\"营业外收入\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'营业外收入'的'报表审定期初余额(上期数)'与附注部分'营业外收入'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "531",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000112",
+      "name": "报表所示'营业外收入'的'报表审定期末余额(本期数)'与附注部分'营业外收入'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(营业外收入) = MXBData(\"营业外收入\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000112",
+        "CheckType": "1",
+        "Formula": "BBQMA(营业外收入)",
+        "Formula2": "MXBData(\"营业外收入\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'营业外收入'的'报表审定期末余额(本期数)'与附注部分'营业外收入'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "531",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "完整性",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000113",
+      "name": "报表所示'营业外支出'的'报表审定期初余额(上期数)'与附注部分'营业外支出'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(营业外支出) = MXBData(\"营业外支出\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000113",
+        "CheckType": "1",
+        "Formula": "BBQCA(营业外支出)",
+        "Formula2": "MXBData(\"营业外支出\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'营业外支出'的'报表审定期初余额(上期数)'与附注部分'营业外支出'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "532",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000114",
+      "name": "报表所示'营业外支出'的'报表审定期末余额(本期数)'与附注部分'营业外支出'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(营业外支出) = MXBData(\"营业外支出\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000114",
+        "CheckType": "1",
+        "Formula": "BBQMA(营业外支出)",
+        "Formula2": "MXBData(\"营业外支出\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'营业外支出'的'报表审定期末余额(本期数)'与附注部分'营业外支出'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "532",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000115",
+      "name": "报表所示'所得税'的'报表审定期初余额(上期数)'与附注部分'所得税'的'上年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQCA(所得税) = MXBData(\"所得税\",\"上年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000115",
+        "CheckType": "1",
+        "Formula": "BBQCA(所得税)",
+        "Formula2": "MXBData(\"所得税\",\"上年数\")",
+        "Relation": "=",
+        "Message": "报表所示'所得税'的'报表审定期初余额(上期数)'与附注部分'所得税'的'上年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "533",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "ECPA-A000000116",
+      "name": "报表所示'所得税'的'报表审定期末余额(本期数)'与附注部分'所得税'的'本年数'合计数不符",
+      "source": "eCPA CheckFormula",
+      "level": "表间",
+      "expression": "BBQMA(所得税) = MXBData(\"所得税\",\"本年数\")",
+      "severity": "warn",
+      "on_fail": "生成核查任务",
+      "attribution_rules": [],
+      "raw": {
+        "CheckFormulaID": "A000000116",
+        "CheckType": "1",
+        "Formula": "BBQMA(所得税)",
+        "Formula2": "MXBData(\"所得税\",\"本年数\")",
+        "Relation": "=",
+        "Message": "报表所示'所得税'的'报表审定期末余额(本期数)'与附注部分'所得税'的'本年数'合计数不符",
+        "Import": "1",
+        "WorkPaperID": "533",
+        "IsUse": "true"
+      },
+      "version": 1,
+      "owner": "eCPA",
+      "assertions": [
+        "存在",
+        "准确性",
+        "列报"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "报表模板数据",
+        "科目余额表",
+        "底稿区域",
+        "附注",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-01",
+      "name": "资产负债表平衡",
+      "source": "白皮书附录A.3",
+      "level": "表内",
+      "expression": "ROUND(资产合计 - 负债合计 - 权益合计, 2) = 0",
+      "severity": "stop",
+      "on_fail": "停止，检查Z9审定TB中各科目分类是否正确，确认差异原因",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-01",
+        "校验项": "资产合计 = 负债合计 + 所有者权益合计",
+        "校验公式": "`ROUND(资产合计 - 负债合计 - 权益合计, 2) = 0`",
+        "数据来源": "Z9审定TB",
+        "严重程度": "致命",
+        "不通过时": "停止，检查Z9审定TB中各科目分类是否正确，确认差异原因"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-02",
+      "name": "净利润与净资产变动",
+      "source": "白皮书附录A.3",
+      "level": "表内",
+      "expression": "ROUND(净利润 + 其他综合收益变动 - (期末未分配利润 - 期初未分配利润 + 本期分红), 2) = 0",
+      "severity": "stop",
+      "on_fail": "停止，检查利润表与所有者权益变动表的勾稽关系",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-02",
+        "校验项": "净利润 + 其他综合收益（如有）= 期末净资产 - 期初净资产 - 股东投入/分配",
+        "校验公式": "`ROUND(净利润 + 其他综合收益变动 - (期末未分配利润 - 期初未分配利润 + 本期分红), 2) = 0`",
+        "数据来源": "利润表 + 所有者权益变动表",
+        "严重程度": "致命",
+        "不通过时": "停止，检查利润表与所有者权益变动表的勾稽关系"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-03",
+      "name": "现金流量表期末现金",
+      "source": "白皮书附录A.3",
+      "level": "表内",
+      "expression": "现金流量表期末现金余额 = 资产负债表货币资金期末余额",
+      "severity": "stop",
+      "on_fail": "停止，检查现金流量表间接法的调整项目是否正确",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-03",
+        "校验项": "现金流量表的期末现金 = 资产负债表的货币资金",
+        "校验公式": "`现金流量表期末现金余额 = 资产负债表货币资金期末余额`",
+        "数据来源": "现金流量表 + 资产负债表",
+        "严重程度": "致命",
+        "不通过时": "停止，检查现金流量表间接法的调整项目是否正确"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "存在"
+      ],
+      "data_requirements": [
+        "报表数据",
+        "科目余额表"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-04",
+      "name": "流动资产合计",
+      "source": "白皮书附录A.3",
+      "level": "表内",
+      "expression": "流动资产合计 = SUM(货币资金, 交易性金融资产, 应收票据, 应收账款, 存货...)",
+      "severity": "warn",
+      "on_fail": "检查各流动资产科目的分类是否正确",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-04",
+        "校验项": "资产负债表流动资产合计 = 各流动资产科目之和",
+        "校验公式": "`流动资产合计 = SUM(货币资金, 交易性金融资产, 应收票据, 应收账款, 存货...)`",
+        "数据来源": "资产负债表",
+        "严重程度": "严重",
+        "不通过时": "检查各流动资产科目的分类是否正确"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "存在",
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-05",
+      "name": "流动负债合计",
+      "source": "白皮书附录A.3",
+      "level": "表内",
+      "expression": "流动负债合计 = SUM(短期借款, 应付票据, 应付账款...)",
+      "severity": "warn",
+      "on_fail": "检查各流动负债科目的分类是否正确",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-05",
+        "校验项": "资产负债表流动负债合计 = 各流动负债科目之和",
+        "校验公式": "`流动负债合计 = SUM(短期借款, 应付票据, 应付账款...)`",
+        "数据来源": "资产负债表",
+        "严重程度": "严重",
+        "不通过时": "检查各流动负债科目的分类是否正确"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "存在",
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-06",
+      "name": "净利润与利润总额",
+      "source": "白皮书附录A.3",
+      "level": "表内",
+      "expression": "净利润 = 利润总额 - 所得税费用",
+      "severity": "stop",
+      "on_fail": "停止，检查所得税费用的计算是否正确",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-06",
+        "校验项": "净利润 = 利润总额 - 所得税费用",
+        "校验公式": "`净利润 = 利润总额 - 所得税费用`",
+        "数据来源": "利润表",
+        "严重程度": "致命",
+        "不通过时": "停止，检查所得税费用的计算是否正确"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "完整性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-07",
+      "name": "营业收入与应收账款增长",
+      "source": "白皮书附录A.3",
+      "level": "表间",
+      "expression": "IF(收入增长率 > 20% AND 应收账款增长率/收入增长率 > 2, \"异常\", \"正常\")",
+      "severity": "info",
+      "on_fail": "标注异常，检查是否存在虚构收入或放宽信用期的情况",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-07",
+        "校验项": "营业收入增长率与应收账款增长率是否匹配",
+        "校验公式": "`IF(收入增长率 > 20% AND 应收账款增长率/收入增长率 > 2, \"异常\", \"正常\")`",
+        "数据来源": "利润表 + 资产负债表",
+        "严重程度": "提示",
+        "不通过时": "标注异常，检查是否存在虚构收入或放宽信用期的情况"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "存在",
+        "完整性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-08",
+      "name": "营业收入与营业成本配比",
+      "source": "白皮书附录A.3",
+      "level": "表间",
+      "expression": "毛利率变动 = 本期毛利率 - 上期毛利率\nIF(ABS(毛利率变动) > 5%, \"异常\", \"正常\")",
+      "severity": "info",
+      "on_fail": "标注异常，检查收入或成本确认是否存在问题",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-08",
+        "校验项": "毛利率的年度间变动是否合理",
+        "校验公式": "`毛利率变动 = 本期毛利率 - 上期毛利率`\n`IF(ABS(毛利率变动) > 5%, \"异常\", \"正常\")`",
+        "数据来源": "利润表（本期+上期）",
+        "严重程度": "提示",
+        "不通过时": "标注异常，检查收入或成本确认是否存在问题"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "完整性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-09",
+      "name": "营业收入与销售费用配比",
+      "source": "白皮书附录A.3",
+      "level": "表间",
+      "expression": "销售费用率 = 销售费用 / 营业收入\nIF(ABS(销售费用率变动) > 5%, \"异常\", \"正常\")",
+      "severity": "info",
+      "on_fail": "标注异常，检查销售费用的合理性",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-09",
+        "校验项": "销售费用率是否与收入变动相匹配",
+        "校验公式": "`销售费用率 = 销售费用 / 营业收入`\n`IF(ABS(销售费用率变动) > 5%, \"异常\", \"正常\")`",
+        "数据来源": "利润表（本期+上期）",
+        "严重程度": "提示",
+        "不通过时": "标注异常，检查销售费用的合理性"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "完整性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-10",
+      "name": "利息支出与借款余额",
+      "source": "白皮书附录A.3",
+      "level": "表间",
+      "expression": "测算利息 = 平均借款余额 × 平均利率\nIF(ABS(测算利息 - 账面利息) > TE, \"异常\", \"正常\")",
+      "severity": "warn",
+      "on_fail": "检查利息支出的完整性，是否存在未入账的借款",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-10",
+        "校验项": "利息支出是否与平均借款余额匹配",
+        "校验公式": "`测算利息 = 平均借款余额 × 平均利率`\n`IF(ABS(测算利息 - 账面利息) > TE, \"异常\", \"正常\")`",
+        "数据来源": "利润表-财务费用 + 资产负债表-短期借款/长期借款",
+        "严重程度": "严重",
+        "不通过时": "检查利息支出的完整性，是否存在未入账的借款"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "存在"
+      ],
+      "data_requirements": [
+        "科目余额表"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-11",
+      "name": "折旧与固定资产",
+      "source": "白皮书附录A.3",
+      "level": "表间",
+      "expression": "测算折旧 = 平均固定资产原值 × 综合折旧率\nIF(ABS(测算折旧 - 账面折旧) > TE, \"异常\", \"正常\")",
+      "severity": "warn",
+      "on_fail": "检查折旧测算是否存在差异，重新执行折旧测算",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-11",
+        "校验项": "本期折旧额是否与固定资产原值匹配",
+        "校验公式": "`测算折旧 = 平均固定资产原值 × 综合折旧率`\n`IF(ABS(测算折旧 - 账面折旧) > TE, \"异常\", \"正常\")`",
+        "数据来源": "固定资产审定表 + 利润表",
+        "严重程度": "严重",
+        "不通过时": "检查折旧测算是否存在差异，重新执行折旧测算"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "计价与分摊"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-12",
+      "name": "期初数勾稽",
+      "source": "白皮书附录A.3",
+      "level": "表间",
+      "expression": "各科目期初数 = 上期审定表中相同科目的期末数\nIF(ROUND(差额, 2) ≠ 0, \"异常\", \"正常\")",
+      "severity": "stop",
+      "on_fail": "停止，检查上年审计调整是否已带入期初",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-12",
+        "校验项": "本期期初数 = 上期审定期末数",
+        "校验公式": "`各科目期初数 = 上期审定表中相同科目的期末数`\n`IF(ROUND(差额, 2) ≠ 0, \"异常\", \"正常\")`",
+        "数据来源": "Z9审定TB（本期期初 + 上期期末）",
+        "严重程度": "致命",
+        "不通过时": "停止，检查上年审计调整是否已带入期初"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "科目余额表",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-13",
+      "name": "期末数与底稿审定数",
+      "source": "白皮书附录A.3",
+      "level": "表间",
+      "expression": "Z9!F列（审定数）= 对应底稿!I23（审定数）",
+      "severity": "warn",
+      "on_fail": "检查调整分录是否已同步到底稿",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-13",
+        "校验项": "审定TB中各科目的期末审定数 = 各底稿审定数",
+        "校验公式": "`Z9!F列（审定数）= 对应底稿!I23（审定数）`",
+        "数据来源": "Z9审定TB + 各循环底稿",
+        "严重程度": "严重",
+        "不通过时": "检查调整分录是否已同步到底稿"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "底稿区域",
+        "调整台账"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-14",
+      "name": "未分配利润与利润表",
+      "source": "白皮书附录A.3",
+      "level": "表间",
+      "expression": "期末未分配利润 = 期初未分配利润 + 净利润 - 提取盈余公积 - 分配股利",
+      "severity": "stop",
+      "on_fail": "停止，检查利润分配的顺序和金额是否正确",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-14",
+        "校验项": "未分配利润变动 = 净利润 - 利润分配",
+        "校验公式": "`期末未分配利润 = 期初未分配利润 + 净利润 - 提取盈余公积 - 分配股利`",
+        "数据来源": "所有者权益变动表 + 利润表",
+        "严重程度": "致命",
+        "不通过时": "停止，检查利润分配的顺序和金额是否正确"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "报表数据"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-15",
+      "name": "整体重要性校验",
+      "source": "白皮书附录A.3",
+      "level": "程序校验",
+      "expression": "PM = 选定基准 × 适用比率\nIF(比率在适用范围内, \"正常\", \"请确认比率合理性\")",
+      "severity": "info",
+      "on_fail": "标注比率是否在行业惯例范围内",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-15",
+        "校验项": "整体重要性（PM）的计算是否符合CSA 1221",
+        "校验公式": "`PM = 选定基准 × 适用比率`\n`IF(比率在适用范围内, \"正常\", \"请确认比率合理性\")`",
+        "数据来源": "2.6节materiality.json",
+        "严重程度": "提示",
+        "不通过时": "标注比率是否在行业惯例范围内"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "重要性底稿"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-16",
+      "name": "未调整错报汇总",
+      "source": "白皮书附录A.3",
+      "level": "程序校验",
+      "expression": "IF(未调整错报合计 < PM, \"可接受\", \"影响审计意见\")",
+      "severity": "stop",
+      "on_fail": "停止，如果未调整错报合计 ≥ PM，需要重新评估审计意见类型",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-16",
+        "校验项": "全部未调整错报金额是否小于整体重要性",
+        "校验公式": "`IF(未调整错报合计 < PM, \"可接受\", \"影响审计意见\")`",
+        "数据来源": "Z6调整汇总表",
+        "严重程度": "致命",
+        "不通过时": "停止，如果未调整错报合计 ≥ PM，需要重新评估审计意见类型"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "完整性",
+        "准确性"
+      ],
+      "data_requirements": [
+        "未更正错报汇总"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-17",
+      "name": "调整分录借贷平衡",
+      "source": "白皮书附录A.3",
+      "level": "程序校验",
+      "expression": "ROUND(SUM(借方调整) - SUM(贷方调整), 2) = 0",
+      "severity": "stop",
+      "on_fail": "停止，检查每笔调整分录，找到不平的原因",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-17",
+        "校验项": "Z6调整汇总表的借方合计 = 贷方合计",
+        "校验公式": "`ROUND(SUM(借方调整) - SUM(贷方调整), 2) = 0`",
+        "数据来源": "Z6调整汇总表",
+        "严重程度": "致命",
+        "不通过时": "停止，检查每笔调整分录，找到不平的原因"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "准确性"
+      ],
+      "data_requirements": [
+        "调整分录"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-18",
+      "name": "函证回函率",
+      "source": "白皮书附录A.3",
+      "level": "程序校验",
+      "expression": "银行函证回函率 = 已回函数 / 发函数\nIF(回函率 < 100%, \"标注未回函数量和替代程序\", \"正常\")",
+      "severity": "info",
+      "on_fail": "标注未回函的账户，检查是否执行了替代程序",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-18",
+        "校验项": "银行函证和应收账款函证的回函率是否达标",
+        "校验公式": "`银行函证回函率 = 已回函数 / 发函数`\n`IF(回函率 < 100%, \"标注未回函数量和替代程序\", \"正常\")`",
+        "数据来源": "3.1节函证记录、3.5节函证记录",
+        "严重程度": "提示",
+        "不通过时": "标注未回函的账户，检查是否执行了替代程序"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "存在"
+      ],
+      "data_requirements": [
+        "函证记录"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-19",
+      "name": "存货监盘覆盖",
+      "source": "白皮书附录A.3",
+      "level": "程序校验",
+      "expression": "IF(存货余额 > 0 AND 未执行监盘, \"缺失监盘程序\", \"正常\")",
+      "severity": "warn",
+      "on_fail": "标注存货监盘程序缺失",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-19",
+        "校验项": "有存货的企业是否执行了存货监盘程序",
+        "校验公式": "`IF(存货余额 > 0 AND 未执行监盘, \"缺失监盘程序\", \"正常\")`",
+        "数据来源": "3.4节存货监盘记录",
+        "严重程度": "严重",
+        "不通过时": "标注存货监盘程序缺失"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "存在"
+      ],
+      "data_requirements": [
+        "监盘记录"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-20",
+      "name": "持续经营评估",
+      "source": "白皮书附录A.3",
+      "level": "程序校验",
+      "expression": "IF(持续经营恶化信号 ≥ 3 AND 审计报告未提及, \"缺失披露\", \"正常\")",
+      "severity": "warn",
+      "on_fail": "确认是否需要在审计报告中增加持续经营强调事项段",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-20",
+        "校验项": "如存在持续经营重大不确定性，是否已在审计报告中披露",
+        "校验公式": "`IF(持续经营恶化信号 ≥ 3 AND 审计报告未提及, \"缺失披露\", \"正常\")`",
+        "数据来源": "2.5节持续经营评估 + 5.5节审计报告",
+        "严重程度": "严重",
+        "不通过时": "确认是否需要在审计报告中增加持续经营强调事项段"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "完整性",
+        "列报"
+      ],
+      "data_requirements": [
+        "持续经营评估"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-21",
+      "name": "关联方交易汇总",
+      "source": "白皮书附录A.3",
+      "level": "程序校验",
+      "expression": "3.2节关联采购 + 3.5节关联销售 = 4.3节关联交易总额",
+      "severity": "warn",
+      "on_fail": "检查是否存在遗漏的关联方交易",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-21",
+        "校验项": "各循环中识别的关联方交易是否已完整汇总到4.3节",
+        "校验公式": "`3.2节关联采购 + 3.5节关联销售 = 4.3节关联交易总额`",
+        "数据来源": "3.2/3.5节关联方分析 + 4.3节关联方汇总",
+        "严重程度": "严重",
+        "不通过时": "检查是否存在遗漏的关联方交易"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "完整性",
+        "列报"
+      ],
+      "data_requirements": [
+        "关联方交易清单"
+      ],
+      "enabled": true,
+      "standards": []
+    },
+    {
+      "rule_id": "WP-A3-QC-22",
+      "name": "底稿签字完整性",
+      "source": "白皮书附录A.3",
+      "level": "程序校验",
+      "expression": "IF(存在未签字的底稿, \"缺失签字\", \"完整\")",
+      "severity": "info",
+      "on_fail": "标注缺失签字的底稿清单",
+      "attribution_rules": [],
+      "raw": {
+        "编号": "QC-22",
+        "校验项": "全部底稿的编制人/复核人签字是否完整",
+        "校验公式": "`IF(存在未签字的底稿, \"缺失签字\", \"完整\")`",
+        "数据来源": "全部底稿",
+        "严重程度": "提示",
+        "不通过时": "标注缺失签字的底稿清单"
+      },
+      "version": 1,
+      "owner": "审计白皮书",
+      "assertions": [
+        "完整性"
+      ],
+      "data_requirements": [
+        "底稿签字记录"
+      ],
+      "enabled": true,
+      "standards": []
+    }
+  ]
+}

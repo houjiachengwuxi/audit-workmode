@@ -1,0 +1,1440 @@
+{
+ "meta": {
+  "description": "eCPA 取数 DSL 函数注册表（AuditFormula.csv 转化）",
+  "source_file": "[local-path-omitted]",
+  "generated_at": "2026-10-15T20:05:21+0800",
+  "count": 82,
+  "supplement_source": "eCPA cEvalDG.GetFormulaValByPar (descriptor 0x866c38)",
+  "supplemented": [
+   "BWBNAME",
+   "DATE",
+   "DFFSJ1_SQ",
+   "DQKJQ",
+   "DWJC",
+   "JBXX",
+   "JFFSJ1_SQ",
+   "MXBDATATEXT"
+  ],
+  "canonical": {
+   "converged_at": "2026-11-19",
+   "rule": "以可执行实现为准：核心族真实现 104（含 json 实现 77 + 核心族扩展 27）+ 执行器注入 2（ROUND/ABS）；注册表 build() 共 109，其中 5 条为显式未支持占位（BWBName/DQKM/MXBData/MXBDataText/VLOOKUP，MXBData/MXBDataText 注入 workpaper_view 后条件可用）；IF/SUM 仅被白皮书自然语言规则引用、未注册（15 条规则诚实 skip）",
+   "build_total": 109,
+   "core_executable": 104,
+   "json_implemented": 77,
+   "core_only_extensions": 27,
+   "unsupported": [
+    "BWBName",
+    "DQKM",
+    "MXBData",
+    "MXBDataText",
+    "VLOOKUP"
+   ],
+   "executor_injected": [
+    "ROUND",
+    "ABS"
+   ],
+   "inventory_csv": "tests/contract/dsl_functions_inventory.csv",
+   "default_context_executable": 103,
+   "context_unavailable": [
+    "MXBDATATEXT"
+   ],
+   "context_note": "MXBDATATEXT 需 register_all(workpaper_view=…) 注入底稿视图（华泰 canonical 账套实测，2026-11-19）；json 占位 MXBDataText 被 core 同名大写条目 MXBDATATEXT 遮蔽（解析器大小写不敏感）"
+  }
+ },
+ "items": [
+  {
+   "function": "BBCFLTZDF",
+   "category": "财务信息",
+   "description": "获得重分类分录贷方",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBCFLTZDF",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得重分类分录贷方",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBCFLTZJF",
+   "category": "财务信息",
+   "description": "获得重分类分录借方",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBCFLTZJF",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得重分类分录借方",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBCFLTZQCDF",
+   "category": "财务信息",
+   "description": "获得期初重分类分录贷方",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBCFLTZQCDF",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得期初重分类分录贷方",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBCFLTZQCJF",
+   "category": "财务信息",
+   "description": "获得期初重分类分录借方",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBCFLTZQCJF",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得期初重分类分录借方",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBQC",
+   "category": "财务信息",
+   "description": "根据行次或者报表项目、获得报表期初(上期)数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBQC",
+    "TypeID": "财务信息",
+    "FormulaDescription": "根据行次或者报表项目、获得报表期初(上期)数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBQCA",
+   "category": "财务信息",
+   "description": "获得期初审定数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBQCA",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得期初审定数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBQJ",
+   "category": "基本信息",
+   "description": "获得报表期间，例如[2005年度]",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "BBQJ",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得报表期间，例如[2005年度]",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBQM",
+   "category": "财务信息",
+   "description": "根据行次或者报表项目、获得报表期末(本期)数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBQM",
+    "TypeID": "财务信息",
+    "FormulaDescription": "根据行次或者报表项目、获得报表期末(本期)数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBQMA",
+   "category": "财务信息",
+   "description": "获得期末审定数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBQMA",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得期末审定数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBRQ",
+   "category": "基本信息",
+   "description": "获得报表日期，例如[2005年12月31日]",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "BBRQ",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得报表日期，例如[2005年12月31日]",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBTZDF",
+   "category": "财务信息",
+   "description": "获得调整分录贷方",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBTZDF",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得调整分录贷方",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBTZJF",
+   "category": "财务信息",
+   "description": "获得调整分录借方",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBTZJF",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得调整分录借方",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBTZQCDF",
+   "category": "财务信息",
+   "description": "获得期初调整分录贷方",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBTZQCDF",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得期初调整分录贷方",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BBTZQCJF",
+   "category": "财务信息",
+   "description": "获得期初调整分录借方",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "BBTZQCJF",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得期初调整分录借方",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BWBID",
+   "category": "基本信息",
+   "description": "获得本位币代码",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "BWBID",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得本位币代码",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "BWBNAME",
+   "category": "基本信息",
+   "description": "获得本位币名称（BWB = 本位币，与既有 BWBID=本位币代码配套）",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "BWBNAME",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得本位币名称（BWB = 本位币，与既有 BWBID=本位币代码配套）",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": "既有 f[BWBID] 取 view.base_currency，据此判定 BWB 族为本位币"
+   }
+  },
+  {
+   "function": "BWBName",
+   "category": "基本信息",
+   "description": "获得本位币名称",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "BWBName",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得本位币名称",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "CFLD",
+   "category": "财务信息",
+   "description": "获得会计科目贷方重分类数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "CFLD",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目贷方重分类数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "CFLDJ1",
+   "category": "财务信息",
+   "description": "获得会计科目贷方重分类数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "CFLDJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目贷方重分类数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "CFLJ",
+   "category": "财务信息",
+   "description": "获得会计科目借方重分类数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "CFLJ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目借方重分类数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "CFLJJ1",
+   "category": "财务信息",
+   "description": "获得会计科目借方重分类数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "CFLJJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目借方重分类数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DATE",
+   "category": "系统",
+   "description": "获得当前日期，返回 YYYY-MM-DD",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "DATE",
+    "TypeID": "系统",
+    "FormulaDescription": "获得当前日期，返回 YYYY-MM-DD",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": "反编译自 GetFormulaValByPar：DATE 分支返回日期值"
+   }
+  },
+  {
+   "function": "DFFS",
+   "category": "财务信息",
+   "description": "获得会计科目贷方发生数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "DFFS",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目贷方发生数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DFFSA",
+   "category": "财务信息",
+   "description": "获得会计科目贷方发生数调整后数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "DFFSA",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目贷方发生数调整后数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DFFSJ1",
+   "category": "财务信息",
+   "description": "获得会计科目贷方发生数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "DFFSJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目贷方发生数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DFFSJ1A",
+   "category": "财务信息",
+   "description": "获得会计科目贷方发生数调整后数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "DFFSJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目贷方发生数调整后数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DFFSJ1_SQ",
+   "category": "财务信息",
+   "description": "获得上年同期贷方发生额（SQ 口径）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "DFFSJ1_SQ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得上年同期贷方发生额（SQ 口径）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": "反编译自 GetFormulaValByPar"
+   }
+  },
+  {
+   "function": "DFQCYEJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期初余额数（贷方）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "DFQCYEJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初余额数（贷方）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DFQCYEJ1A",
+   "category": "财务信息",
+   "description": "获得会计科目调整后期初余额数（贷方）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "DFQCYEJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目调整后期初余额数（贷方）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DFQMYEJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期末余额数（贷方）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "DFQMYEJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期末余额数（贷方）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DFQMYEJ1A",
+   "category": "财务信息",
+   "description": "获得会计科目调整后期末余额数（贷方）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "DFQMYEJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目调整后期末余额数（贷方）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DQKJND",
+   "category": "基本信息",
+   "description": "获得当前会计年度",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "DQKJND",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得当前会计年度",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "DQKJQ",
+   "category": "系统",
+   "description": "获得当前会计期（记账期间），返回 YYYY-MM",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "DQKJQ",
+    "TypeID": "系统",
+    "FormulaDescription": "获得当前会计期（记账期间），返回 YYYY-MM",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": "反编译自 cEvalDG.GetFormulaValByPar：DQKJQ 分支返回当前期间对象"
+   }
+  },
+  {
+   "function": "DQKM",
+   "category": "底稿取数",
+   "description": "获得当前科目（当前工作底稿对应的审计科目）",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "DQKM",
+    "TypeID": "底稿取数",
+    "FormulaDescription": "获得当前科目（当前工作底稿对应的审计科目）",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": "例如您打开的是货币资金科目，则自动返回“货币资金”，注意，这个函数只针对当前为审计科目对应的底稿时才有效"
+   }
+  },
+  {
+   "function": "DWJC",
+   "category": "基本信息",
+   "description": "获得被审计单位简称",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "DWJC",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得被审计单位简称",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": "反编译自 GetFormulaValByPar"
+   }
+  },
+  {
+   "function": "DWMC",
+   "category": "基本信息",
+   "description": "获得被审计单位名称",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "DWMC",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得被审计单位名称",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "JBXX",
+   "category": "基本信息",
+   "description": "获得项目基本信息集合（单位名称/简称/本位币/期间/报表日期/会计年度）",
+   "params": {
+    "min": 0,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "JBXX",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得项目基本信息集合（单位名称/简称/本位币/期间/报表日期/会计年度）",
+    "MinPara": "0",
+    "MaxPara": "1",
+    "sNote": "反编译实测 DQKJQ/BWBNAME/DWJC/BBQJ/BBRQ 均归入该分支族"
+   }
+  },
+  {
+   "function": "JFFS",
+   "category": "财务信息",
+   "description": "获得会计科目借方发生数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "JFFS",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目借方发生数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "JFFSA",
+   "category": "财务信息",
+   "description": "获得会计科目借方发生数调整后数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "JFFSA",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目借方发生数调整后数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "JFFSJ1",
+   "category": "财务信息",
+   "description": "获得会计科目借方发生数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "JFFSJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目借方发生数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "JFFSJ1A",
+   "category": "财务信息",
+   "description": "获得会计科目借方发生数调整后数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "JFFSJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目借方发生数调整后数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "JFFSJ1_SQ",
+   "category": "财务信息",
+   "description": "获得上年同期借方发生额（SQ 口径）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "JFFSJ1_SQ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得上年同期借方发生额（SQ 口径）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": "反编译自 GetFormulaValByPar"
+   }
+  },
+  {
+   "function": "JFQCYEJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期初余额数（借方）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "JFQCYEJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初余额数（借方）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "JFQCYEJ1A",
+   "category": "财务信息",
+   "description": "获得会计科目调整后期初余额数（借方）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "JFQCYEJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目调整后期初余额数（借方）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "JFQMYEJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期末余额数（借方）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "JFQMYEJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期末余额数（借方）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "JFQMYEJ1A",
+   "category": "财务信息",
+   "description": "获得会计科目调整后期末余额数（借方）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "JFQMYEJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目调整后期末余额数（借方）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "LRJZFS",
+   "category": "财务信息",
+   "description": "获得指定损益类会计科目的利润结转数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "LRJZFS",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得指定损益类会计科目的利润结转数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "LRJZFSA",
+   "category": "财务信息",
+   "description": "获得指定损益类会计科目的审定利润结转数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "LRJZFSA",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得指定损益类会计科目的审定利润结转数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "LRJZFSJ1",
+   "category": "财务信息",
+   "description": "获得指定损益类会计科目的利润结转数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "LRJZFSJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得指定损益类会计科目的利润结转数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "LRJZFSJ1A",
+   "category": "财务信息",
+   "description": "获得指定损益类会计科目的审定利润结转数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "LRJZFSJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得指定损益类会计科目的审定利润结转数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "LRJZFSJ1_SQ",
+   "category": "财务信息",
+   "description": "获得指定损益类会计科目的上年的审定利润结转数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "LRJZFSJ1_SQ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得指定损益类会计科目的上年的审定利润结转数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": "如上年数据库未连接，可能取到未审数"
+   }
+  },
+  {
+   "function": "LRJZFSJ1_SQ_UNADJ",
+   "category": "财务信息",
+   "description": "获得指定损益类会计科目的上年的未审利润结转数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "LRJZFSJ1_SQ_UNADJ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得指定损益类会计科目的上年的未审利润结转数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "LRJZFS_SQ",
+   "category": "财务信息",
+   "description": "获得指定损益类会计科目的上年的审定利润结转数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "LRJZFS_SQ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得指定损益类会计科目的上年的审定利润结转数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": "如上年数据库未连接，可能取到未审数"
+   }
+  },
+  {
+   "function": "LRJZFS_SQ_UNADJ",
+   "category": "财务信息",
+   "description": "获得指定损益类会计科目的上年的未审利润结转数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "LRJZFS_SQ_UNADJ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得指定损益类会计科目的上年的未审利润结转数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "MXBDATATEXT",
+   "category": "底稿",
+   "description": "底稿命名区域取文字（MXBDataText 的大写形式，eCPA 内部判别用）",
+   "params": {
+    "min": 1,
+    "max": 3
+   },
+   "raw": {
+    "FormulaName": "MXBDATATEXT",
+    "TypeID": "底稿",
+    "FormulaDescription": "底稿命名区域取文字（MXBDataText 的大写形式，eCPA 内部判别用）",
+    "MinPara": "1",
+    "MaxPara": "3",
+    "sNote": "反编译实测该码在分派表中与 MXBDataText 同族"
+   }
+  },
+  {
+   "function": "MXBData",
+   "category": "底稿取数",
+   "description": "获得明细表数据",
+   "params": {
+    "min": 2,
+    "max": 3
+   },
+   "raw": {
+    "FormulaName": "MXBData",
+    "TypeID": "底稿取数",
+    "FormulaDescription": "获得明细表数据",
+    "MinPara": "2",
+    "MaxPara": "3",
+    "sNote": "行号为空，表示该行的合计数"
+   }
+  },
+  {
+   "function": "MXBDataText",
+   "category": "底稿取数",
+   "description": "获得明细表数据（返回文字）",
+   "params": {
+    "min": 2,
+    "max": 3
+   },
+   "raw": {
+    "FormulaName": "MXBDataText",
+    "TypeID": "底稿取数",
+    "FormulaDescription": "获得明细表数据（返回文字）",
+    "MinPara": "2",
+    "MaxPara": "3",
+    "sNote": "行号为空，表示该行的合计数"
+   }
+  },
+  {
+   "function": "QCCFLD",
+   "category": "财务信息",
+   "description": "获得会计科目期初贷方重分类数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCCFLD",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初贷方重分类数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCCFLDJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期初贷方重分类数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCCFLDJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初贷方重分类数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCCFLJ",
+   "category": "财务信息",
+   "description": "获得会计科目期初借方重分类数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCCFLJ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初借方重分类数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCCFLJJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期初借方重分类数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCCFLJJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初借方重分类数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCTZD",
+   "category": "财务信息",
+   "description": "获得会计科目期初贷方调整数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "QCTZD",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初贷方调整数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCTZDJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期初贷方调整数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCTZDJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初贷方调整数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCTZJ",
+   "category": "财务信息",
+   "description": "获得会计科目期初借方调整数",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "QCTZJ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初借方调整数",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCTZJJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期初借方调整数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCTZJJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初借方调整数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCYE",
+   "category": "财务信息",
+   "description": "获得会计科目期初余额（按借贷方向）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCYE",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初余额（按借贷方向）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCYEA",
+   "category": "财务信息",
+   "description": "获得会计科目调整后期初余额（按借贷方向）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCYEA",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目调整后期初余额（按借贷方向）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCYEJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期初余额（按借贷方向）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCYEJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初余额（按借贷方向）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QCYEJ1A",
+   "category": "财务信息",
+   "description": "获得会计科目期初余额调整后数（按借贷方向）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QCYEJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期初余额调整后数（按借贷方向）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QMYE",
+   "category": "财务信息",
+   "description": "获得会计科目期末余额数（按借贷方向）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QMYE",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期末余额数（按借贷方向）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QMYEA",
+   "category": "财务信息",
+   "description": "获得会计科目调整后期末余额数（按借贷方向）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QMYEA",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目调整后期末余额数（按借贷方向）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QMYEJ1",
+   "category": "财务信息",
+   "description": "获得会计科目期末余额数（按借贷方向）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QMYEJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期末余额数（按借贷方向）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "QMYEJ1A",
+   "category": "财务信息",
+   "description": "获得会计科目期末余额数调整后数（按借贷方向）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "QMYEJ1A",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目期末余额数调整后数（按借贷方向）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "TZD",
+   "category": "财务信息",
+   "description": "获得会计科目贷方调整数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "TZD",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目贷方调整数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "TZDJ1",
+   "category": "财务信息",
+   "description": "获得会计科目贷方调整数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "TZDJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目贷方调整数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "TZJ",
+   "category": "财务信息",
+   "description": "获得会计科目借方调整数",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "TZJ",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目借方调整数",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "TZJJ1",
+   "category": "财务信息",
+   "description": "获得会计科目借方调整数（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 1
+   },
+   "raw": {
+    "FormulaName": "TZJJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得会计科目借方调整数（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "1",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "VLOOKUP",
+   "category": "底稿取数",
+   "description": "按关键字查找明细表的数据",
+   "params": {
+    "min": 4,
+    "max": 4
+   },
+   "raw": {
+    "FormulaName": "VLOOKUP",
+    "TypeID": "底稿取数",
+    "FormulaDescription": "按关键字查找明细表的数据",
+    "MinPara": "4",
+    "MaxPara": "4",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "YE",
+   "category": "财务信息",
+   "description": "获得某个月的余额数（按借贷方向）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "YE",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得某个月的余额数（按借贷方向）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "YEA",
+   "category": "财务信息",
+   "description": "获得某个月的调整后余额数（按借贷方向）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "YEA",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得某个月的调整后余额数（按借贷方向）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "YEJ1",
+   "category": "财务信息",
+   "description": "获得某个月的余额数（按借贷方向）（1级科目）",
+   "params": {
+    "min": 1,
+    "max": 2
+   },
+   "raw": {
+    "FormulaName": "YEJ1",
+    "TypeID": "财务信息",
+    "FormulaDescription": "获得某个月的余额数（按借贷方向）（1级科目）",
+    "MinPara": "1",
+    "MaxPara": "2",
+    "sNote": ""
+   }
+  },
+  {
+   "function": "ZCYHM",
+   "category": "基本信息",
+   "description": "获得软件的注册用户名称",
+   "params": {
+    "min": 0,
+    "max": 0
+   },
+   "raw": {
+    "FormulaName": "ZCYHM",
+    "TypeID": "基本信息",
+    "FormulaDescription": "获得软件的注册用户名称",
+    "MinPara": "0",
+    "MaxPara": "0",
+    "sNote": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,2190 @@
+{
+  "meta": {
+    "description": "财务报表编制映射模板（股份制会计制度）——由 eCPA 报表定义原样转译",
+    "system": "股份制会计制度",
+    "standard": "股份制会计制度",
+    "source": "eCPA 模板库 model-sys.json：QuickReport(itrade_id=15) + QuickReportItem；SubType 0/1=资产负债表两侧、2=收入支出表",
+    "itrade_id": 15,
+    "kmlevel": "4,3,3,3,3,3",
+    "verified": false,
+    "verification_note": "**源自 eCPA 报表定义，未经真实账套实测**。仅《小企业会计准则》《民间非营利组织会计制度》两套有实测样本。",
+    "translation_rules": "SubType 0→资产方、1→负债与权益方、2→第二张报表；SubItemType=0 取 AccountCode（Relation 0=加/1=减）；SubItemType=1 取 Formula（#N = 组内第 N 行）；NeedSum 仅作留痕，小计关系一律取自公式原文。",
+    "reconstructed_rows": {
+      "资产总计": [
+        "A流动资产合计",
+        "A长期投资合计",
+        "A其中：合并价差（贷差以“-”号表示，合并报表填列）",
+        "A固定资产合计",
+        "A无形资产及其他资产合计",
+        "A递延税款借项"
+      ],
+      "负债和股东权益总计": [
+        "L负债合计",
+        "L少数股东权益（合并报表填列）",
+        "L其中：法定公益金",
+        "L股东权益合计"
+      ]
+    },
+    "reconstructed_subtotals": [],
+    "reconstructed_subtotals_note": "eCPA 中这些「XX合计」行是表体固定单元格求和（NeedSum=False、无 QuickReportItem），转译后为空科目行；此处按该行上方未被引用的小节补成小计，不猜测构成。",
+    "reconstructed_note": "eCPA 的 QuickReport 未包含报表「总计」行（软件以表体固定单元格求和）。为便于引擎按同一口径校验，此处按标准报表格式以「各顶层小节（未被任何小计引用的行）之和」重建总计行；重建构成见 reconstructed_rows。",
+    "hidden_rows": 11,
+    "hidden_note": "eCPA 报表含空行占位（原样保留以对齐公式序号），模板中标记 hidden=true，引擎只计算不输出。",
+    "formula_warnings": [],
+    "formula_warnings_note": "公式中出现**组内越界**序号时，该引用无法映射到行，已丢弃并在此逐条登记；未出现的制度表示全部序号合法。",
+    "forward_reference_rows": [],
+    "forward_reference_note": "这些行的公式引用了**排在它之后**的行（报表版式把净额/小计行写在构成行之上）。引擎按依赖迭代求解，可正确取值；此处如实登记，便于人工复核版式。",
+    "generated_at": "2026-10-17"
+  },
+  "balance_sheet": {
+    "name": "资产负债表",
+    "checks": {
+      "total_assets": "资产总计",
+      "total_liab_equity": "负债和股东权益总计"
+    },
+    "rows": [
+      {
+        "key": "A流动资产：",
+        "name": "流动资产：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 350
+        }
+      },
+      {
+        "key": "A货币资金",
+        "name": "货币资金",
+        "kind": "item",
+        "accounts": [
+          [
+            "1001",
+            1
+          ],
+          [
+            "1002",
+            1
+          ],
+          [
+            "1009",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "1",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 351
+        }
+      },
+      {
+        "key": "A短期投资",
+        "name": "短期投资",
+        "kind": "item",
+        "accounts": [
+          [
+            "1101",
+            1
+          ],
+          [
+            "1102",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "2",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 352
+        }
+      },
+      {
+        "key": "A应收票据",
+        "name": "应收票据",
+        "kind": "item",
+        "accounts": [
+          [
+            "1111",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "3",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 353
+        }
+      },
+      {
+        "key": "A应收股利",
+        "name": "应收股利",
+        "kind": "item",
+        "accounts": [
+          [
+            "1121",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "4",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 354
+        }
+      },
+      {
+        "key": "A应收利息",
+        "name": "应收利息",
+        "kind": "item",
+        "accounts": [
+          [
+            "1122",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "5",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 355
+        }
+      },
+      {
+        "key": "A应收帐款",
+        "name": "应收帐款",
+        "kind": "item",
+        "accounts": [
+          [
+            "1131",
+            1
+          ],
+          [
+            "1132",
+            -1
+          ]
+        ],
+        "meta": {
+          "rownum": "6",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 356
+        }
+      },
+      {
+        "key": "A其他应收款",
+        "name": "其他应收款",
+        "kind": "item",
+        "accounts": [
+          [
+            "1191",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "7",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 357
+        }
+      },
+      {
+        "key": "A预付帐款",
+        "name": "预付帐款",
+        "kind": "item",
+        "accounts": [
+          [
+            "1141",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "8",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 358
+        }
+      },
+      {
+        "key": "A应收补贴款",
+        "name": "应收补贴款",
+        "kind": "item",
+        "accounts": [
+          [
+            "1161",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "9",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 359
+        }
+      },
+      {
+        "key": "A存货",
+        "name": "存货",
+        "kind": "item",
+        "accounts": [
+          [
+            "1201",
+            1
+          ],
+          [
+            "1211",
+            1
+          ],
+          [
+            "1221",
+            1
+          ],
+          [
+            "1231",
+            1
+          ],
+          [
+            "1241",
+            1
+          ],
+          [
+            "1251",
+            1
+          ],
+          [
+            "1261",
+            1
+          ],
+          [
+            "1271",
+            1
+          ],
+          [
+            "1291",
+            1
+          ],
+          [
+            "1281",
+            -1
+          ],
+          [
+            "4101",
+            1
+          ],
+          [
+            "4105",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "10",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 360
+        }
+      },
+      {
+        "key": "A待摊费用",
+        "name": "待摊费用",
+        "kind": "item",
+        "accounts": [
+          [
+            "1301",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "11",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 361
+        }
+      },
+      {
+        "key": "AR13",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 362
+        },
+        "hidden": true
+      },
+      {
+        "key": "A一年内到期的长期债权投资",
+        "name": "一年内到期的长期债权投资",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "21",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 363
+        }
+      },
+      {
+        "key": "A其他流动资产",
+        "name": "其他流动资产",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "24",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 364
+        }
+      },
+      {
+        "key": "A流动资产合计",
+        "name": "流动资产合计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A货币资金",
+            1
+          ],
+          [
+            "A短期投资",
+            1
+          ],
+          [
+            "A应收票据",
+            1
+          ],
+          [
+            "A应收股利",
+            1
+          ],
+          [
+            "A应收利息",
+            1
+          ],
+          [
+            "A应收帐款",
+            1
+          ],
+          [
+            "A其他应收款",
+            1
+          ],
+          [
+            "A预付帐款",
+            1
+          ],
+          [
+            "A应收补贴款",
+            1
+          ],
+          [
+            "A存货",
+            1
+          ],
+          [
+            "A待摊费用",
+            1
+          ],
+          [
+            "AR13",
+            1
+          ],
+          [
+            "A一年内到期的长期债权投资",
+            1
+          ],
+          [
+            "A其他流动资产",
+            1
+          ]
+        ],
+        "formula": "SUM(#2:#15)",
+        "meta": {
+          "rownum": "30",
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 365
+        }
+      },
+      {
+        "key": "AR17",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 366
+        },
+        "hidden": true
+      },
+      {
+        "key": "AR18",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 367
+        },
+        "hidden": true
+      },
+      {
+        "key": "A长期投资：",
+        "name": "长期投资：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 368
+        }
+      },
+      {
+        "key": "A长期股权投资",
+        "name": "长期股权投资",
+        "kind": "item",
+        "accounts": [
+          [
+            "1401",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "31",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 369
+        }
+      },
+      {
+        "key": "A长期债权投资",
+        "name": "长期债权投资",
+        "kind": "item",
+        "accounts": [
+          [
+            "1411",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "32",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 370
+        }
+      },
+      {
+        "key": "A长期投资合计",
+        "name": "长期投资合计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A长期股权投资",
+            1
+          ],
+          [
+            "A长期债权投资",
+            1
+          ]
+        ],
+        "formula": "#20+#21",
+        "meta": {
+          "rownum": "33",
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 371
+        }
+      },
+      {
+        "key": "A其中：合并价差（贷差以“-”号表示，合并报表填列）",
+        "name": "其中：合并价差（贷差以“-”号表示，合并报表填列）",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "34",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 372
+        }
+      },
+      {
+        "key": "AR24",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "35",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 373
+        },
+        "hidden": true
+      },
+      {
+        "key": "A固定资产：",
+        "name": "固定资产：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 374
+        }
+      },
+      {
+        "key": "A固定资产原值",
+        "name": "固定资产原值",
+        "kind": "item",
+        "accounts": [
+          [
+            "1501",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "39",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 375
+        }
+      },
+      {
+        "key": "A减：累计折旧",
+        "name": "减：累计折旧",
+        "kind": "item",
+        "accounts": [
+          [
+            "1502",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "40",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 376
+        }
+      },
+      {
+        "key": "A固定资产净值",
+        "name": "固定资产净值",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A固定资产原值",
+            1
+          ],
+          [
+            "A减：累计折旧",
+            -1
+          ]
+        ],
+        "formula": "#26-#27",
+        "meta": {
+          "rownum": "41",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 377
+        }
+      },
+      {
+        "key": "A减：固定资产减值准备",
+        "name": "减：固定资产减值准备",
+        "kind": "item",
+        "accounts": [
+          [
+            "1505",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "42",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 378
+        }
+      },
+      {
+        "key": "A固定资产净额",
+        "name": "固定资产净额",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A固定资产净值",
+            1
+          ],
+          [
+            "A减：固定资产减值准备",
+            -1
+          ]
+        ],
+        "formula": "#28-#29",
+        "meta": {
+          "rownum": "43",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 379
+        }
+      },
+      {
+        "key": "A工程物资",
+        "name": "工程物资",
+        "kind": "item",
+        "accounts": [
+          [
+            "1505",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "44",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 380
+        }
+      },
+      {
+        "key": "A在建工程",
+        "name": "在建工程",
+        "kind": "item",
+        "accounts": [
+          [
+            "1506",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "45",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 381
+        }
+      },
+      {
+        "key": "A固定资产清理",
+        "name": "固定资产清理",
+        "kind": "item",
+        "accounts": [
+          [
+            "1601",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "46",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 382
+        }
+      },
+      {
+        "key": "A固定资产合计",
+        "name": "固定资产合计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A固定资产净额",
+            1
+          ],
+          [
+            "A工程物资",
+            1
+          ],
+          [
+            "A在建工程",
+            1
+          ],
+          [
+            "A固定资产清理",
+            1
+          ]
+        ],
+        "formula": "SUM(#30:#33)",
+        "meta": {
+          "rownum": "50",
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 383
+        }
+      },
+      {
+        "key": "AR35",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 384
+        },
+        "hidden": true
+      },
+      {
+        "key": "A无形资产及其他资产：",
+        "name": "无形资产及其他资产：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 385
+        }
+      },
+      {
+        "key": "A无形资产",
+        "name": "无形资产",
+        "kind": "item",
+        "accounts": [
+          [
+            "1701",
+            1
+          ],
+          [
+            "1702",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "51",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 386
+        }
+      },
+      {
+        "key": "A长期待摊费用",
+        "name": "长期待摊费用",
+        "kind": "item",
+        "accounts": [
+          [
+            "1801",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "52",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 387
+        }
+      },
+      {
+        "key": "A其他长期资产",
+        "name": "其他长期资产",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "53",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 388
+        }
+      },
+      {
+        "key": "A无形资产及其他资产合计",
+        "name": "无形资产及其他资产合计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A无形资产",
+            1
+          ],
+          [
+            "A长期待摊费用",
+            1
+          ],
+          [
+            "A其他长期资产",
+            1
+          ]
+        ],
+        "formula": "SUM(#37:#39)",
+        "meta": {
+          "rownum": "54",
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 389
+        }
+      },
+      {
+        "key": "A递延税项：",
+        "name": "递延税项：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 390
+        }
+      },
+      {
+        "key": "A递延税款借项",
+        "name": "递延税款借项",
+        "kind": "item",
+        "accounts": [
+          [
+            "2231",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "55",
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 391
+        }
+      },
+      {
+        "key": "资产总计",
+        "name": "资产总计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "A流动资产合计",
+            1
+          ],
+          [
+            "A长期投资合计",
+            1
+          ],
+          [
+            "A其中：合并价差（贷差以“-”号表示，合并报表填列）",
+            1
+          ],
+          [
+            "A固定资产合计",
+            1
+          ],
+          [
+            "A无形资产及其他资产合计",
+            1
+          ],
+          [
+            "A递延税款借项",
+            1
+          ]
+        ],
+        "reconstructed": true,
+        "from_roots": [
+          "A流动资产合计",
+          "A长期投资合计",
+          "A其中：合并价差（贷差以“-”号表示，合并报表填列）",
+          "A固定资产合计",
+          "A无形资产及其他资产合计",
+          "A递延税款借项"
+        ]
+      },
+      {
+        "key": "L流动负债：",
+        "name": "流动负债：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 392
+        }
+      },
+      {
+        "key": "L短期借款",
+        "name": "短期借款",
+        "kind": "item",
+        "accounts": [
+          [
+            "2101",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "61",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 393
+        }
+      },
+      {
+        "key": "L应付票据",
+        "name": "应付票据",
+        "kind": "item",
+        "accounts": [
+          [
+            "2111",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "62",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 394
+        }
+      },
+      {
+        "key": "L应付帐款",
+        "name": "应付帐款",
+        "kind": "item",
+        "accounts": [
+          [
+            "2121",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "63",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 395
+        }
+      },
+      {
+        "key": "L预收帐款",
+        "name": "预收帐款",
+        "kind": "item",
+        "accounts": [
+          [
+            "2131",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "64",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 396
+        }
+      },
+      {
+        "key": "L应付工资",
+        "name": "应付工资",
+        "kind": "item",
+        "accounts": [
+          [
+            "2151",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "65",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 397
+        }
+      },
+      {
+        "key": "L应付福利费",
+        "name": "应付福利费",
+        "kind": "item",
+        "accounts": [
+          [
+            "2153",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "66",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 398
+        }
+      },
+      {
+        "key": "L应付股利",
+        "name": "应付股利",
+        "kind": "item",
+        "accounts": [
+          [
+            "2161",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "67",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 399
+        }
+      },
+      {
+        "key": "L应付利息",
+        "name": "应付利息",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "68",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 400
+        }
+      },
+      {
+        "key": "L应交税金",
+        "name": "应交税金",
+        "kind": "item",
+        "accounts": [
+          [
+            "2171",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "69",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 401
+        }
+      },
+      {
+        "key": "L其他应交款",
+        "name": "其他应交款",
+        "kind": "item",
+        "accounts": [
+          [
+            "2172",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "70",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 402
+        }
+      },
+      {
+        "key": "L其他应付款",
+        "name": "其他应付款",
+        "kind": "item",
+        "accounts": [
+          [
+            "2181",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "71",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 403
+        }
+      },
+      {
+        "key": "L预提费用",
+        "name": "预提费用",
+        "kind": "item",
+        "accounts": [
+          [
+            "2191",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "72",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 404
+        }
+      },
+      {
+        "key": "L预计负债",
+        "name": "预计负债",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "73",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 405
+        }
+      },
+      {
+        "key": "L递延收益",
+        "name": "递延收益",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "74",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 406
+        }
+      },
+      {
+        "key": "LR16",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 407
+        },
+        "hidden": true
+      },
+      {
+        "key": "L一年内到期的长期负债",
+        "name": "一年内到期的长期负债",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "78",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 408
+        }
+      },
+      {
+        "key": "L其他流动负债",
+        "name": "其他流动负债",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "79",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 409
+        }
+      },
+      {
+        "key": "L流动负债合计",
+        "name": "流动负债合计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L短期借款",
+            1
+          ],
+          [
+            "L应付票据",
+            1
+          ],
+          [
+            "L应付帐款",
+            1
+          ],
+          [
+            "L预收帐款",
+            1
+          ],
+          [
+            "L应付工资",
+            1
+          ],
+          [
+            "L应付福利费",
+            1
+          ],
+          [
+            "L应付股利",
+            1
+          ],
+          [
+            "L应付利息",
+            1
+          ],
+          [
+            "L应交税金",
+            1
+          ],
+          [
+            "L其他应交款",
+            1
+          ],
+          [
+            "L其他应付款",
+            1
+          ],
+          [
+            "L预提费用",
+            1
+          ],
+          [
+            "L预计负债",
+            1
+          ],
+          [
+            "L递延收益",
+            1
+          ],
+          [
+            "LR16",
+            1
+          ],
+          [
+            "L一年内到期的长期负债",
+            1
+          ],
+          [
+            "L其他流动负债",
+            1
+          ]
+        ],
+        "formula": "SUM(#2:#18)",
+        "meta": {
+          "rownum": "80",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 410
+        }
+      },
+      {
+        "key": "L长期负债：",
+        "name": "长期负债：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 411
+        }
+      },
+      {
+        "key": "L长期借款",
+        "name": "长期借款",
+        "kind": "item",
+        "accounts": [
+          [
+            "2201",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "81",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 412
+        }
+      },
+      {
+        "key": "L应付债券",
+        "name": "应付债券",
+        "kind": "item",
+        "accounts": [
+          [
+            "2211",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "82",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 413
+        }
+      },
+      {
+        "key": "L长期应付款",
+        "name": "长期应付款",
+        "kind": "item",
+        "accounts": [
+          [
+            "2221",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "83",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 414
+        }
+      },
+      {
+        "key": "L专项应付款",
+        "name": "专项应付款",
+        "kind": "item",
+        "accounts": [
+          [
+            "2241",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "84",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 415
+        }
+      },
+      {
+        "key": "L其他长期负债",
+        "name": "其他长期负债",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "85",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 416
+        }
+      },
+      {
+        "key": "L长期负债合计",
+        "name": "长期负债合计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L长期借款",
+            1
+          ],
+          [
+            "L应付债券",
+            1
+          ],
+          [
+            "L长期应付款",
+            1
+          ],
+          [
+            "L专项应付款",
+            1
+          ],
+          [
+            "L其他长期负债",
+            1
+          ]
+        ],
+        "formula": "SUM(#21:#25)",
+        "meta": {
+          "rownum": "87",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 417
+        }
+      },
+      {
+        "key": "L递延税项：",
+        "name": "递延税项：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 418
+        }
+      },
+      {
+        "key": "L递延税款贷项",
+        "name": "递延税款贷项",
+        "kind": "item",
+        "accounts": [
+          [
+            "2231",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "88",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 419
+        }
+      },
+      {
+        "key": "L负债合计",
+        "name": "负债合计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L流动负债合计",
+            1
+          ],
+          [
+            "L长期负债合计",
+            1
+          ],
+          [
+            "L递延税款贷项",
+            1
+          ]
+        ],
+        "formula": "#19+#26+#28",
+        "meta": {
+          "rownum": "90",
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 420
+        }
+      },
+      {
+        "key": "LR30",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 421
+        },
+        "hidden": true
+      },
+      {
+        "key": "L少数股东权益（合并报表填列）",
+        "name": "少数股东权益（合并报表填列）",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "91",
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 422
+        }
+      },
+      {
+        "key": "LR32",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 423
+        },
+        "hidden": true
+      },
+      {
+        "key": "L股东权益：",
+        "name": "股东权益：",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 424
+        }
+      },
+      {
+        "key": "L股本",
+        "name": "股本",
+        "kind": "item",
+        "accounts": [
+          [
+            "3101",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "92",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 425
+        }
+      },
+      {
+        "key": "L资本公积",
+        "name": "资本公积",
+        "kind": "item",
+        "accounts": [
+          [
+            "3111",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "93",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 426
+        }
+      },
+      {
+        "key": "L盈余公积",
+        "name": "盈余公积",
+        "kind": "item",
+        "accounts": [
+          [
+            "3121",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "94",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 427
+        }
+      },
+      {
+        "key": "L其中：法定公益金",
+        "name": "其中：法定公益金",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "95",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 428
+        }
+      },
+      {
+        "key": "L减：未确认的投资损失（合并报表填列）",
+        "name": "减：未确认的投资损失（合并报表填列）",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "96",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 429
+        }
+      },
+      {
+        "key": "L未分配利润（未弥补亏损以“-”表示）",
+        "name": "未分配利润（未弥补亏损以“-”表示）",
+        "kind": "item",
+        "accounts": [
+          [
+            "3131",
+            1
+          ],
+          [
+            "3141",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "97",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 430
+        }
+      },
+      {
+        "key": "LR40",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 431
+        },
+        "hidden": true
+      },
+      {
+        "key": "L外币报表折算差额（合并报表填列）",
+        "name": "外币报表折算差额（合并报表填列）",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "98",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 432
+        }
+      },
+      {
+        "key": "L股东权益合计",
+        "name": "股东权益合计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L股本",
+            1
+          ],
+          [
+            "L资本公积",
+            1
+          ],
+          [
+            "L盈余公积",
+            1
+          ],
+          [
+            "L外币报表折算差额（合并报表填列）",
+            -1
+          ],
+          [
+            "L减：未确认的投资损失（合并报表填列）",
+            1
+          ],
+          [
+            "L未分配利润（未弥补亏损以“-”表示）",
+            1
+          ],
+          [
+            "LR40",
+            1
+          ]
+        ],
+        "formula": "SUM(#34:#36)-#41+SUM(#38:#40)",
+        "meta": {
+          "rownum": "99",
+          "direction": null,
+          "need_sum": true,
+          "source_item_id": 433
+        }
+      },
+      {
+        "key": "负债和股东权益总计",
+        "name": "负债和股东权益总计",
+        "kind": "subtotal",
+        "items": [
+          [
+            "L负债合计",
+            1
+          ],
+          [
+            "L少数股东权益（合并报表填列）",
+            1
+          ],
+          [
+            "L其中：法定公益金",
+            1
+          ],
+          [
+            "L股东权益合计",
+            1
+          ]
+        ],
+        "reconstructed": true,
+        "from_roots": [
+          "L负债合计",
+          "L少数股东权益（合并报表填列）",
+          "L其中：法定公益金",
+          "L股东权益合计"
+        ]
+      }
+    ]
+  },
+  "income_statement": {
+    "name": "收入支出表",
+    "closing_markers": [
+      "3131",
+      "3141"
+    ],
+    "rows": [
+      {
+        "key": "P一、主营业务收入",
+        "name": "一、主营业务收入",
+        "kind": "item",
+        "accounts": [
+          [
+            "5101",
+            1
+          ],
+          [
+            "5105",
+            -1
+          ]
+        ],
+        "meta": {
+          "rownum": "1",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 434
+        }
+      },
+      {
+        "key": "P减：主营业务成本",
+        "name": "减：主营业务成本",
+        "kind": "item",
+        "accounts": [
+          [
+            "5401",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "2",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 435
+        }
+      },
+      {
+        "key": "P主营业务税金及附加",
+        "name": "主营业务税金及附加",
+        "kind": "item",
+        "accounts": [
+          [
+            "5402",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "3",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 436
+        }
+      },
+      {
+        "key": "P二、主营业务利润（亏损以“-”号填列）",
+        "name": "二、主营业务利润（亏损以“-”号填列）",
+        "kind": "subtotal",
+        "items": [
+          [
+            "P一、主营业务收入",
+            1
+          ],
+          [
+            "P减：主营业务成本",
+            -1
+          ],
+          [
+            "P主营业务税金及附加",
+            -1
+          ]
+        ],
+        "formula": "#1-#2-#3",
+        "meta": {
+          "rownum": "4",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 437
+        }
+      },
+      {
+        "key": "P加：其他业务利润（亏损以“-”号填列）",
+        "name": "加：其他业务利润（亏损以“-”号填列）",
+        "kind": "item",
+        "accounts": [
+          [
+            "5102",
+            1
+          ],
+          [
+            "5405",
+            -1
+          ],
+          [
+            "5501",
+            -1
+          ]
+        ],
+        "meta": {
+          "rownum": "5",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 438
+        }
+      },
+      {
+        "key": "P减：营业费用",
+        "name": "减：营业费用",
+        "kind": "item",
+        "accounts": [
+          [
+            "5502",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "6",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 439
+        }
+      },
+      {
+        "key": "P管理费用",
+        "name": "管理费用",
+        "kind": "item",
+        "accounts": [
+          [
+            "5503",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "7",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 440
+        }
+      },
+      {
+        "key": "P财务费用",
+        "name": "财务费用",
+        "kind": "item",
+        "accounts": [
+          [
+            "5504",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "8",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 441
+        }
+      },
+      {
+        "key": "P三、营业利润（亏损以“-”号填列）",
+        "name": "三、营业利润（亏损以“-”号填列）",
+        "kind": "subtotal",
+        "items": [
+          [
+            "P二、主营业务利润（亏损以“-”号填列）",
+            1
+          ],
+          [
+            "P加：其他业务利润（亏损以“-”号填列）",
+            1
+          ],
+          [
+            "P减：营业费用",
+            -1
+          ],
+          [
+            "P管理费用",
+            -1
+          ],
+          [
+            "P财务费用",
+            -1
+          ]
+        ],
+        "formula": "#4+#5-SUM(#6:#8)",
+        "meta": {
+          "rownum": "10",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 442
+        }
+      },
+      {
+        "key": "P加：投资收益（亏损以“-”号填列）",
+        "name": "加：投资收益（亏损以“-”号填列）",
+        "kind": "item",
+        "accounts": [
+          [
+            "5201",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "11",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 443
+        }
+      },
+      {
+        "key": "P补贴收入",
+        "name": "补贴收入",
+        "kind": "item",
+        "accounts": [
+          [
+            "5203",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "12",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 444
+        }
+      },
+      {
+        "key": "P营业外收入",
+        "name": "营业外收入",
+        "kind": "item",
+        "accounts": [
+          [
+            "5301",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "13",
+          "direction": "贷",
+          "need_sum": false,
+          "source_item_id": 445
+        }
+      },
+      {
+        "key": "PR13",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 446
+        },
+        "hidden": true
+      },
+      {
+        "key": "P减：营业外支出",
+        "name": "减：营业外支出",
+        "kind": "item",
+        "accounts": [
+          [
+            "5601",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "14",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 447
+        }
+      },
+      {
+        "key": "P四、利润总额（亏损以“-”号填列）",
+        "name": "四、利润总额（亏损以“-”号填列）",
+        "kind": "subtotal",
+        "items": [
+          [
+            "P三、营业利润（亏损以“-”号填列）",
+            1
+          ],
+          [
+            "P加：投资收益（亏损以“-”号填列）",
+            1
+          ],
+          [
+            "P补贴收入",
+            1
+          ],
+          [
+            "P营业外收入",
+            1
+          ],
+          [
+            "P减：营业外支出",
+            -1
+          ]
+        ],
+        "formula": "SUM(#9:#12)-#14",
+        "meta": {
+          "rownum": "15",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 448
+        }
+      },
+      {
+        "key": "P减：所得税",
+        "name": "减：所得税",
+        "kind": "item",
+        "accounts": [
+          [
+            "5701",
+            1
+          ]
+        ],
+        "meta": {
+          "rownum": "16",
+          "direction": "借",
+          "need_sum": false,
+          "source_item_id": 449
+        }
+      },
+      {
+        "key": "P少数股东损益（合并报表填列）",
+        "name": "少数股东损益（合并报表填列）",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "17",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 450
+        }
+      },
+      {
+        "key": "P购并利润（合并报表填列）",
+        "name": "购并利润（合并报表填列）",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "17-1",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 451
+        }
+      },
+      {
+        "key": "P加：未确认投资损失（合并报表填列）",
+        "name": "加：未确认投资损失（合并报表填列）",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": "18",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 452
+        }
+      },
+      {
+        "key": "PR20",
+        "name": "",
+        "kind": "item",
+        "accounts": [],
+        "meta": {
+          "rownum": null,
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 453
+        },
+        "hidden": true
+      },
+      {
+        "key": "P五、净利润（亏损以“-”号填列）",
+        "name": "五、净利润（亏损以“-”号填列）",
+        "kind": "subtotal",
+        "items": [
+          [
+            "P四、利润总额（亏损以“-”号填列）",
+            1
+          ],
+          [
+            "P减：所得税",
+            -1
+          ],
+          [
+            "P少数股东损益（合并报表填列）",
+            -1
+          ],
+          [
+            "P购并利润（合并报表填列）",
+            -1
+          ],
+          [
+            "P加：未确认投资损失（合并报表填列）",
+            1
+          ]
+        ],
+        "formula": "#15-SUM(#16:#18)+#19",
+        "meta": {
+          "rownum": "20",
+          "direction": null,
+          "need_sum": false,
+          "source_item_id": 454
+        }
+      }
+    ]
+  },
+  "cash_flow": {
+    "name": "现金流量表",
+    "cash_accounts": [
+      "1001",
+      "1002",
+      "1009"
+    ],
+    "activities": [
+      {
+        "key": "经营",
+        "name": "经营活动",
+        "prefixes": [
+          "1101",
+          "1102",
+          "1111",
+          "1121",
+          "1122",
+          "1131",
+          "1132",
+          "1141",
+          "1161",
+          "1191",
+          "1201",
+          "1211",
+          "1221",
+          "1231",
+          "1241",
+          "1251",
+          "1261",
+          "1271",
+          "1281",
+          "1291",
+          "1301",
+          "1702",
+          "1901",
+          "2111",
+          "2121",
+          "2131",
+          "2141",
+          "2151",
+          "2153",
+          "2161",
+          "2171",
+          "2172",
+          "2181",
+          "2191",
+          "2231",
+          "2241",
+          "4101",
+          "4105",
+          "5101",
+          "5102",
+          "5105",
+          "5203",
+          "5301",
+          "5401",
+          "5402",
+          "5405",
+          "5501",
+          "5502",
+          "5503",
+          "5504",
+          "5601",
+          "5701",
+          "5801"
+        ],
+        "note": "参考模板按科目名称关键词自动分类（启发式，未实测）"
+      },
+      {
+        "key": "投资",
+        "name": "投资活动",
+        "prefixes": [
+          "1401",
+          "1411",
+          "1421",
+          "1501",
+          "1502",
+          "1505",
+          "1506",
+          "1601",
+          "1701",
+          "1801",
+          "5201"
+        ],
+        "note": "参考模板按科目名称关键词自动分类（启发式，未实测）"
+      },
+      {
+        "key": "筹资",
+        "name": "筹资活动",
+        "prefixes": [
+          "2101",
+          "2201",
+          "2211",
+          "2221",
+          "3101",
+          "3111",
+          "3121",
+          "3131",
+          "3141"
+        ],
+        "note": "参考模板按科目名称关键词自动分类（启发式，未实测）"
+      }
+    ],
+    "default_activity": "经营",
+    "mapping_note": "参考级模板：活动分类由科目名称关键词启发式生成（非 eCPA 原数据），仅作初稿，必须在获得真实账套后逐条复核；引擎仍按科目对应法分摊。"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "schema": "auditpine.template_contract/1",
+  "template_id": "WP-AUDIT",
+  "version": "1.0.0",
+  "family": "审定表",
+  "name": "通用审定表（借/贷方）",
+  "sheet": "通用审定表-借方",
+  "description": "把一个报表项目的未审数、账项调整、重分类调整、期末审定数和上期审定数收口到一行；G 列必须为公式，不允许填死数。",
+  "input_columns": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "H"
+  ],
+  "yellow_fill": "FFFFF2CC",
+  "layout": {
+    "header_rows": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "data_region": "A9:I25",
+    "data_end_rule": "last_nonempty_row",
+    "protected_ranges": [
+      "A1:I8"
+    ],
+    "print_area": "A1:I37"
+  },
+  "columns": [
+    {
+      "key": "subject",
+      "header": "项目名称",
+      "col": "A",
+      "header_row": 7,
+      "role": "subject",
+      "source": "ledger.account.name",
+      "editable": false,
+      "required": true,
+      "meaning": "报表项目/科目名称，审计对象的主键"
+    },
+    {
+      "key": "unaudited",
+      "header": "期末未审数",
+      "col": "B",
+      "header_row": 7,
+      "role": "ledger_balance",
+      "source": "ledger.balance.QMYE",
+      "editable": false,
+      "required": true,
+      "meaning": "账套期末余额（未审数），来自科目余额表，不允许人工改"
+    },
+    {
+      "key": "adj_debit",
+      "header": "借方",
+      "col": "C",
+      "header_row": 8,
+      "role": "adjustment",
+      "source": "adjustments.debit",
+      "editable": true,
+      "required": true,
+      "meaning": "账项调整借方：审计调整中增加该科目自然方向余额的金额"
+    },
+    {
+      "key": "adj_credit",
+      "header": "贷方",
+      "col": "D",
+      "header_row": 8,
+      "role": "adjustment",
+      "source": "adjustments.credit",
+      "editable": true,
+      "required": true,
+      "meaning": "账项调整贷方：审计调整中减少该科目自然方向余额的金额"
+    },
+    {
+      "key": "reclass_debit",
+      "header": "借方",
+      "col": "E",
+      "header_row": 8,
+      "role": "reclass",
+      "source": "reclass.debit",
+      "editable": true,
+      "required": true,
+      "meaning": "重分类调整借方：仅改变列示、不改变损益的重分类"
+    },
+    {
+      "key": "reclass_credit",
+      "header": "贷方",
+      "col": "F",
+      "header_row": 8,
+      "role": "reclass",
+      "source": "reclass.credit",
+      "editable": true,
+      "required": true,
+      "meaning": "重分类调整贷方：仅改变列示、不改变损益的重分类"
+    },
+    {
+      "key": "audited",
+      "header": "期末审定数",
+      "col": "G",
+      "header_row": 7,
+      "role": "derived",
+      "editable": false,
+      "required": true,
+      "meaning": "审定数 = 未审数 ± 调整/重分类；必须为公式，方向由借/贷方决定"
+    },
+    {
+      "key": "prior_audited",
+      "header": "上期末审定数",
+      "col": "H",
+      "header_row": 7,
+      "role": "prior_year_audited",
+      "source": "prior_year.audited",
+      "editable": true,
+      "required": true,
+      "meaning": "上年审定报告期末数；取不到时标注‘待上年审定报告’，不得填 0 冒充"
+    },
+    {
+      "key": "index_no",
+      "header": "索引号",
+      "col": "I",
+      "header_row": 7,
+      "role": "cross_reference",
+      "source": "index.detail",
+      "editable": false,
+      "required": false,
+      "meaning": "交叉索引：指向明细表/函证/凭证抽查等支撑底稿"
+    }
+  ],
+  "formula_templates": {
+    "debit.G": "=B{r}+C{r}-D{r}+E{r}-F{r}",
+    "credit.G": "=B{r}-C{r}+D{r}-E{r}+F{r}"
+  },
+  "sections": [
+    {
+      "key": "audit_objective",
+      "label": "审计目标",
+      "range": "A27:I29",
+      "placement": "after_data",
+      "offset": 18,
+      "required": true,
+      "min_chars": 20,
+      "meaning": "该报表项目的存在/完整性/准确性/列报目标"
+    },
+    {
+      "key": "audit_execution",
+      "label": "执行情况",
+      "range": "A29:I32",
+      "placement": "after_data",
+      "offset": 20,
+      "required": true,
+      "min_chars": 20,
+      "meaning": "已执行的程序、抽样、外部证据及覆盖范围"
+    },
+    {
+      "key": "audit_conclusion",
+      "label": "审计结论",
+      "range": "A32:I35",
+      "placement": "after_data",
+      "offset": 23,
+      "required": true,
+      "min_chars": 20,
+      "meaning": "是否可确认、是否存在未更正错报、是否需调整"
+    },
+    {
+      "key": "signoff",
+      "label": "编制/复核",
+      "range": "A35:I37",
+      "placement": "after_data",
+      "offset": 26,
+      "required": true,
+      "min_chars": 5,
+      "meaning": "编制人、复核人、日期；不得代签"
+    }
+  ],
+  "evidence_requirements": [
+    {
+      "key": "ledger_tb",
+      "label": "科目余额表/试算平衡表",
+      "required": true,
+      "source": "ledger.trial_balance"
+    },
+    {
+      "key": "prior_year_report",
+      "label": "上年审定报告",
+      "required": true,
+      "source": "prior_year.audited_report"
+    },
+    {
+      "key": "adjustment_support",
+      "label": "账项调整依据",
+      "required": true,
+      "source": "adjustment.workpaper"
+    },
+    {
+      "key": "reclass_support",
+      "label": "重分类依据",
+      "required": true,
+      "source": "reclass.workpaper"
+    }
+  ],
+  "allowed_ops": [
+    "insert_rows",
+    "delete_rows",
+    "fill_formula_down"
+  ],
+  "validation": [
+    "G 列必须为公式，且方向与借/贷方一致",
+    "B 列必须等于账套期末余额，差异需说明",
+    "C-F 列金额必须有调整/重分类依据",
+    "H 列取不到上年审定数时标注‘待上年审定报告’，不得填 0",
+    "审计目标/执行情况/审计结论/签署不得为空"
+  ],
+  "lock": {
+    "locked": true,
+    "hash": "tc:a282031fd7269c6f17812fde25ad5f97bcd54212a650583e124e8dec8a250d53",
+    "baseline_id": "firm-baseline-2026-11",
+    "locked_by": "JIACH",
+    "locked_at": "2026-11-21T01:21:58+08:00"
+  }
+}

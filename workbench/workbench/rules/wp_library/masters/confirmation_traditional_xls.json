@@ -1,0 +1,92 @@
+{
+  "schema": "wp-master/1",
+  "id": "confirmation_traditional",
+  "name": "往来款项函询情况表(传统格式)",
+  "engine": "xls",
+  "category": "可选格式的询证函",
+  "kind": "confirmation_letter",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "往来款项函询情况表(传统格式).xls.XML",
+    "master": "往来款项函询情况表(传统格式).xls",
+    "evb": null,
+    "xml_sha256": "00b9637ba12932480932238b5ea76efd6968dc53f43fa2006f816197bc073586",
+    "master_bytes": 23552
+  },
+  "workpaper": {
+    "ID": "1480",
+    "Folder": "ParentZC",
+    "sName": "模板科目函询情况表",
+    "iType": "1",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Excel\\往来款项函询情况表(传统格式).xls",
+    "iPosition": "1",
+    "BuildIn": "False",
+    "IndexNo": "111-1"
+  },
+  "generate_def": {
+    "WorkPaperID": "1480",
+    "SubAreaName": "往来询证函",
+    "iType": "-1",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "Filtered": "False",
+    "FilterNum": "0",
+    "SaveExternal": "False",
+    "KeepFormula": "False"
+  },
+  "relation_set": [
+    {
+      "key": "第1列",
+      "source": ""
+    },
+    {
+      "key": "第2列",
+      "source": ""
+    },
+    {
+      "key": "第3列",
+      "source": ""
+    }
+  ],
+  "check_formulas": [],
+  "check_formula_count": 0,
+  "cross_check": {},
+  "evb_inline_bytes": 3529,
+  "evb_inline_sha256": "91ab1236f16b238aa8d4dabed72087214cf4af2745e8eaf2429507484b20dc01",
+  "columns": [],
+  "regions": [],
+  "header_texts": [],
+  "signature_slots": [],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "not_parsed_xls",
+    "relation_set": "ok",
+    "check_formulas": "none",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

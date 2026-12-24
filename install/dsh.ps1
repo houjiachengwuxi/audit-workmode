@@ -52,11 +52,15 @@ $roles   = @($wf.roles.PSObject.Properties | ForEach-Object { $_.Name })
 $port    = $(if ($env:WORKMODE_ENGINE_PORT) { $env:WORKMODE_ENGINE_PORT } else { "8790" })
 
 if (-not $Toolkit) {
-  $candidate = Join-Path (Split-Path -Parent $Root) "_toolkit"
-  if (Test-Path -LiteralPath (Join-Path $candidate "skills")) { $Toolkit = $candidate }
+  foreach ($candidate in @(
+    (Join-Path $Root "toolkit"),
+    (Join-Path (Split-Path -Parent $Root) "_toolkit")
+  )) {
+    if (Test-Path -LiteralPath (Join-Path $candidate "tools\engine.mjs")) { $Toolkit = $candidate; break }
+  }
 }
 if (-not $Toolkit -or -not (Test-Path -LiteralPath $Toolkit)) {
-  throw "Cannot locate _toolkit. Set WORKMODE_TOOLKIT (or pass -Toolkit) to the toolkit folder."
+  throw "Cannot locate toolkit. Set WORKMODE_TOOLKIT (or pass -Toolkit) to the toolkit folder."
 }
 
 # {{BOT_HOME}}\skills\... in skill docs resolves when SkillsDir itself is a folder named "skills".

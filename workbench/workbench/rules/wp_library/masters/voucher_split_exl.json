@@ -1,0 +1,181 @@
+{
+  "schema": "wp-master/1",
+  "id": "voucher_split",
+  "name": "模板科目凭证抽查表(分借贷方)",
+  "engine": "exl",
+  "category": "可选格式的凭证抽查表",
+  "kind": "voucher_test",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "模板科目凭证抽查表(分借贷方).exl.XML",
+    "master": "模板科目凭证抽查表(分借贷方).exl",
+    "evb": "模板科目凭证抽查表(分借贷方).exl.evb",
+    "xml_sha256": "9b1a7f1c6334563a59e180c2d4c4357f7d5eeb441bf5a8b769a968d9de161a63",
+    "master_bytes": 7680
+  },
+  "workpaper": {
+    "ID": "1363",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "3",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Exl\\模板科目凭证抽查表(分借贷方).exl",
+    "iPosition": "3",
+    "BuildIn": "False",
+    "IndexNo": "11113"
+  },
+  "generate_def": {
+    "WorkPaperID": "1363",
+    "SubAreaName": "凭证抽查表",
+    "iType": "-1",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "13",
+    "Filtered": "False",
+    "FilterNum": "12",
+    "SaveExternal": "False",
+    "KeepFormula": "False",
+    "AreaName": ""
+  },
+  "relation_set": [],
+  "check_formulas": [],
+  "check_formula_count": 0,
+  "cross_check": {
+    "relation_columns": 0,
+    "binary_bound_columns": 4,
+    "note": "XML RelationSet 记录**可见表格列位**（如第3列=46），二进制扫描记录**命名列绑定**（如 SYH/DWMC）；两者语义不同，均原样保留。"
+  },
+  "evb_inline_bytes": 309,
+  "evb_inline_sha256": "fc2a551a245977d68605f50a76fd8fe98afb708e7a1f8c6fb4544c6f94dcb4fa",
+  "columns": [
+    {
+      "seq": 1,
+      "name": "BBRQ",
+      "role": "report_date",
+      "byte_offset": 3259
+    },
+    {
+      "seq": 2,
+      "name": "CombineSTR",
+      "role": "combined_label",
+      "byte_offset": 3275
+    },
+    {
+      "seq": 3,
+      "name": "DQKM",
+      "role": "account_code",
+      "byte_offset": 3297
+    },
+    {
+      "seq": 4,
+      "name": "DWMC",
+      "role": "entity_name",
+      "byte_offset": 3313
+    }
+  ],
+  "regions": [
+    {
+      "name": "FHR",
+      "row": 3,
+      "col": 6,
+      "byte_offset": 3415
+    },
+    {
+      "name": "FHRQ",
+      "row": 3,
+      "col": 11,
+      "byte_offset": 3442
+    },
+    {
+      "name": "SJSM",
+      "row": 30,
+      "col": 0,
+      "byte_offset": 3470
+    },
+    {
+      "name": "SYH",
+      "row": 1,
+      "col": 6,
+      "byte_offset": 3498
+    },
+    {
+      "name": "ZXR",
+      "row": 2,
+      "col": 6,
+      "byte_offset": 3525
+    },
+    {
+      "name": "ZXRQ",
+      "row": 2,
+      "col": 11,
+      "byte_offset": 3552
+    }
+  ],
+  "header_texts": [
+    "检查情况表嚌嘀",
+    "凭证抽查表",
+    "被审计单位名称",
+    "被审计单位全称",
+    "索引号:",
+    "日期:",
+    "记账日期",
+    "借方金额",
+    "核对内容说明：",
+    "原始凭证是否齐全;2",
+    "记账凭证与原始凭证是否相符;3",
+    "审计说明："
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ",
+    "SJSM"
+  ],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "ok",
+    "relation_set": "unparsed",
+    "check_formulas": "none",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "byte_range": [
+        0,
+        3259
+      ],
+      "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+    },
+    {
+      "byte_range": [
+        3616,
+        7680
+      ],
+      "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+    },
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

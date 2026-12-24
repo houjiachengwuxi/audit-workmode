@@ -1,0 +1,114 @@
+{
+  "schema": "wp-master/1",
+  "id": "aging_3y",
+  "name": "往来科目明细表(三年帐龄)",
+  "engine": "xls",
+  "category": "明细表及审定表模板",
+  "kind": "detail_aging",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "往来科目明细表(三年帐龄).xls.XML",
+    "master": "往来科目明细表(三年帐龄).xls",
+    "evb": "往来科目明细表(三年帐龄).xls.evb",
+    "xml_sha256": "7227346dc7630a37218f8084f986e4410f389244fe46cbe9c483a0a4fb3a9b84",
+    "master_bytes": 18944
+  },
+  "workpaper": {
+    "ID": "1062",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "1",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Excel\\往来科目明细表(三年帐龄).xls",
+    "iPosition": "2",
+    "BuildIn": "False",
+    "IndexNo": "1111-2"
+  },
+  "generate_def": {
+    "WorkPaperID": "1062",
+    "SubAreaName": "外币检查",
+    "iType": "-1",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "Filtered": "False",
+    "FilterNum": "0",
+    "SaveExternal": "False",
+    "KeepFormula": "False",
+    "AreaName": ""
+  },
+  "relation_set": [],
+  "check_formulas": [
+    {
+      "id": "A000000480",
+      "type": "1",
+      "formula": "QCYEA({KM})",
+      "formula2": "MXBData(\"{Name}\",\"期初审定数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目审定期初余额'与'{Name}'的'期初审定数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1062",
+      "is_use": "True"
+    },
+    {
+      "id": "A000000481",
+      "type": "1",
+      "formula": "QMYE({KM})",
+      "formula2": "MXBData(\"{Name}\",\"期末未审数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目期末余额'与'{Name}'的'期末未审数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1062",
+      "is_use": "True"
+    },
+    {
+      "id": "A000000482",
+      "type": "1",
+      "formula": "QMYEA({KM})",
+      "formula2": "MXBData(\"{Name}\",\"期末审定数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目审定期末余额'与'{Name}'的'期末审定数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1062",
+      "is_use": "True"
+    }
+  ],
+  "check_formula_count": 3,
+  "cross_check": {},
+  "evb_inline_bytes": 1125,
+  "evb_inline_sha256": "fe0b1adbc913e8bbc3218a0175853534f85e1f7ff0f4bc60bff1112831eaa56a",
+  "columns": [],
+  "regions": [],
+  "header_texts": [],
+  "signature_slots": [],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "not_parsed_xls",
+    "relation_set": "unparsed",
+    "check_formulas": "ok",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

@@ -1,0 +1,259 @@
+{
+  "schema": "wp-template-base/1",
+  "root": "[local-path-omitted]",
+  "master_count": 22,
+  "pending_count": 0,
+  "coverage": {
+    "confirmation": 4,
+    "detail": 4,
+    "voucher_test": 6,
+    "audit": 4,
+    "other": 2,
+    "program": 2
+  },
+  "masters": [
+    {
+      "id": "ecpa__函证清单及函证结果汇总表(中注协)",
+      "name": "函证清单及函证结果汇总表(中注协)",
+      "kind": "confirmation",
+      "direction": null,
+      "pl": false,
+      "columns": 9,
+      "checks": 0,
+      "merges": 14,
+      "file": "master__ecpa__函证清单及函证结果汇总表_中注协.json"
+    },
+    {
+      "id": "ecpa__往来款项函询情况表(中英文)",
+      "name": "往来款项函询情况表(中英文)",
+      "kind": "confirmation",
+      "direction": null,
+      "pl": false,
+      "columns": 3,
+      "checks": 0,
+      "merges": 14,
+      "file": "master__ecpa__往来款项函询情况表_中英文.json"
+    },
+    {
+      "id": "ecpa__往来款项函询情况表(传统格式)",
+      "name": "往来款项函询情况表(传统格式)",
+      "kind": "confirmation",
+      "direction": null,
+      "pl": false,
+      "columns": 3,
+      "checks": 0,
+      "merges": 1,
+      "file": "master__ecpa__往来款项函询情况表_传统格式.json"
+    },
+    {
+      "id": "ecpa__往来款项函询情况表(混合格式)",
+      "name": "往来款项函询情况表(混合格式)",
+      "kind": "confirmation",
+      "direction": null,
+      "pl": false,
+      "columns": 10,
+      "checks": 0,
+      "merges": 14,
+      "file": "master__ecpa__往来款项函询情况表_混合格式.json"
+    },
+    {
+      "id": "ecpa__往来科目明细表(三年帐龄)",
+      "name": "往来科目明细表(三年帐龄)",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "columns": 16,
+      "checks": 3,
+      "merges": 13,
+      "file": "master__ecpa__往来科目明细表_三年帐龄.json"
+    },
+    {
+      "id": "ecpa__往来科目明细表(五年帐龄)",
+      "name": "往来科目明细表(五年帐龄)",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "columns": 20,
+      "checks": 3,
+      "merges": 17,
+      "file": "master__ecpa__往来科目明细表_五年帐龄.json"
+    },
+    {
+      "id": "ecpa__模板科目凭证抽查表(分借贷方)",
+      "name": "模板科目凭证抽查表(分借贷方)",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "columns": 12,
+      "checks": 0,
+      "merges": 14,
+      "file": "master__ecpa__模板科目凭证抽查表_分借贷方.json"
+    },
+    {
+      "id": "ecpa__模板科目凭证抽查表(单列金额)",
+      "name": "模板科目凭证抽查表(单列金额)",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "columns": 11,
+      "checks": 0,
+      "merges": 13,
+      "file": "master__ecpa__模板科目凭证抽查表_单列金额.json"
+    },
+    {
+      "id": "ecpa__模板科目凭证抽查表(外币金额)",
+      "name": "模板科目凭证抽查表(外币金额)",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "columns": 13,
+      "checks": 0,
+      "merges": 15,
+      "file": "master__ecpa__模板科目凭证抽查表_外币金额.json"
+    },
+    {
+      "id": "ecpa__模板科目凭证抽查表(完整凭证)",
+      "name": "模板科目凭证抽查表(完整凭证)",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "columns": 17,
+      "checks": 0,
+      "merges": 19,
+      "file": "master__ecpa__模板科目凭证抽查表_完整凭证.json"
+    },
+    {
+      "id": "ecpa__模板科目凭证抽查表(带往来)",
+      "name": "模板科目凭证抽查表(带往来)",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "columns": 13,
+      "checks": 0,
+      "merges": 15,
+      "file": "master__ecpa__模板科目凭证抽查表_带往来.json"
+    },
+    {
+      "id": "ecpa__模板科目凭证抽查表(自选列)",
+      "name": "模板科目凭证抽查表(自选列)",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "columns": 17,
+      "checks": 0,
+      "merges": 19,
+      "file": "master__ecpa__模板科目凭证抽查表_自选列.json"
+    },
+    {
+      "id": "ecpa__通用审定表-借方",
+      "name": "通用审定表-借方",
+      "kind": "audit",
+      "direction": "借",
+      "pl": false,
+      "columns": 8,
+      "checks": 2,
+      "merges": 10,
+      "file": "master__ecpa__通用审定表-借方.json"
+    },
+    {
+      "id": "ecpa__通用审定表-损益借方",
+      "name": "通用审定表-损益借方",
+      "kind": "audit",
+      "direction": "借",
+      "pl": true,
+      "columns": 6,
+      "checks": 2,
+      "merges": 9,
+      "file": "master__ecpa__通用审定表-损益借方.json"
+    },
+    {
+      "id": "ecpa__通用审定表-损益贷方",
+      "name": "通用审定表-损益贷方",
+      "kind": "audit",
+      "direction": "贷",
+      "pl": true,
+      "columns": 6,
+      "checks": 2,
+      "merges": 9,
+      "file": "master__ecpa__通用审定表-损益贷方.json"
+    },
+    {
+      "id": "ecpa__通用审定表-贷方",
+      "name": "通用审定表-贷方",
+      "kind": "audit",
+      "direction": "贷",
+      "pl": false,
+      "columns": 8,
+      "checks": 2,
+      "merges": 10,
+      "file": "master__ecpa__通用审定表-贷方.json"
+    },
+    {
+      "id": "ecpa__通用明细表-损益",
+      "name": "通用明细表-损益",
+      "kind": "detail",
+      "direction": null,
+      "pl": true,
+      "columns": 5,
+      "checks": 2,
+      "merges": 2,
+      "file": "master__ecpa__通用明细表-损益.json"
+    },
+    {
+      "id": "ecpa__通用明细表",
+      "name": "通用明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "columns": 7,
+      "checks": 2,
+      "merges": 2,
+      "file": "master__ecpa__通用明细表.json"
+    },
+    {
+      "id": "ecpa__外汇收支情况表",
+      "name": "外汇收支情况表",
+      "kind": "other",
+      "direction": null,
+      "pl": false,
+      "columns": 0,
+      "checks": 0,
+      "merges": 0,
+      "file": "master__ecpa__外汇收支情况表.json"
+    },
+    {
+      "id": "ecpa__CashSDB",
+      "name": "CashSDB",
+      "kind": "other",
+      "direction": null,
+      "pl": false,
+      "columns": 1,
+      "checks": 0,
+      "merges": 0,
+      "file": "master__ecpa__CashSDB.json"
+    },
+    {
+      "id": "ecpa__CheckList",
+      "name": "CheckList",
+      "kind": "program",
+      "direction": null,
+      "pl": false,
+      "columns": 5,
+      "checks": 0,
+      "merges": 0,
+      "file": "master__ecpa__CheckList.json"
+    },
+    {
+      "id": "ecpa__CheckList2007",
+      "name": "CheckList2007",
+      "kind": "program",
+      "direction": null,
+      "pl": false,
+      "columns": 4,
+      "checks": 0,
+      "merges": 0,
+      "file": "master__ecpa__CheckList2007.json"
+    }
+  ],
+  "pending": []
+}

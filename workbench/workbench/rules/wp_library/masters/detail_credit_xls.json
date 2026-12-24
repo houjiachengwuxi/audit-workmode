@@ -1,0 +1,126 @@
+{
+  "schema": "wp-master/1",
+  "id": "detail_credit",
+  "name": "通用明细表-损益",
+  "engine": "xls",
+  "category": "明细表及审定表模板",
+  "kind": "detail",
+  "direction": null,
+  "pl": true,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "通用明细表-损益.xls.XML",
+    "master": "通用明细表-损益.xls",
+    "evb": null,
+    "xml_sha256": "f7053398ff6ad05b605964153d15eb37835f7b07f486546d84d443218f25b082",
+    "master_bytes": 19968
+  },
+  "workpaper": {
+    "ID": "1006",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "1",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Excel\\通用明细表-损益.xls",
+    "iPosition": "6",
+    "BuildIn": "False",
+    "IndexNo": "XX-6"
+  },
+  "generate_def": {
+    "WorkPaperID": "1006",
+    "SubAreaName": "明细表",
+    "iType": "0",
+    "HeadRow": "1",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "RelatedWPID": "0",
+    "Filtered": "False",
+    "FilterField": "",
+    "FilterNum": "5",
+    "SaveExternal": "False",
+    "KeepFormula": "True",
+    "AreaName": ""
+  },
+  "relation_set": [
+    {
+      "key": "项目名称",
+      "source": "1"
+    },
+    {
+      "key": "上期数",
+      "source": "63"
+    },
+    {
+      "key": "本期数",
+      "source": "6"
+    },
+    {
+      "key": "审计差异",
+      "source": "50"
+    },
+    {
+      "key": "本期审定数",
+      "source": "-1"
+    }
+  ],
+  "check_formulas": [
+    {
+      "id": "A000000658",
+      "type": "1",
+      "formula": "LRJZFS({KM})",
+      "formula2": "MXBData(\"{Name}\",\"本期数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目利润结转发生数'与'{Name}'的'本期数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1006",
+      "is_use": "True"
+    },
+    {
+      "id": "A000000659",
+      "type": "1",
+      "formula": "LRJZFSA({KM})",
+      "formula2": "MXBData(\"{Name}\",\"审定数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目利润结转发生审定数'与'{Name}'的'审定数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1006",
+      "is_use": "True"
+    }
+  ],
+  "check_formula_count": 2,
+  "cross_check": {},
+  "evb_inline_bytes": 0,
+  "evb_inline_sha256": null,
+  "columns": [],
+  "regions": [],
+  "header_texts": [],
+  "signature_slots": [],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "not_parsed_xls",
+    "relation_set": "ok",
+    "check_formulas": "ok",
+    "evb": "none",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

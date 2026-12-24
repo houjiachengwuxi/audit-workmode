@@ -1,0 +1,80 @@
+{
+  "schema": "wp-master/1",
+  "id": "voucher_split",
+  "name": "模板科目凭证抽查表(分借贷方)",
+  "engine": "xls",
+  "category": "可选格式的凭证抽查表",
+  "kind": "voucher_test",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "模板科目凭证抽查表(分借贷方).xls.XML",
+    "master": "模板科目凭证抽查表(分借贷方).xls",
+    "evb": "模板科目凭证抽查表(分借贷方).xls.evb",
+    "xml_sha256": "ce923fa67e86d033345006cdf550d11314c9cbe7c262454ea4813a9e36fcc0c9",
+    "master_bytes": 10752
+  },
+  "workpaper": {
+    "ID": "1363",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "1",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Excel\\模板科目凭证抽查表(分借贷方).xls",
+    "iPosition": "3",
+    "BuildIn": "False",
+    "IndexNo": "11113"
+  },
+  "generate_def": {
+    "WorkPaperID": "1363",
+    "SubAreaName": "凭证抽查表",
+    "iType": "-1",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "13",
+    "Filtered": "False",
+    "FilterNum": "12",
+    "SaveExternal": "False",
+    "KeepFormula": "False",
+    "AreaName": ""
+  },
+  "relation_set": [],
+  "check_formulas": [],
+  "check_formula_count": 0,
+  "cross_check": {},
+  "evb_inline_bytes": 309,
+  "evb_inline_sha256": "fc2a551a245977d68605f50a76fd8fe98afb708e7a1f8c6fb4544c6f94dcb4fa",
+  "columns": [],
+  "regions": [],
+  "header_texts": [],
+  "signature_slots": [],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "not_parsed_xls",
+    "relation_set": "unparsed",
+    "check_formulas": "none",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

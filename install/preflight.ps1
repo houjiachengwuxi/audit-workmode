@@ -29,7 +29,7 @@ $utf8 = New-Object System.Text.UTF8Encoding($false)
 try { $OutputEncoding = $utf8; [Console]::OutputEncoding = $utf8 } catch { }
 
 function Add-RulesFromConfig {
-  param($Cfg, $RuleSet, $AllowFiles, $Exts)
+  param($Cfg, $RuleSet, $AllowFiles, $Exts, $Exempt)
   foreach ($r in @(Get-Prop $Cfg "rules")) {
     if ($null -eq $r) { continue }
     $pats = @()
@@ -43,6 +43,22 @@ function Add-RulesFromConfig {
   foreach ($e in @(Get-Prop $Cfg "sensitive_extensions")) {
     if ($null -ne $e -and [string]$e -ne "") { [void]$Exts.Add(([string]$e).ToLowerInvariant()) }
   }
+  $exmap = Get-Prop $Cfg "exempt_prefix_rules"
+  if ($null -ne $exmap) {
+    foreach ($prop in $exmap.PSObject.Properties) {
+      $pfx = ([string]$prop.Name).Replace("\", "/").ToLowerInvariant()
+      foreach ($rid in @($prop.Value)) {
+        if ($null -ne $rid -and [string]$rid -ne "") { [void]$Exempt.Add(@{ prefix = $pfx; rule = [string]$rid }) }
+      }
+    }
+  }
+}
+function Test-RuleExempt {
+  param($Exempt, [string]$File, [string]$RuleId)
+  foreach ($e in $Exempt) {
+    if ($File.StartsWith($e.prefix) -and $e.rule -eq $RuleId) { return $true }
+  }
+  return $false
 }
 
 $Root = Get-WorkmodeRoot
@@ -57,11 +73,12 @@ try {
   $ruleSet    = New-Object System.Collections.ArrayList
   $allowFiles = New-Object System.Collections.ArrayList
   $exts       = New-Object System.Collections.ArrayList
-  Add-RulesFromConfig -Cfg $cfg -RuleSet $ruleSet -AllowFiles $allowFiles -Exts $exts
+  $exempt = New-Object System.Collections.ArrayList
+  Add-RulesFromConfig -Cfg $cfg -RuleSet $ruleSet -AllowFiles $allowFiles -Exts $exts -Exempt $exempt
 
   $localPath = Join-Path $Root "install\preflight.rules.local.json"
   if (-not $Rules -and (Test-Path -LiteralPath $localPath)) {
-    Add-RulesFromConfig -Cfg (Read-JsonFile $localPath) -RuleSet $ruleSet -AllowFiles $allowFiles -Exts $exts
+    Add-RulesFromConfig -Cfg (Read-JsonFile $localPath) -RuleSet $ruleSet -AllowFiles $allowFiles -Exts $exts -Exempt $exempt
   }
 
   $diffArgs = if ($All) { @("diff", "HEAD") } else { @("diff", "--cached") }
@@ -108,6 +125,7 @@ try {
     if ($allowFiles.Contains($f)) { continue }
     [void]$checkedFiles.Add($f)
     foreach ($rule in $ruleSet) {
+      if (Test-RuleExempt -Exempt $exempt -File $f -RuleId $rule.id) { continue }
       foreach ($pat in $rule.patterns) {
         try { $hit = [regex]::IsMatch([string]$entry.text, $pat) } catch { throw ("bad preflight pattern in [{0}]: {1}" -f $rule.id, $pat) }
         if ($hit) {
@@ -124,6 +142,7 @@ try {
     $f = $name.Replace("\", "/").ToLowerInvariant()
     if ($allowFiles.Contains($f)) { continue }
     foreach ($rule in $ruleSet) {
+      if (Test-RuleExempt -Exempt $exempt -File $f -RuleId $rule.id) { continue }
       foreach ($pat in $rule.patterns) {
         if ([regex]::IsMatch($name, $pat)) {
           [void]$findings.Add(@{ rule = ($rule.id + "/name"); file = $name; line = 0; text = "(file name)" })

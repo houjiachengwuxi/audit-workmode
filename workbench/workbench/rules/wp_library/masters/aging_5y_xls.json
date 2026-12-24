@@ -1,0 +1,198 @@
+{
+  "schema": "wp-master/1",
+  "id": "aging_5y",
+  "name": "往来科目明细表(五年帐龄)",
+  "engine": "xls",
+  "category": "明细表及审定表模板",
+  "kind": "detail_aging",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "往来科目明细表(五年帐龄).xls.XML",
+    "master": "往来科目明细表(五年帐龄).xls",
+    "evb": "往来科目明细表(五年帐龄).xls.evb",
+    "xml_sha256": "eb1defdd6c66b51a271bb35a4b4da1898dbcee6a0cf8b6d9334c27df0e2215b7",
+    "master_bytes": 26624
+  },
+  "workpaper": {
+    "ID": "1360",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "1",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Excel\\往来科目明细表(五年帐龄).xls",
+    "iPosition": "1",
+    "BuildIn": "False",
+    "IndexNo": "11111"
+  },
+  "generate_def": {
+    "WorkPaperID": "1360",
+    "SubAreaName": "往来明细表",
+    "iType": "-1",
+    "HeadRow": "2",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "2",
+    "Data1": "1",
+    "RelatedWPID": "0",
+    "Filtered": "False",
+    "FilterField": "",
+    "FilterNum": "5",
+    "SaveExternal": "False",
+    "KeepFormula": "True",
+    "AreaName": ""
+  },
+  "relation_set": [
+    {
+      "key": "序号",
+      "source": "0"
+    },
+    {
+      "key": "债务人名称",
+      "source": "1"
+    },
+    {
+      "key": "期初原币-原币金额",
+      "source": "56"
+    },
+    {
+      "key": "期初原币-汇率",
+      "source": "61"
+    },
+    {
+      "key": "期初本位币",
+      "source": "4"
+    },
+    {
+      "key": "本年增加",
+      "source": "43"
+    },
+    {
+      "key": "本年减少",
+      "source": "44"
+    },
+    {
+      "key": "期末原币-原币金额",
+      "source": "57"
+    },
+    {
+      "key": "期末原币-汇率",
+      "source": "62"
+    },
+    {
+      "key": "期末本位币",
+      "source": "5"
+    },
+    {
+      "key": "未审期末账龄分析-1年",
+      "source": "5"
+    },
+    {
+      "key": "未审期末账龄分析-1-2年",
+      "source": "0"
+    },
+    {
+      "key": "未审期末账龄分析-2-3年",
+      "source": "0"
+    },
+    {
+      "key": "未审期末账龄分析-3-4年",
+      "source": "0"
+    },
+    {
+      "key": "未审期末账龄分析-4-5年",
+      "source": "0"
+    },
+    {
+      "key": "未审期末账龄分析-5年以上",
+      "source": "0"
+    },
+    {
+      "key": "重分类调整-借方",
+      "source": "48"
+    },
+    {
+      "key": "重分类调整-贷方",
+      "source": "49"
+    },
+    {
+      "key": "账项调整-借方",
+      "source": "46"
+    },
+    {
+      "key": "账项调整-贷方",
+      "source": "47"
+    }
+  ],
+  "check_formulas": [
+    {
+      "id": "A000000477",
+      "type": "1",
+      "formula": "QCYE({KM})",
+      "formula2": "MXBData(\"{Name}\",\"期初余额\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目期初余额'与'{Name}'的'期初余额'合计数不符",
+      "import": "2",
+      "work_paper_id": "1360",
+      "is_use": "True"
+    },
+    {
+      "id": "A000000478",
+      "type": "1",
+      "formula": "QMYE({KM})",
+      "formula2": "MXBData(\"{Name}\",\"期末余额\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目期末余额'与'{Name}'的'期末余额'合计数不符",
+      "import": "2",
+      "work_paper_id": "1360",
+      "is_use": "True"
+    },
+    {
+      "id": "A000000479",
+      "type": "1",
+      "formula": "QMYEA({KM})",
+      "formula2": "MXBData(\"{Name}\",\"期末审定数\")",
+      "relation": "=",
+      "message": "科目余额表内所示'{KM}'的'一级科目审定期末余额'与'{Name}'的'期末审定数'合计数不符",
+      "import": "2",
+      "work_paper_id": "1360",
+      "is_use": "True"
+    }
+  ],
+  "check_formula_count": 3,
+  "cross_check": {},
+  "evb_inline_bytes": 3516,
+  "evb_inline_sha256": "c36f9052ae44f2a072fea3b38eb7b5524a2fa564f6436be47c8bb34dc7491e7e",
+  "columns": [],
+  "regions": [],
+  "header_texts": [],
+  "signature_slots": [],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "not_parsed_xls",
+    "relation_set": "ok",
+    "check_formulas": "ok",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

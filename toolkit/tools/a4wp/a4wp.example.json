@@ -1,0 +1,18 @@
+{
+  "_comment": "a4wp 项目配置示例：复制到 <项目>\\0_协同工作区\\4_工具\\a4wp.json，或首跑 a4wp.py --project <项目根> --init 自动生成。",
+  "_project_root": "<project-root>",
+  "client": "示例客户",
+  "client_full": "示例被审计单位",
+  "window": "2025 年审",
+  "workbook": "4.1_项目承做-财务报表审计\\东林操作系统_示例被审计单位2025年审.xlsx",
+  "pdf_name": "东林操作系统_示例被审计单位2025年审_A4_报告式LaTeX.pdf",
+  "target_dir": "4.1_项目承做-财务报表审计\\2_实质性底稿\\_LaTeX导出",
+  "workdir": "0_协同工作区\\4_工具\\a4wp_work",
+  "index_sheets": ["索引_KJ", "索引_SW"],
+  "manual_hide": {
+    "A6-3": "表体为空白模板（无实质数据），且不含可辨识程序记录"
+  },
+  "keep_visible": [],
+  "samples": [["A24-3", 1, ""], ["A24-3", 2, "续页"], ["A9", 1, ""], ["A9", 2, "续页"], ["G600", 1, ""]],
+  "workers": 12
+}

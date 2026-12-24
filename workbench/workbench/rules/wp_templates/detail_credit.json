@@ -1,0 +1,151 @@
+{
+  "schema": "wp-template/1",
+  "id": "detail_credit",
+  "name": "通用明细表-损益",
+  "kind": "detail",
+  "direction": "贷",
+  "pl": true,
+  "period_field": "BBQJ",
+  "selection_rule": "科目方向=贷 且 损益",
+  "source": {
+    "file": "通用明细表-损益.exl",
+    "kind": "exl",
+    "bytes": 5924,
+    "sha256": "8308598d0304586702569abb4e05bd80b06d0ae5bab7ac0a983eb8a0415f2b89",
+    "ecpa_wp_id": 507
+  },
+  "columns": [
+    {
+      "seq": 1,
+      "name": "SYH",
+      "role": "index_no",
+      "byte_offset": 2358
+    },
+    {
+      "seq": 2,
+      "name": "CombineSTR",
+      "role": "combined_label",
+      "byte_offset": 2373
+    },
+    {
+      "seq": 3,
+      "name": "DWMC",
+      "role": "entity_name",
+      "byte_offset": 2395
+    },
+    {
+      "seq": 4,
+      "name": "DQKM",
+      "role": "account_code",
+      "byte_offset": 2411
+    }
+  ],
+  "regions": [
+    {
+      "name": "FHR",
+      "row": 4,
+      "col": 3,
+      "byte_offset": 2478
+    },
+    {
+      "name": "FHRQ",
+      "row": 4,
+      "col": 5,
+      "byte_offset": 2505
+    },
+    {
+      "name": "SJSM",
+      "row": 24,
+      "col": 0,
+      "byte_offset": 2533
+    },
+    {
+      "name": "SJTZ",
+      "row": 24,
+      "col": 2,
+      "byte_offset": 2561
+    },
+    {
+      "name": "SYH",
+      "row": 2,
+      "col": 3,
+      "byte_offset": 2589
+    },
+    {
+      "name": "ZXR",
+      "row": 3,
+      "col": 3,
+      "byte_offset": 2616
+    },
+    {
+      "name": "ZXRQ",
+      "row": 3,
+      "col": 5,
+      "byte_offset": 2643
+    }
+  ],
+  "layout": null,
+  "coordinate_note": "row/col 为 .exl 原样存储值（以 0 基为主，个别区域可能 1 基）；P2 渲染时统一按 +1 偏移落格，不做语义归一（避免掩盖源差异）",
+  "header_texts": [
+    "被审计单位名称",
+    "单位名称",
+    "执行人:",
+    "复核人:",
+    "项目名称",
+    "上期数",
+    "调整分录与重分类分录"
+  ],
+  "header_texts_source": "utf16-scan(heuristic)",
+  "formulas": {
+    "closing_balance": "C#-E#+F#-G#+H#",
+    "evidence": "FormatType=8 / WPID=519 损益类明细表模版（贷方）"
+  },
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "BBRQ"
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ",
+    "SJSM",
+    "SJTZ"
+  ],
+  "merges": [],
+  "parse_status": {
+    "columns": "ok",
+    "regions": "ok",
+    "header_texts": "heuristic",
+    "formulas": "ok",
+    "merges": "unparsed"
+  },
+  "unparsed": [
+    {
+      "byte_range": [
+        0,
+        2358
+      ],
+      "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+    },
+    {
+      "byte_range": [
+        2707,
+        5924
+      ],
+      "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+    }
+  ],
+  "program_identifiers": [],
+  "content_model": null
+}

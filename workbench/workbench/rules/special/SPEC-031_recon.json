@@ -1,0 +1,10 @@
+{
+  "schema": "special-recon/1",
+  "type_id": "SPEC-031",
+  "items": [
+    {"rule_id": "R-S31-01", "name": "成本收入比 ≤ 100%", "kind": "ratio_max",
+     "workpaper": "31-03", "severity": "stop"},
+    {"rule_id": "R-S31-02", "name": "抽查金额合计 ≤ 费用发生额", "kind": "sample_le_base",
+     "workpaper": "31-02", "base_expr": "QMYE(\"6601\")", "severity": "一般"}
+  ]
+}

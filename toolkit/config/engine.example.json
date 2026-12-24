@@ -1,0 +1,8 @@
+{
+  "_comment": "Per-project audit engine config template. bootstrap.ps1 creates toolkit/config/engine.json from this or from env vars. Edit source to the project's ledger path (e.g. .ecpa/.eadt/.xlsx). Local engine.json is git-ignored.",
+  "project_id": "",
+  "port": 8790,
+  "source": "",
+  "workbench": "workbench",
+  "python": "workbench\\.venv\\Scripts\\python.exe"
+}

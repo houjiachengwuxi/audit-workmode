@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "source_file": "_re/workpaper/evidence/workpaper-sys-ExtModules.csv",
+  "source_sha256": "23eb50140c4fd60b9f2f81b39cf7530d0eb20f6ea70ad1d986a188ee8c7d59ca",
+  "extracted_at": "2026-11-03T22:37:56+08:00",
+  "generated_by": "scripts/build_wp_formula_catalog.py",
+  "schema": "wp-ext-modules/1",
+  "description": "eCPA 扩展模块注册表（ProgID → 显示名/顺序/启用标记）",
+  "count": 5,
+  "notes": [
+   "lnEffect 即启用标记（CSV 里是字符串 True/False），这里转成 JSON 布尔",
+   "SerialNo 在本轮取证中全为空串，如实保留，不作推断",
+   "OrderNum 为空时 order 记 null，不猜测默认顺序"
+  ]
+ },
+ "modules": [
+  {
+   "progid": "DailyPrint.App",
+   "prog_name": "每日打印",
+   "description": "提供每日打印功能，打印今日修改过的底稿",
+   "order": 1,
+   "enabled": true,
+   "serial_no": ""
+  },
+  {
+   "progid": "eCPADGHelp.App",
+   "prog_name": "快速操作指南",
+   "description": "提供针对当前账套模版的操作指南",
+   "order": 2,
+   "enabled": true,
+   "serial_no": ""
+  },
+  {
+   "progid": "prjeCPANet.AppDG",
+   "prog_name": "eCPA网络客户端",
+   "description": "eCPA网络/工作组版客户端，用于连接eCPA局域网/工作组网络服务",
+   "order": 3,
+   "enabled": true,
+   "serial_no": ""
+  },
+  {
+   "progid": "prjDGItemCheck.App",
+   "prog_name": "辅助帐数据管理",
+   "description": "辅助帐数据管理允许显示/管理辅助核算帐",
+   "order": 4,
+   "enabled": true,
+   "serial_no": ""
+  },
+  {
+   "progid": "DGBatchExp.App",
+   "prog_name": "批量导出/底稿存档(&B)",
+   "description": "提供批量导出工作底稿到Excel进行审计底稿存档的功能",
+   "order": 5,
+   "enabled": true,
+   "serial_no": ""
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "pipelines": [
+    {
+      "id": "project_init",
+      "name": "项目初始化流水线",
+      "description": "项目经理先把审计任务拆成可执行清单，再由文档角色建立底稿框架与索引。",
+      "workspace": "workspace",
+      "global_injection": [],
+      "version": 1,
+      "steps": [
+        {
+          "id": "plan_tasks",
+          "name": "项目经理拆解任务",
+          "agent_role": "project_manager",
+          "prompt": "输入：args.project_name（项目名称，必填）、args.period（审计期间，如 2025 年度）与 workspace/ 目录下的客户资料清单。\n任务：按「业务承接—计划—风险评估—实质性程序—复核—报告」拆分 6–10 个任务，每个任务写明负责人角色、所需资料、交付物与验收标准。\n输出：严格 JSON 数组，元素为 {\"task_id\": \"T01\", \"title\": \"...\", \"owner_role\": \"audit\", \"inputs\": [\"...\"], \"deliverable\": \"...\", \"acceptance\": \"...\"}；资料缺失的任务在 inputs 中标注「待客户提供」，不要编造资料。",
+          "injection": [],
+          "max_turns": 1
+        },
+        {
+          "id": "build_wiki",
+          "name": "建立底稿框架",
+          "agent_role": "document_wiki",
+          "prompt": "输入：上一步 plan_tasks 输出的任务清单 JSON。\n任务：为每个任务建立对应的底稿节点（目录名用「索引号_任务名」），生成总索引页，列出任务与底稿节点的对应关系。\n输出：Markdown 索引文档，含「任务编号 | 底稿节点路径 | 负责人角色 | 验收标准」表格；节点路径必须与任务清单一一对应，不得新增未登记节点。",
+          "injection": [],
+          "max_turns": 1
+        }
+      ]
+    },
+    {
+      "id": "audit_review",
+      "name": "审计执行与复核流水线",
+      "description": "执行审计分析后由复核角色按 8/10 阈值验收，不通过则回退到执行步骤返工。",
+      "workspace": "workspace",
+      "global_injection": [],
+      "version": 1,
+      "steps": [
+        {
+          "id": "audit_execute",
+          "name": "执行审计分析",
+          "agent_role": "audit",
+          "prompt": "输入：args.audit_session_id（审计会话 id，必填）、args.focus（关注领域，可选）与 workspace/ 下的科目余额表、序时账、辅助账等资料。\n任务：核对资料的主体与期间是否一致（不一致必须在结论中写明，不得跨主体合并计算）；执行试算平衡、往来勾稽、费用与流水比对，逐项给出证据定位（文件+行号或科目+期间）。\n输出：结构化发现清单 JSON（findings：级别/科目/金额/证据/建议），并给出「是否建议出具无保留意见」的结论与理由；无法验证的项目标注「未执行」而不是判定通过。",
+          "injection": [],
+          "max_turns": 3
+        },
+        {
+          "id": "pipeline_review",
+          "name": "复核验收",
+          "agent_role": "pipeline_review",
+          "prompt": "输入：audit_execute 输出的发现清单与结论，以及 workspace/ 中的原始资料。\n任务：逐项核验发现是否有证据支撑、金额与期间是否可复算、结论是否越出证据范围；对关键数据做抽样复算，并核对主体与期间是否混装。\n输出：0–10 分的总分（8 分及以上为通过），附「通过项」「需返工项（含具体证据缺口与应补程序）」两节；不通过时必须指出可执行的返工要求，不能只写「建议完善」。",
+          "injection": [],
+          "score": 8,
+          "turn_to": "audit_execute",
+          "max_turns": 1
+        }
+      ]
+    },
+    {
+      "id": "paper_convert",
+      "name": "底稿转换流水线",
+      "description": "把规范化数据转换为底稿数据，再生成可交付的底稿文件；执行状态经 pipeline_state 注入。",
+      "workspace": "workspace",
+      "global_injection": [
+        "pipeline_state"
+      ],
+      "version": 1,
+      "steps": [
+        {
+          "id": "normalize_source",
+          "name": "转换规范化数据",
+          "agent_role": "normal",
+          "prompt": "输入：args.source（账套或规范化数据集路径，必填）与注入的 pipeline_state（含当前项目、期间等执行状态）。\n任务：把源数据映射到标准报表项目与底稿字段，保留科目代码、金额、期间与来源文件；无法映射的项目单独列出，不得丢弃或强行归入相近项目。\n输出：规范化数据文件清单（路径+行数+字段），附未映射项目列表与映射率；pipeline_state 中的项目/期间必须原样带入输出。",
+          "injection": [],
+          "max_turns": 1
+        },
+        {
+          "id": "generate_workpaper",
+          "name": "生成审计底稿",
+          "agent_role": "paper",
+          "prompt": "输入：normalize_source 输出的规范化数据文件清单与未映射项目列表。\n任务：按底稿模板生成工作底稿（索引号、科目、期初/本期/期末、调整与审定数），每张底稿保留公式与取数来源；未映射项目以「待人工归类」单独列示，不得计入合计数。\n输出：底稿文件路径清单与生成摘要（张数、科目数、未归类项数），并列出与规范化数据的总数勾稽结果。",
+          "injection": [],
+          "max_turns": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+ "辅系统": {
+  "AAAA.bas": {
+   "lines": 53,
+   "procs": [
+    "Sub adsfa",
+    "Sub asdfa"
+   ]
+  },
+  "Account.bas": {
+   "lines": 1505,
+   "procs": [
+    "Sub AccountLoading",
+    "Sub AccountHanding",
+    "Sub ClearAccount",
+    "Sub CheckPlay",
+    "Sub AccountMaking",
+    "Sub FirstAccountCopy",
+    "Sub AccountCopy"
+   ]
+  },
+  "ButtonFunction.bas": {
+   "lines": 43,
+   "procs": [
+    "Sub CommandButton2_play"
+   ]
+  },
+  "CertificateSampling.bas": {
+   "lines": 1831,
+   "procs": [
+    "Sub Initialization",
+    "Sub DeleteNumSheets",
+    "Sub Sampling",
+    "Sub ReadingSource",
+    "Sub CertificationPrint",
+    "Sub EmbedSystem",
+    "Sub GetSampling",
+    "Sub NewAccount",
+    "Sub TimeSort",
+    "Sub AccountSort",
+    "Sub IDsort",
+    "Sub ResultTypeSetting",
+    "Sub SampleChangeNameKeepWatch",
+    "Sub samplekeepwatch",
+    "Sub AutoChangeName",
+    "Sub ImportPath",
+    "Sub RenewSampleName"
+   ]
+  },
+  "Confirmation.bas": {
+   "lines": 432,
+   "procs": [
+    "Sub Confirmation_Show",
+    "Sub ConfirmationMaking",
+    "Sub AddButton",
+    "Sub HideBankSheet",
+    "Sub VisibleBankSheet",
+    "Sub ClearConfirmation",
+    "Sub DeleteConfirmationSheets",
+    "Sub ConfirmationPrint",
+    "Sub GetConfirmation"
+   ]
+  },
+  "Depreciation.bas": {
+   "lines": 243,
+   "procs": [
+    "Sub DepreciationTest",
+    "Sub DepreciationClear",
+    "Sub DepreciationReport"
+   ]
+  },
+  "FileProgram.bas": {
+   "lines": 1011,
+   "procs": [
+    "Sub ClearFile",
+    "Sub SpecialGetPath",
+    "Sub FileGetPath",
+    "Sub FolderGetPath",
+    "Sub FilesRename",
+    "Sub FolderGetPaths",
+    "Sub FolderGetPaths_ForC",
+    "Sub FoldersCreateByUser",
+    "Function IsFileExist",
+    "Sub FileAndFolderObjectMove",
+    "Sub CopyPasteFile",
+    "Sub CopyPasteFolder",
+    "Sub CutMoveFile",
+    "Sub CutMoveFolder",
+    "Function IsFilePath",
+    "Function IsFolderPath",
+    "Sub CreateNestedFolders"
+   ]
+  },
+  "Fix_Programs.bas": {
+   "lines": 207,
+   "procs": [
+    "Sub EventsOn",
+    "Sub Fix_FontStyle",
+    "Sub FixTargetFontStyle"
+   ]
+  },
+  "Homepage.bas": {
+   "lines": 34,
+   "procs": [
+    "Sub TheMenu",
+    "Sub TheMenu2"
+   ]
+  },
+  "Journal.bas": {
+   "lines": 1129,
+   "procs": [
+    "Sub JournalLoading",
+    "Sub ClearJournal",
+    "Sub JournalCopy",
+    "Sub Journalhanding",
+    "Function GetCol",
+    "Function CheckSheet",
+    "Sub LookUpTools",
+    "Sub CancelSort",
+    "Sub CountSpecial",
+    "Sub DateFormatChange",
+    "Sub MonthAnalysisCopy",
+    "Sub SummaryResult"
+   ]
+  },
+  "MakeFunction.bas": {
+   "lines": 609,
+   "procs": [
+    "Function NumToABC",
+    "Function CountRows",
+    "Function HidePages",
+    "Function DeleteSpecial",
+    "Sub LoadingMain1",
+    "Sub LoadingMain2",
+    "Function NotRepeat",
+    "Function MonthA"
+   ]
+  },
+  "StandarProgram.bas": {
+   "lines": 191,
+   "procs": [
+    "Sub FoldersCreate",
+    "Sub ClassifyFiles"
+   ]
+  },
+  "ThisWorkbook.cls": {
+   "lines": 68,
+   "procs": [
+    "Sub Workbook_Open"
+   ]
+  },
+  "TrialBalance.bas": {
+   "lines": 583,
+   "procs": [
+    "Sub AssetLoading",
+    "Sub ProfitLoading",
+    "Sub TrialBalanceMaking",
+    "Sub ClearTrailBalance",
+    "Sub ResetForm",
+    "Sub TrialBalanceCopy"
+   ]
+  },
+  "UserForm1.frm": {
+   "lines": 374,
+   "procs": [
+    "Sub Get_System_Metrics",
+    "Sub UserForm_Initialize",
+    "Sub CommandButton1_Click",
+    "Sub CommandButton2_Click",
+    "Sub CommandButton3_Click",
+    "Sub CommandButton4_Click",
+    "Sub CommandButton5_Click",
+    "Sub CommandButton6_Click",
+    "Sub CommandButton7_Click"
+   ]
+  },
+  "UserForm3.frm": {
+   "lines": 432,
+   "procs": [
+    "Sub CommandButton1_Click",
+    "Sub ListFilesInFolder",
+    "Sub CommandButton2_Click",
+    "Sub ListFoldersInFolder",
+    "Sub CommandButton3_Click",
+    "Sub ListFoldersAndFilesInFolder"
+   ]
+  },
+  "WindowOfLoading.frm": {
+   "lines": 42,
+   "procs": [
+    "Sub CommandButton1_Click",
+    "Sub CommandButton2_Click",
+    "Sub CommandButton3_Click"
+   ]
+  },
+  "显示抽凭格式表.bas": {
+   "lines": 49,
+   "procs": [
+    "Sub 显示抽凭格式表",
+    "Sub 隐藏抽凭格式表"
+   ]
+  }
+ },
+ "主系统": {
+  "Button_Class.cls": {
+   "lines": 41,
+   "procs": [
+    "Sub cmd_Click"
+   ]
+  },
+  "Sheet285.cls": {
+   "lines": 15,
+   "procs": [
+    "Sub CommandButton1_Click"
+   ]
+  },
+  "Sheet55.cls": {
+   "lines": 15,
+   "procs": [
+    "Sub CommandButton1_Click"
+   ]
+  },
+  "Sheet58.cls": {
+   "lines": 15,
+   "procs": [
+    "Sub CommandButton1_Click"
+   ]
+  },
+  "Sheet92.cls": {
+   "lines": 15,
+   "procs": [
+    "Sub CommandButton1_Click"
+   ]
+  },
+  "THEDOOR.frm": {
+   "lines": 1280,
+   "procs": [
+    "Sub CommandButton1_Click",
+    "Sub CommandButton180_Click",
+    "Sub CommandButton181_Click",
+    "Sub CommandButton182_Click",
+    "Sub CommandButton44_Click",
+    "Sub CommandButton45_Click",
+    "Sub CommandButton46_Click",
+    "Sub CommandButton47_Click",
+    "Sub Label1_Page1_MouseMove",
+    "Sub Label2_Page2_MouseMove",
+    "Sub Label3_Page3_MouseMove",
+    "Sub Label4_Page4_MouseMove",
+    "Sub Label5_Page5_MouseMove",
+    "Sub MultiPage1_Change",
+    "Sub ListBox1_DblClick",
+    "Sub ListBox1_KeyDown",
+    "Sub HandleSelectedItem",
+    "Sub RefreshListBox",
+    "Sub ToggleButton1_Click",
+    "Sub TZ_Click",
+    "Sub Get_System_Metrics",
+    "Sub UserForm_Initialize",
+    "Sub UserForm_MouseMove",
+    "Sub ScrollBar1_Scroll",
+    "Sub ScrollBar1_Change"
+   ]
+  },
+  "Z7纳税调整汇总.bas": {
+   "lines": 103,
+   "procs": [
+    "Sub GetAdjustInfo"
+   ]
+  },
+  "ZK4附注编排.bas": {
+   "lines": 369,
+   "procs": [
+    "Function GetLenB",
+    "Sub ZK4_LayoutRowHeight"
+   ]
+  },
+  "底稿分配.bas": {
+   "lines": 517,
+   "procs": [
+    "Function SheetExists_FP",
+    "Sub DateDistribute",
+    "Sub AddRowForAuditSheetNormolNoTip"
+   ]
+  },
+  "打印助手分页模式.bas": {
+   "lines": 111,
+   "procs": [
+    "Sub SetAllSheetsPageBreakPreviewAndHideZeros"
+   ]
+  },
+  "更新表头.bas": {
+   "lines": 273,
+   "procs": [
+    "Sub RenewTitle",
+    "Sub RenewTitleClear"
+   ]
+  },
+  "调整行高.bas": {
+   "lines": 163,
+   "procs": [
+    "Sub AutoFindAndAdjustRowHeight"
+   ]
+  },
+  "跳页窗口.bas": {
+   "lines": 15,
+   "procs": [
+    "Sub PageChoseShow"
+   ]
+  }
+ }
+}

@@ -124,4 +124,4 @@ description: 把所内底稿系统（主系统/辅系统 xlsx）导出为可打�
 - `references/版式规范.md`：字号/线宽/页边/表头/页眉页脚一览（改版式的唯一依据）
 - `references/业主裁定与教训.md`：三轮 12 条业主意见 → 做法 → 代价，及踩坑记录
 - `{{TOOLKIT}}\tools\a4wp\CHANGELOG.md`：版本史（只追加）
-- `{{TOOLKIT}}\skills\audit-xlsx\SKILL.md`：底稿簿安全写读（上游）
+- `{{REPO}}\skills\audit-xlsx\SKILL.md`：底稿簿安全写读（上游）

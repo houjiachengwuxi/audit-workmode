@@ -1,6 +1,6 @@
 {
   "schema": "audit-workmode.targets@1",
-  "_comment": "示例映射（2026-12-20 本机 Orca 现状）。复制为 targets.local.json 后按机器修改；targets.local.json 已被 .gitignore 忽略。orca 的值是 ~/.orca/bots/ 下的 bot 目录名。",
+  "_comment": "Example role->bot map and canonical role navigation links. bootstrap.ps1 regenerates targets.local.json from the actual Orca bot names; targets.local.json is git-ignored.",
   "orca": {
     "lead": "bot-2",
     "docs": "bot-3",
@@ -9,5 +9,14 @@
     "planner": "bot-6",
     "delivery": "bot-7",
     "engagement": "bot-8"
+  },
+  "navigation": {
+    "lead": "https://lcnk1cczwgvp.feishu.cn/wiki/JEJUwt2lfifaOckqDIOcF21Mnhg",
+    "docs": "https://lcnk1cczwgvp.feishu.cn/wiki/WiOJwBJPqiHqrukI6kPcCJdHnOg",
+    "preparer": "https://lcnk1cczwgvp.feishu.cn/wiki/RLlzwwTzAih5sXkXrtAcjFZmnob",
+    "reviewer": "https://lcnk1cczwgvp.feishu.cn/wiki/YMvtwxkKFid3aakCNbFcqXXwnTc",
+    "planner": "https://lcnk1cczwgvp.feishu.cn/wiki/Agjiw29ITiTcRbkK9LQcgalEnFc",
+    "delivery": "https://lcnk1cczwgvp.feishu.cn/wiki/O6spwHroKicRKVketDHcnzl7nfc",
+    "engagement": "https://lcnk1cczwgvp.feishu.cn/wiki/P7ipwhdNRiIYJrkLIzDcIfEtn6r"
   }
 }

@@ -1,0 +1,27 @@
+{
+  "$schema": "audit.standards-meta@1",
+  "built_at": "2026-12-11T15:33:39.518Z",
+  "source_root": "standards/feishu/docs",
+  "files": {
+    "qc_rules.json": {
+      "count": 22,
+      "sha256_16": "eb5fbc168d914c23"
+    },
+    "engines.json": {
+      "count": 15,
+      "sha256_16": "457daa7a28eb85ff"
+    },
+    "workpaper_modules.json": {
+      "count": 12,
+      "sha256_16": "e37e1136185220a4"
+    },
+    "legends.json": {
+      "count": 10,
+      "sha256_16": "f20e0a9938c11ce5"
+    },
+    "material_checks.json": {
+      "count": 20,
+      "sha256_16": "dc8566c2867f9a2b"
+    }
+  }
+}

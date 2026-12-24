@@ -1,0 +1,263 @@
+{
+  "schema": "wp-template-base/1",
+  "id": "ecpa__CheckList2007",
+  "name": "CheckList2007",
+  "kind": "program",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "ss6": "CheckList2007.ss6",
+    "ss6_sha256": "f13aa7a4df836f67c7f22657c9552cb8f57ae271d2821f4b944bd30fa40a7ce8",
+    "root": "[local-path-omitted]"
+  },
+  "ecpa": {
+    "sub_area": "程序表",
+    "workpaper_id": null
+  },
+  "columns": [
+    {
+      "seq": 1,
+      "name": "index_no",
+      "role": "index_no",
+      "label": "索引号",
+      "row": 9,
+      "col": 4
+    },
+    {
+      "seq": 2,
+      "name": "program_item",
+      "role": "program_item",
+      "label": "审计程序",
+      "row": 2,
+      "col": 13
+    },
+    {
+      "seq": 3,
+      "name": "selected",
+      "role": "selected",
+      "label": "适用与否",
+      "row": 11,
+      "col": 13
+    },
+    {
+      "seq": 4,
+      "name": "workpaper_index",
+      "role": "workpaper_index",
+      "label": "工作底稿索引",
+      "row": 12,
+      "col": 13
+    }
+  ],
+  "check_formulas": [],
+  "layout": {
+    "cells": [
+      {
+        "row": 2,
+        "col": 2,
+        "width": 129,
+        "height": 34,
+        "text": "货币资金审计程序表",
+        "control": "label",
+        "byte_offset": 1842
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "width": 640,
+        "height": 20,
+        "text": "被审计单位名称",
+        "control": "label",
+        "byte_offset": 2371
+      },
+      {
+        "row": 9,
+        "col": 4,
+        "width": 130,
+        "height": 68,
+        "text": "索引号",
+        "control": "label",
+        "byte_offset": 2794
+      },
+      {
+        "row": 11,
+        "col": 4,
+        "width": 130,
+        "height": 68,
+        "text": "页次",
+        "control": "label",
+        "byte_offset": 2937
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "width": 640,
+        "height": 20,
+        "text": "审计项目　名称",
+        "control": "label",
+        "byte_offset": 3129
+      },
+      {
+        "row": 9,
+        "col": 5,
+        "width": 130,
+        "height": 68,
+        "text": "执行人",
+        "control": "label",
+        "byte_offset": 3514
+      },
+      {
+        "row": 11,
+        "col": 5,
+        "width": 130,
+        "height": 68,
+        "text": "日期",
+        "control": "label",
+        "byte_offset": 3657
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "width": 640,
+        "height": 20,
+        "text": "会　计　期　间",
+        "control": "label",
+        "byte_offset": 3849
+      },
+      {
+        "row": 9,
+        "col": 6,
+        "width": 130,
+        "height": 68,
+        "text": "复核人",
+        "control": "label",
+        "byte_offset": 4260
+      },
+      {
+        "row": 11,
+        "col": 6,
+        "width": 130,
+        "height": 68,
+        "text": "日期",
+        "control": "label",
+        "byte_offset": 4403
+      },
+      {
+        "row": 2,
+        "col": 9,
+        "width": 640,
+        "height": 18,
+        "text": " 是否属于评估的重大错报风险相关科目：",
+        "control": "label",
+        "byte_offset": 5505
+      },
+      {
+        "row": 6,
+        "col": 9,
+        "width": 640,
+        "height": 18,
+        "text": "是（  ） ",
+        "control": "label",
+        "byte_offset": 5647
+      },
+      {
+        "row": 7,
+        "col": 9,
+        "width": 640,
+        "height": 18,
+        "text": "否（  ） ",
+        "control": "label",
+        "byte_offset": 5713
+      },
+      {
+        "row": 2,
+        "col": 10,
+        "width": 640,
+        "height": 18,
+        "text": " 是否为报表重要项目：",
+        "control": "label",
+        "byte_offset": 5968
+      },
+      {
+        "row": 4,
+        "col": 10,
+        "width": 640,
+        "height": 18,
+        "text": "是（  ） ",
+        "control": "label",
+        "byte_offset": 6062
+      },
+      {
+        "row": 5,
+        "col": 10,
+        "width": 640,
+        "height": 18,
+        "text": "否（  ） ",
+        "control": "label",
+        "byte_offset": 6128
+      },
+      {
+        "row": 2,
+        "col": 13,
+        "width": 129,
+        "height": 34,
+        "text": "审计程序",
+        "control": "label",
+        "byte_offset": 7287
+      },
+      {
+        "row": 11,
+        "col": 13,
+        "width": 4165,
+        "height": 34,
+        "text": "适用与否",
+        "control": "label",
+        "byte_offset": 7822
+      },
+      {
+        "row": 12,
+        "col": 13,
+        "width": 4165,
+        "height": 34,
+        "text": "工作底稿\r\n索  引",
+        "control": "label",
+        "byte_offset": 7925
+      }
+    ],
+    "anchors": [],
+    "placeholders": [],
+    "grid_rows": 12,
+    "grid_cols": 13,
+    "merges": []
+  },
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBQJ"
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ"
+  ],
+  "parse_status": {
+    "structure": "ok",
+    "columns": "ok",
+    "layout": "ok",
+    "merges": "unparsed",
+    "checks": "not_defined"
+  },
+  "unparsed": [
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "格式记录/空单元格未解码（边框、列宽、行高）：0x05×12、0x0D×13、0x44×97、0x45×1、0x4C×1"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——P1 未解码；不影响单元格文本/锚点/占位符"
+    }
+  ]
+}

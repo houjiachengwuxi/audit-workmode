@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "annual-audit-workbench"
+version = "0.1.0"
+description = "年审智能工作台：eCPA 逆向确定性引擎 + LangGraph AI 编排的自动年审工作流"
+requires-python = ">=3.11"
+dependencies = [
+    # LangGraph 编排层（StateGraph 工作流 + SQLite checkpoint 断点续跑）
+    "langgraph>=0.2",
+    "langgraph-checkpoint-sqlite>=0.1",
+    # 数据处理与模型层
+    "pandas>=2",
+    "pydantic>=2",
+    "pydantic-settings>=2",
+    # 配置与 OpenAI 兼容 LLM 客户端
+    "python-dotenv>=1",
+    "openai>=1",
+    # 交付能力所需的正式依赖（"可直接上线"意味着能力不应缺依赖）：
+    "openpyxl>=3",   # Excel 备份账套（.xlsx）读取 + 试算表/报表/底稿的 xlsx 导出
+    "xlrd>=1.2",     # 旧版 BIFF（.xls）读取——财务软件"余额表/序时账"多为 .xls 导出
+    "pypdf>=4",      # 本地文档摄取：PDF 文本层抽取（图片多模态走 LLM，无额外依赖）
+    "pymupdf>=1.24", # 扫描版 PDF：逐页渲染为图片后走视觉 OCR（自包含，无需 Poppler）
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    # 单个用例超时保护：GUI/子进程用例曾出现长时阻塞，超时即失败而非无限挂起
+    "pytest-timeout>=2.3",
+    # 测试基线门禁（2026-11-18）：覆盖率 / HTML 报告 / 并行 / lint / 依赖漏洞审计
+    "pytest-cov>=7",
+    "pytest-html>=4",
+    "pytest-xdist>=3.8",
+    # ruff 钉死小版本：本项目无自定义 ruff 配置，基线比对依赖该版本默认规则集的确定性
+    "ruff==0.17.5",
+    "pip-audit>=2.10",
+    # 契约回归测试（2026-11-19）：/api/* 四态 + 快照守卫走 httpx 客户端
+    "httpx>=0.28",
+]
+
+[project.scripts]
+workbench = "workbench.cli:main"
+
+[tool.setuptools.packages.find]
+# 显式只打包 workbench 及其子包，避免 tests/scripts 被平铺布局误收
+include = ["workbench*"]
+
+[tool.setuptools.package-data]
+# data 子包随包分发 ASCII-only 的 ACE 导出脚本（load_from_eadt 依赖）
+"workbench.data" = ["*.ps1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# 单用例超时（秒）：GUI/子进程/真实网络用例阻塞时给出明确失败，避免整套回归无限挂起。
+# 取 600 而非 120：本套件含真实账套（ACE 导出 60–120s）与 20 轮压力用例（实测约 217s）；
+# 确需更长的用例用 @pytest.mark.timeout(3600) 单独放宽。
+timeout = 600

@@ -1,0 +1,335 @@
+{
+  "schema": "wp-suite/1",
+  "source_root": "[local-path-omitted]",
+  "work_root": "[local-path-omitted]",
+  "archive_count": 10,
+  "ingested_count": 10,
+  "encrypted_count": 0,
+  "error_count": 0,
+  "master_total": 629,
+  "kind_total": {
+    "audit": 139,
+    "detail": 127,
+    "voucher_test": 96,
+    "note_table": 41,
+    "analysis_program": 38,
+    "measurement": 30,
+    "inspection": 29,
+    "confirmation": 28,
+    "review": 26,
+    "classification_table": 14,
+    "disclosure_table": 12,
+    "program": 12,
+    "count": 10,
+    "misstatement_summary": 8,
+    "trial_balance": 8,
+    "report_template": 4,
+    "index_sheet": 4,
+    "procedure": 2,
+    "related_party": 1
+  },
+  "entries": [
+    {
+      "key": "2017小企业_VIP_模板___企业准则2017底稿1",
+      "suite": "★2017小企业(VIP)模板★",
+      "archive": "企业准则2017底稿1.zip",
+      "bytes": 228369,
+      "members": 75,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 75,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 56,
+      "pending_count": 0,
+      "coverage": {
+        "voucher_test": 13,
+        "audit": 16,
+        "detail": 14,
+        "review": 4,
+        "confirmation": 2,
+        "count": 1,
+        "inspection": 2,
+        "measurement": 4
+      },
+      "asset": "suites\\2017小企业_VIP_模板___企业准则2017底稿1\\masters.json"
+    },
+    {
+      "key": "2017小企业_VIP_模板___企业准则2018_未执行_底稿1",
+      "suite": "★2017小企业(VIP)模板★",
+      "archive": "企业准则2018（未执行）底稿1.zip",
+      "bytes": 389491,
+      "members": 118,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 118,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 96,
+      "pending_count": 0,
+      "coverage": {
+        "misstatement_summary": 2,
+        "analysis_program": 5,
+        "audit": 23,
+        "detail": 21,
+        "inspection": 8,
+        "procedure": 1,
+        "disclosure_table": 4,
+        "measurement": 5,
+        "voucher_test": 15,
+        "review": 5,
+        "confirmation": 2,
+        "count": 1,
+        "program": 4
+      },
+      "asset": "suites\\2017小企业_VIP_模板___企业准则2018_未执行_底稿1\\masters.json"
+    },
+    {
+      "key": "2017小企业_VIP_模板___企业准则底稿1",
+      "suite": "★2017小企业(VIP)模板★",
+      "archive": "企业准则底稿1.zip",
+      "bytes": 147673,
+      "members": 56,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 56,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 47,
+      "pending_count": 0,
+      "coverage": {
+        "voucher_test": 9,
+        "audit": 11,
+        "detail": 11,
+        "review": 4,
+        "confirmation": 2,
+        "count": 1,
+        "inspection": 2,
+        "measurement": 4,
+        "analysis_program": 3
+      },
+      "asset": "suites\\2017小企业_VIP_模板___企业准则底稿1\\masters.json"
+    },
+    {
+      "key": "2017小企业_VIP_模板___企业制度底稿1",
+      "suite": "★2017小企业(VIP)模板★",
+      "archive": "企业制度底稿1.zip",
+      "bytes": 238171,
+      "members": 60,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 60,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 48,
+      "pending_count": 0,
+      "coverage": {
+        "report_template": 1,
+        "misstatement_summary": 2,
+        "trial_balance": 2,
+        "analysis_program": 6,
+        "voucher_test": 8,
+        "audit": 9,
+        "detail": 9,
+        "program": 2,
+        "disclosure_table": 2,
+        "confirmation": 4,
+        "count": 1,
+        "measurement": 1,
+        "index_sheet": 1
+      },
+      "asset": "suites\\2017小企业_VIP_模板___企业制度底稿1\\masters.json"
+    },
+    {
+      "key": "2017小企业_VIP_模板___小企业准则底稿1",
+      "suite": "★2017小企业(VIP)模板★",
+      "archive": "小企业准则底稿1.zip",
+      "bytes": 183396,
+      "members": 36,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 36,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 27,
+      "pending_count": 0,
+      "coverage": {
+        "report_template": 1,
+        "trial_balance": 2,
+        "analysis_program": 5,
+        "inspection": 2,
+        "audit": 4,
+        "confirmation": 4,
+        "voucher_test": 3,
+        "detail": 3,
+        "count": 1,
+        "measurement": 1,
+        "index_sheet": 1
+      },
+      "asset": "suites\\2017小企业_VIP_模板___小企业准则底稿1\\masters.json"
+    },
+    {
+      "key": "2020小企业_VIP_模板___企业准则2017底稿1",
+      "suite": "★2020小企业(VIP)模板★",
+      "archive": "企业准则2017底稿1.zip",
+      "bytes": 228631,
+      "members": 75,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 75,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 56,
+      "pending_count": 0,
+      "coverage": {
+        "voucher_test": 13,
+        "audit": 16,
+        "detail": 14,
+        "review": 4,
+        "confirmation": 2,
+        "count": 1,
+        "inspection": 2,
+        "measurement": 4
+      },
+      "asset": "suites\\2020小企业_VIP_模板___企业准则2017底稿1\\masters.json"
+    },
+    {
+      "key": "2020小企业_VIP_模板___企业准则2018_未执行_底稿1",
+      "suite": "★2020小企业(VIP)模板★",
+      "archive": "企业准则2018（未执行）底稿1.zip",
+      "bytes": 618282,
+      "members": 213,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 213,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 177,
+      "pending_count": 0,
+      "coverage": {
+        "misstatement_summary": 2,
+        "analysis_program": 5,
+        "audit": 36,
+        "detail": 32,
+        "inspection": 9,
+        "procedure": 1,
+        "disclosure_table": 4,
+        "measurement": 5,
+        "voucher_test": 15,
+        "review": 5,
+        "confirmation": 2,
+        "count": 1,
+        "classification_table": 14,
+        "note_table": 41,
+        "program": 4,
+        "related_party": 1
+      },
+      "asset": "suites\\2020小企业_VIP_模板___企业准则2018_未执行_底稿1\\masters.json"
+    },
+    {
+      "key": "2020小企业_VIP_模板___企业准则底稿1",
+      "suite": "★2020小企业(VIP)模板★",
+      "archive": "企业准则底稿1.zip",
+      "bytes": 163399,
+      "members": 57,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 57,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 47,
+      "pending_count": 0,
+      "coverage": {
+        "voucher_test": 9,
+        "audit": 11,
+        "detail": 11,
+        "review": 4,
+        "confirmation": 2,
+        "count": 1,
+        "inspection": 2,
+        "measurement": 4,
+        "analysis_program": 3
+      },
+      "asset": "suites\\2020小企业_VIP_模板___企业准则底稿1\\masters.json"
+    },
+    {
+      "key": "2020小企业_VIP_模板___企业制度底稿1",
+      "suite": "★2020小企业(VIP)模板★",
+      "archive": "企业制度底稿1.zip",
+      "bytes": 240155,
+      "members": 62,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 62,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 48,
+      "pending_count": 0,
+      "coverage": {
+        "report_template": 1,
+        "misstatement_summary": 2,
+        "trial_balance": 2,
+        "analysis_program": 6,
+        "voucher_test": 8,
+        "audit": 9,
+        "detail": 9,
+        "program": 2,
+        "disclosure_table": 2,
+        "confirmation": 4,
+        "count": 1,
+        "measurement": 1,
+        "index_sheet": 1
+      },
+      "asset": "suites\\2020小企业_VIP_模板___企业制度底稿1\\masters.json"
+    },
+    {
+      "key": "2020小企业_VIP_模板___小企业准则底稿1",
+      "suite": "★2020小企业(VIP)模板★",
+      "archive": "小企业准则底稿1.zip",
+      "bytes": 183658,
+      "members": 36,
+      "encrypted_members": 0,
+      "unpack": {
+        "written": 0,
+        "skipped_exists": 36,
+        "encrypted": 0
+      },
+      "status": "ok",
+      "master_count": 27,
+      "pending_count": 0,
+      "coverage": {
+        "report_template": 1,
+        "trial_balance": 2,
+        "analysis_program": 5,
+        "inspection": 2,
+        "audit": 4,
+        "confirmation": 4,
+        "voucher_test": 3,
+        "detail": 3,
+        "count": 1,
+        "measurement": 1,
+        "index_sheet": 1
+      },
+      "asset": "suites\\2020小企业_VIP_模板___小企业准则底稿1\\masters.json"
+    }
+  ],
+  "honesty_statement": "套件科目母版多数没有 XML 结构定义：列语义由 .exl 命名绑定推断，RelationSet 字段码与勾稽规则不可得，已逐母版登记在 unparsed。加密 .dat 包未解包，仅清点。"
+}

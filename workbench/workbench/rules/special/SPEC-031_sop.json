@@ -1,0 +1,175 @@
+{
+ "schema": "special-sop/1",
+ "type_id": "SPEC-031",
+ "display_name": "财务收支专项审计",
+ "regulatory_basis": [
+  "《中华人民共和国审计法》及其实施条例",
+  "《企业财务通则》（财政部令第41号）"
+ ],
+ "eight_links": [
+  {
+   "link": "E1 承接",
+   "steps": [
+    "承接评估",
+    "业务约定书（类型=SPEC-031，标的=期间财务收支）"
+   ],
+   "human": "约定书签署",
+   "ai": "无"
+  },
+  {
+   "link": "E2 计划",
+   "steps": [
+    "审计方案（SOP 模板生成）",
+    "重要性（收支总额为基准）"
+   ],
+   "human": "方案批准",
+   "ai": "风险评估建议（判断类）"
+  },
+  {
+   "link": "E3 取数",
+   "steps": [
+    "账套导入 load_auto",
+    "收支科目映射（收入/成本/费用族）"
+   ],
+   "human": "科目映射确认",
+   "ai": "无"
+  },
+  {
+   "link": "E4 底稿",
+   "steps": [
+    "wp-spec-031 三张复合底稿生成"
+   ],
+   "human": "收支汇总口径复核",
+   "ai": "无（金额全确定性）"
+  },
+  {
+   "link": "E5 复核",
+   "steps": [
+    "三级复核"
+   ],
+   "human": "三级复核签署",
+   "ai": "无"
+  },
+  {
+   "link": "E6 勾稽",
+   "steps": [
+    "SPEC-031 规则包（R-S31-01~02）"
+   ],
+   "human": "红项处置",
+   "ai": "归因建议（判断类）"
+  },
+  {
+   "link": "E7 评分",
+   "steps": [
+    "scorecard=null → 环关闭；问题严重度分级可选"
+   ],
+   "human": "无",
+   "ai": "无"
+  },
+  {
+   "link": "E8 报告/归档",
+   "steps": [
+    "rs-spec-031 报告草稿（数字全部 data_refs）",
+    "归档包"
+   ],
+   "human": "结论选择 + 报告签发",
+   "ai": "报告措辞建议（判断类，金额不得生成）"
+  }
+ ],
+ "workpapers": [
+  {
+   "code": "31-01",
+   "kind": "归集表",
+   "name": "收支汇总表",
+   "desc": "收入/成本/费用 × 科目分类；无单一合计科目，total_mode=parts（不做 DSL 总额勾稽）",
+   "spec": {
+    "categories": [
+     {
+      "code": "6001",
+      "name": "营业收入",
+      "side": "credit"
+     },
+     {
+      "code": "6401",
+      "name": "营业成本",
+      "side": "debit"
+     },
+     {
+      "code": "6601",
+      "name": "管理费用",
+      "side": "debit"
+     }
+    ],
+    "capitalized_code": "",
+    "total_code": "",
+    "total_mode": "parts",
+    "total_label": "收支合计",
+    "project_field": "XMCode",
+    "amount_field": "JF",
+    "project_fallback": "未分配"
+   }
+  },
+  {
+   "code": "31-02",
+   "kind": "抽查表",
+   "name": "支出凭证抽查表",
+   "desc": "费用类凭证按金额降序（大额必查）",
+   "spec": {
+    "source_codes": [
+     "6601"
+    ],
+    "top_n": 3,
+    "amount_field": "JF",
+    "coverage_base_code": "6601"
+   }
+  },
+  {
+   "code": "31-03",
+   "kind": "测算表",
+   "name": "支出率测算表",
+   "desc": "支出合计/收入合计（阈值 100%）",
+   "spec": {
+    "rows": [
+     {
+      "item": "收入合计",
+      "expr": "QMYE(\"6001\")"
+     },
+     {
+      "item": "成本合计",
+      "expr": "QMYE(\"6401\")"
+     },
+     {
+      "item": "费用合计",
+      "expr": "QMYE(\"6601\")"
+     }
+    ],
+    "ratio": {
+     "numerator": "QMYE(\"6401\")",
+     "denominator": "QMYE(\"6001\")",
+     "threshold": 1.0,
+     "label": "成本收入比"
+    },
+    "context_values": [
+     "QMYE(\"6601\")"
+    ]
+   }
+  }
+ ],
+ "gates": {
+  "G-SCHEMA": "SOP workpapers 全部生成且骨架节点齐全",
+  "G-EVID": "每条 severity≥一般 的事项至少 1 条证据挂接",
+  "G-CHK": "SPEC-031 规则包零红项",
+  "G-QC": "三态复核全部完成（复核人非空）",
+  "G-ISSUE": "报告问题清单与事项池一致"
+ },
+ "ai_boundary": "AI 仅限：风险评估建议、归因建议、报告措辞建议（判断类）；金额、比率、结论一律确定性计算/人工闭集选择，全部带 data_refs 回溯",
+ "human_points": [
+  "约定书签署",
+  "科目映射确认",
+  "收支汇总口径复核",
+  "三级复核",
+  "红项处置",
+  "结论选择",
+  "报告签发"
+ ]
+}

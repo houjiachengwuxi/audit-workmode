@@ -1,0 +1,5763 @@
+{
+ "schema": "workbench/notes_templates@1",
+ "generated_from": "[local-path-omitted]",
+ "stats": {
+  "templates": 8,
+  "notes": 550,
+  "notes_with_dsl": 356
+ },
+ "templates": [
+  {
+   "id": "2006企业会计准则报表",
+   "group": "2007中注协Excel模板",
+   "source": "2006企业会计准则报表.xml",
+   "from_template": "企业会计制度报表",
+   "report_files": [
+    {
+     "Name": "完成阶段工作底稿\\EE-1资产负债表试算平衡表.xls",
+     "ReplaceFolder": "EE试算平衡表",
+     "ReplaceName": "资产负债表试算平衡表",
+     "Type": "1"
+    },
+    {
+     "Name": "完成阶段工作底稿\\EE-2利润表试算平衡表.xls",
+     "ReplaceFolder": "EE试算平衡表",
+     "ReplaceName": "利润表试算平衡表",
+     "Type": "1"
+    }
+   ],
+   "sql_before": [
+    "update settings set SetValue='0' where SetID='FZByScript'",
+    "Update eXLWorkPaperGen Set AccountName='长期股权投资减值准备' where AccountName='长期投资减值准备'",
+    "Update WorkPaperGen Set AccountName='长期股权投资减值准备' where AccountName='长期投资减值准备'",
+    "Update eXLWorkPaperGen Set AccountName='递延所得税负债' where AccountName='递延税款'",
+    "Update WorkPaperGen Set AccountName='递延所得税负债' where AccountName='递延税款'",
+    "Update eXLWorkPaperGen Set AccountName='库存现金' where AccountName='现金'",
+    "Update WorkPaperGen Set AccountName='库存现金' where AccountName='现金'",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='52'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '4' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='51'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '5' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='71'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '63' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='65'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '43' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='66'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '44' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "update workpaperformat set formatdata='52' where col=2 and row=-1 and formattype=17 and formatdata is null and workpaperid in (select id from workpaper &#xD;&#xD;&#xA;where folder='负债类项目附注')"
+   ],
+   "notes": [
+    {
+     "keyID": "000",
+     "caption": "审计报告",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "@include &quot;完成阶段工作底稿\\EN-1标准审计报告.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "001",
+     "caption": "@附注头",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;附注头.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "150",
+     "caption": "@公司基本情况",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ公司基本情况.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500",
+     "caption": "(一)资产负债表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001",
+     "caption": "资产",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001008",
+     "caption": "货币资金",
+     "auditItem": "货币资金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、货币资金                                              {BBQMA(货币资金)}",
+     "FootNoteDef": "注：______账户因_____事项被冻结计______元，存在或有损失。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010",
+     "caption": "交易性金融资产",
+     "auditItem": "交易性金融资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、交易性金融资产                                        {BBQMA(交易性金融资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001012",
+     "caption": "应收票据",
+     "auditItem": "应收票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、应收票据                                              {BBQMA(应收票据)}",
+     "FootNoteDef": "(1)无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n(2)期末无贴现、质押的情况。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015",
+     "caption": "应收账款",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、应收账款                                              {BBQMA(应收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015001",
+     "caption": "期初数",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n应收账款中欠款金额前  名的欠款金额总计为   元，占应收账款账面余额的  %。\r\n其他说明",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001018",
+     "caption": "其他应收款",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": false,
+     "HeadNoteDef": "5、其他应收款                                            {BBQMA(其他应收款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001018001",
+     "caption": "期初数",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "账龄在1年以内的其他应收款，考虑其可收回性较大，故按  %的比例计提坏账准备。\r\n账龄在5年以上的其他应收款，考虑其回收情况可能不理想，故按100%的比例计提坏账准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001019",
+     "caption": "预付账款",
+     "auditItem": "预付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、预付账款                                              {BBQMA(预付账款)}",
+     "FootNoteDef": "(2) 无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n(3)预付账款中欠款金额前  名的欠款金额总计为        元，占预付账款账面余额的   %。\r\n(4)1年以上预付账款未结算的原因说明",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022",
+     "caption": "存货",
+     "auditItem": "存货",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、存货                                                  {BBQMA(存货)}",
+     "FootNoteDef": "说明：作为债务担保的金额_______元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022001",
+     "caption": "存货跌价准备",
+     "auditItem": "存货跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "存货跌价准备",
+     "FootNoteDef": "存货变现净值确定依据的说明\r\n存货可变现净值的确定系按单个存货项目在公平的市场交易中，交易双方自愿进行交易的市场价格扣除为进一步加工或销售需追加的成本后的净值确定。按单个存货项目的可变现净值低于其成本的差额提取存货跌价准备。本报告期内，按材料与库存商品因陈旧过时和销售价格低于成本等原因造成的存货成本与可变现净值的差额提取了存货跌价准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130",
+     "caption": "长期股权投资",
+     "auditItem": "长期股权投资",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "10、长期股权投资                                         {BBQMA(长期股权投资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130001",
+     "caption": "长期股权投资--股票投资",
+     "auditItem": "股票投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--股票投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130002",
+     "caption": "长期股权投资--其他股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--其他股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130003",
+     "caption": "权益法核算的其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "权益法核算的其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130005",
+     "caption": "股权投资差额",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "股权投资差额",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130007",
+     "caption": "成本法核算；其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "成本法核算；其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001236",
+     "caption": "固定资产",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、固定资产及累计折旧、减值准备\r\n固定资产净额                                         {BBQMA(固定资产)}\r\n固定资产原价",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001237",
+     "caption": "累计折旧",
+     "auditItem": "累计折旧",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "累计折旧                                             {BBQMA(累计折旧)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001239",
+     "caption": "固定资产减值准备",
+     "auditItem": "固定资产减值准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产减值准备                                     {BBQMA(固定资产减值准备)}",
+     "FootNoteDef": "固定资产减值准备计提原因说明：",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001241",
+     "caption": "在建工程",
+     "auditItem": "在建工程",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、在建工程                                             {BBQMA(在建工程)}",
+     "FootNoteDef": "增减变动情况\r\n工程项目\t期初数\t本年增加\t本年转入固定资产\t本期其他减少\t期末数",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001245",
+     "caption": "无形资产",
+     "auditItem": "无形资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "13、无形资产                                             {BBQMA(无形资产)}",
+     "FootNoteDef": "(2)无形资产增减变动情况\r\n种类\t取得方式\t初始金额\t期初数\t本期增加\t本期转出\t本期摊销\t期末数\t累计摊销额\t剩余摊销年限\r\n\r\n说明：\r\n1）年末价值人民币       元土地使用权被抵押用于向银行借款。\r\n2）年末无形资产仅土地使用权一项，因地价上升，故未计提无形资产减值准备。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005",
+     "caption": "负债",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500005508",
+     "caption": "短期借款",
+     "auditItem": "短期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "15、短期借款                                             {BBQMA(短期借款)}",
+     "FootNoteDef": "说明：期末余额中美元借款      元，按汇率折合人民币     元，其余均为人民币借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005509",
+     "caption": "应付票据",
+     "auditItem": "应付票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "16、应付票据                                             {BBQMA(应付票据)}",
+     "FootNoteDef": "说明：1、期末，×公司开给本公司尚未到期的商业承兑汇票计    元进行了贴现。\r\n2、无持有本公司5%（含5%）以上表决权股份的股东单位欠款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005510",
+     "caption": "应付账款",
+     "auditItem": "应付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "17、应付账款                                             {BBQMA(应付账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005511",
+     "caption": "预收账款",
+     "auditItem": "预收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "18、预收账款                                             {BBQMA(预收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005514",
+     "caption": "应付职工薪酬",
+     "auditItem": "应付职工薪酬",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "20、应付职工薪酬                                         {BBQMA(应付职工薪酬)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005516",
+     "caption": "应交税费",
+     "auditItem": "应交税费",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "21、应交税费                                             {BBQMA(应交税费)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005518",
+     "caption": "其他应付款",
+     "auditItem": "其他应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "23、其他应付款                                           {BBQMA(其他应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005520",
+     "caption": "一年内到期的非流动负债",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "25、一年内到期的非流动负债                               {BBQMA()}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005629",
+     "caption": "长期借款",
+     "auditItem": "长期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "26、长期借款                                             {BBQMA(长期借款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005631",
+     "caption": "长期应付款",
+     "auditItem": "长期应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "27、长期应付款                                           {BBQMA(长期应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007",
+     "caption": "权益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500007742",
+     "caption": "实收资本（或股本）",
+     "auditItem": "实收资本（或股本）",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "28、实收资本（或股本）                                            {BBQMA(实收资本（或股本）)}",
+     "FootNoteDef": "项目\t\t股东1\t\t股东2\t\t合计\r\n\t\t原币\t折合记账本位币\t\t原币\t折合记账本位币\t\t\t\r\n期初\t\t\t\t\t\t\t\t\t\r\n本期增加\t\t\t\t\t\t\t\t\t\r\n本期减少\t\t\t\t\t\t\t\t\t\r\n期末数\t\t\t\t\t\t\t\t\t\r\n上述实收资本业经×会计师事务所×验字×号《验资报告》审验在案。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007743",
+     "caption": "资本公积",
+     "auditItem": "资本公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "29、资本公积                                             {BBQMA(资本公积)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007744",
+     "caption": "盈余公积",
+     "auditItem": "盈余公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "30、盈余公积                                             {BBQMA(盈余公积)}",
+     "FootNoteDef": "盈余公积期初数变动的情况说明\r\n本公司由于会计政策变更，调整减少2004年度净利润      元，相应调减了2004年度计提的法定公积金      元，法定公益金     元，任意盈余公积金      元，企业发展基金     元，储备基金       元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007746",
+     "caption": "未分配利润",
+     "auditItem": "未分配利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "31、未分配利润                                           {BBQMA(未分配利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501",
+     "caption": "(二)利润表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008",
+     "caption": "损益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008806",
+     "caption": "营业收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、营业收入                                              {BBQMA(营业收入)}\r\n(1)营业收入的构成",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008806001",
+     "caption": "主营业务收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(2)主营业务收入",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008806002",
+     "caption": "其他业务收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(3)其他业务收入",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809",
+     "caption": "营业成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、营业成本                                              {BBQMA(营业成本)}\r\n(1)营业成本的构成",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809001",
+     "caption": "主营业务成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(2)主营业务成本",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809002",
+     "caption": "其他业务成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(3)其他业务成本",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008811",
+     "caption": "营业税金及附加",
+     "auditItem": "营业税金及附加",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、营业税金及附加                                       {BBQMA(营业税金及附加)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008814",
+     "caption": "销售费用",
+     "auditItem": "销售费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、销售费用                                              {BBQMA(销售费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008816",
+     "caption": "管理费用",
+     "auditItem": "管理费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、管理费用                                              {BBQMA(管理费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008817",
+     "caption": "财务费用",
+     "auditItem": "财务费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、财务费用                                              {BBQMA(财务费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008819",
+     "caption": "投资收益",
+     "auditItem": "投资收益",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、投资收益                                              {BBQMA(投资收益)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008821",
+     "caption": "营业外收入",
+     "auditItem": "营业外收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、营业外收入                                           {BBQMA(营业外收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008822",
+     "caption": "营业外支出",
+     "auditItem": "营业外支出",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、营业外支出                                           {BBQMA(营业外支出)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008825",
+     "caption": "以前年度损益调整",
+     "auditItem": "以前年度损益调整",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、以前年度损益调整                                     {BBQMA(以前年度损益调整)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "601",
+     "caption": "(三)现金流量表项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601001",
+     "caption": "收到的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1. 收到的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601002",
+     "caption": "支付的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2. 支付的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "900",
+     "caption": "@其他事项",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ其他事项.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001025",
+     "caption": "可供出售金融资产",
+     "auditItem": "可供出售金融资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、可供出售金融资产                                          {BBQMA(可供出售金融资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001347",
+     "caption": "长期待摊费用",
+     "auditItem": "长期待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、长期待摊费用                                         {BBQMA(长期待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001026",
+     "caption": "持有至到期投资",
+     "auditItem": "持有至到期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、持有至到期投资                                           {BBQMA(持有至到期投资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005502",
+     "caption": "交易性金融负债",
+     "auditItem": "交易性金融负债",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、交易性金融负债                                            {BBQMA(交易性金融负债)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008820",
+     "caption": "资产减值损失",
+     "auditItem": "资产减值损失",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、资产减值损失                                            {BBQMA(资产减值损失)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    }
+   ]
+  },
+  {
+   "id": "企业会计制度报表",
+   "group": "2007中注协Excel模板",
+   "source": "企业会计制度报表.xml",
+   "from_template": "2006企业会计准则报表",
+   "report_files": [
+    {
+     "Name": "完成阶段工作底稿\\EE-1资产负债表试算平衡表(企业会计制度).xls",
+     "ReplaceFolder": "EE试算平衡表",
+     "ReplaceName": "资产负债表试算平衡表",
+     "Type": "1"
+    },
+    {
+     "Name": "完成阶段工作底稿\\EE-2利润表试算平衡表(企业会计制度).xls",
+     "ReplaceFolder": "EE试算平衡表",
+     "ReplaceName": "利润表试算平衡表",
+     "Type": "1"
+    }
+   ],
+   "sql_before": [
+    "update settings set SetValue='0' where SetID='FZByScript'",
+    "Update eXLWorkPaperGen Set AccountName='长期投资减值准备' where AccountName='长期股权投资减值准备'",
+    "Update WorkPaperGen Set AccountName='长期投资减值准备' where AccountName='长期股权投资减值准备'",
+    "Update eXLWorkPaperGen Set AccountName='递延税款' where AccountName='递延税款贷项'",
+    "Update WorkPaperGen Set AccountName='递延税款' where AccountName='递延税款贷项'",
+    "Update eXLWorkPaperGen Set AccountName='现金' where AccountName='库存现金'",
+    "Update WorkPaperGen Set AccountName='现金' where AccountName='库存现金'",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='52'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '4' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='51'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '5' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='71'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '63' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='65'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '43' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='66'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '44' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "update workpaperformat set formatdata='52' where col=2 and row=-1 and formattype=17 and formatdata is null and workpaperid in (select id from workpaper &#xD;&#xD;&#xA;where folder='负债类项目附注')"
+   ],
+   "notes": [
+    {
+     "keyID": "000",
+     "caption": "审计报告",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "@include &quot;完成阶段工作底稿\\EN-1标准审计报告.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "150",
+     "caption": "@公司基本情况",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ公司基本情况.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500",
+     "caption": "(一)资产负债表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001",
+     "caption": "资产",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001008",
+     "caption": "货币资金",
+     "auditItem": "货币资金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、货币资金                                              {BBQMA(货币资金)}",
+     "FootNoteDef": "注：______账户因_____事项被冻结计______元，存在或有损失。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010",
+     "caption": "短期投资及短期投资跌价准备",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、短期投资及短期投资跌价准备                            {BBQMA(短期投资)-BBQMA(短期投资跌价准备)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010001",
+     "caption": "短期投资--股票投资情况",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资--股票投资情况",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001010002",
+     "caption": "短期投资--基金投资",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资--基金投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001010003",
+     "caption": "短期投资跌价准备",
+     "auditItem": "短期投资跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资跌价准备",
+     "FootNoteDef": "计提短期投资跌价准备所选用的期末市价来源于证券交易所2004年12月31日的收盘价。\r\n\r\n本公司短期投资不存在重大变现限制。\r\n\r\n其他说明：",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001012",
+     "caption": "应收票据",
+     "auditItem": "应收票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、应收票据                                              {BBQMA(应收票据)}",
+     "FootNoteDef": "(1)无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n(2)期末无贴现、质押的情况。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015",
+     "caption": "应收账款",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、应收账款                                              {BBQMA(应收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015001",
+     "caption": "期初数",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n应收账款中欠款金额前  名的欠款金额总计为   元，占应收账款账面余额的  %。\r\n\r\n其他说明",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001018",
+     "caption": "其他应收款",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": false,
+     "HeadNoteDef": "5、其他应收款                                            {BBQMA(其他应收款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001018001",
+     "caption": "期初数",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "账龄在1年以内的其他应收款，考虑其可收回性较大，故按  %的比例计提坏账准备。\r\n\r\n账龄在5年以上的其他应收款，考虑其回收情况可能不理想，故按100%的比例计提坏账准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001019",
+     "caption": "预付账款",
+     "auditItem": "预付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、预付账款                                              {BBQMA(预付账款)}",
+     "FootNoteDef": "(2) 无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n(3)预付账款中欠款金额前  名的欠款金额总计为        元，占预付账款账面余额的   %。\r\n\r\n(4)1年以上预付账款未结算的原因说明",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001021",
+     "caption": "应收补贴款",
+     "auditItem": "应收补贴款",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "7、应收补贴款",
+     "FootNoteDef": "{BBRQ()}余额为人民币{BBQMA(&quot;应收补贴款&quot;)}元，均为应收出口退税款，其中有________元应收出口退税权被抵押用于向银行借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022",
+     "caption": "存货",
+     "auditItem": "存货",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、存货                                                  {BBQMA(存货)}",
+     "FootNoteDef": "说明：作为债务担保的金额_______元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022001",
+     "caption": "存货跌价准备",
+     "auditItem": "存货跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "存货跌价准备",
+     "FootNoteDef": "存货变现净值确定依据的说明\r\n存货可变现净值的确定系按单个存货项目在公平的市场交易中，交易双方自愿进行交易的市场价格扣除为进一步加工或销售需追加的成本后的净值确定。按单个存货项目的可变现净值低于其成本的差额提取存货跌价准备。本报告期内，按材料与库存商品因陈旧过时和销售价格低于成本等原因造成的存货成本与可变现净值的差额提取了存货跌价准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001024",
+     "caption": "待摊费用",
+     "auditItem": "待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、待摊费用                                              {BBQMA(待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130",
+     "caption": "长期投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、长期投资                                             {BBQMA(长期投资)}",
+     "FootNoteDef": "1）长期股权投资\r\n\r\n其中：股票投资\r\n\r\n      其它股权投资\r\n2）长期债权投资\r\n①债券投资\r\n其中：面值\r\n\r\n      溢折价\r\n\r\n应计利息\r\n②其它债权投资",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130001",
+     "caption": "长期股权投资--股票投资",
+     "auditItem": "股票投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--股票投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130002",
+     "caption": "长期股权投资--其他股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--其他股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130003",
+     "caption": "权益法核算的其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "权益法核算的其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130005",
+     "caption": "股权投资差额",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "股权投资差额",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130007",
+     "caption": "成本法核算；其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "成本法核算；其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130008",
+     "caption": "长期债券投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期债券投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001236",
+     "caption": "固定资产原价",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、固定资产及累计折旧、减值准备\r\n\r\n固定资产原价                                         {BBQMA(固定资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001237",
+     "caption": "累计折旧",
+     "auditItem": "累计折旧",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "累计折旧                                             {BBQMA(累计折旧)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001238",
+     "caption": "固定资产净值",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产净值                                         {BBQMA(固定资产净值)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001239",
+     "caption": "固定资产减值准备",
+     "auditItem": "固定资产减值准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产减值准备                                     {BBQMA(固定资产减值准备)}",
+     "FootNoteDef": "固定资产减值准备计提原因说明：",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001240",
+     "caption": "固定资产净额",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产净额                                         {BBQMA(固定资产净额)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001241",
+     "caption": "在建工程",
+     "auditItem": "在建工程",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、在建工程                                             {BBQMA(在建工程)}",
+     "FootNoteDef": "增减变动情况\r\n工程项目\t期初数\t本年增加\t本年转入固定资产\t本期其他减少\t期末数",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001245",
+     "caption": "无形资产",
+     "auditItem": "无形资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "13、无形资产                                             {BBQMA(无形资产)}",
+     "FootNoteDef": "(2)无形资产增减变动情况\r\n种类\t取得方式\t初始金额\t期初数\t本期增加\t本期转出\t本期摊销\t期末数\t累计摊销额\t剩余摊销年限\r\n\r\n说明：\r\n\r\n1）年末价值人民币       元土地使用权被抵押用于向银行借款。\r\n\r\n2）年末无形资产仅土地使用权一项，因地价上升，故未计提无形资产减值准备。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001347",
+     "caption": "长期待摊费用",
+     "auditItem": "长期待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、长期待摊费用                                         {BBQMA(长期待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005",
+     "caption": "负债",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500005508",
+     "caption": "短期借款",
+     "auditItem": "短期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "15、短期借款                                             {BBQMA(短期借款)}",
+     "FootNoteDef": "说明：期末余额中美元借款      元，按汇率折合人民币     元，其余均为人民币借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005509",
+     "caption": "应付票据",
+     "auditItem": "应付票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "16、应付票据                                             {BBQMA(应付票据)}",
+     "FootNoteDef": "说明：1、期末，×公司开给本公司尚未到期的商业承兑汇票计    元进行了贴现。\r\n\r\n2、无持有本公司5%（含5%）以上表决权股份的股东单位欠款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005510",
+     "caption": "应付账款",
+     "auditItem": "应付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "17、应付账款                                             {BBQMA(应付账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005511",
+     "caption": "预收账款",
+     "auditItem": "预收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "18、预收账款                                             {BBQMA(预收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005513",
+     "caption": "应付工资",
+     "auditItem": "应付工资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "19、应付工资                                             {BBQMA(应付工资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005514",
+     "caption": "应付福利费",
+     "auditItem": "应付福利费",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "20、应付福利费                                           {BBQMA(应付福利费)}",
+     "FootNoteDef": "说明：期初数系由于会计政策变更，由职工奖励及福利基金经追溯调整后转入数。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005516",
+     "caption": "应交税金",
+     "auditItem": "应交税金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "21、应交税金                                             {BBQMA(应交税金)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005517",
+     "caption": "其他应交款",
+     "auditItem": "其他应交款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "22、其他应交款                                           {BBQMA(其他应交款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005518",
+     "caption": "其他应付款",
+     "auditItem": "其他应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "23、其他应付款                                           {BBQMA(其他应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005519",
+     "caption": "预提费用",
+     "auditItem": "预提费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "24、预提费用                                             {BBQMA(预提费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005520",
+     "caption": "一年内到期的长期负债",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "25、一年内到期的长期负债                                 {BBQMA()}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005629",
+     "caption": "长期借款",
+     "auditItem": "长期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "26、长期借款                                             {BBQMA(长期借款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005631",
+     "caption": "长期应付款",
+     "auditItem": "长期应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "27、长期应付款                                           {BBQMA(长期应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007",
+     "caption": "权益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500007742",
+     "caption": "实收资本（股本）",
+     "auditItem": "股本;实收资本（或股本）",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "28、实收资本（股本）                                     {BBQMA(股本;实收资本)}",
+     "FootNoteDef": "项目\t\t股东1\t\t股东2\t\t合计\r\n\t\t原币\t折合记账本位币\t\t原币\t折合记账本位币\t\t\t\r\n期初\t\t\t\t\t\t\t\t\t\r\n本期增加\t\t\t\t\t\t\t\t\t\r\n本期减少\t\t\t\t\t\t\t\t\t\r\n期末数\t\t\t\t\t\t\t\t\t\r\n上述实收资本业经×会计师事务所×验字×号《验资报告》审验在案。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007743",
+     "caption": "资本公积",
+     "auditItem": "资本公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "29、资本公积                                             {BBQMA(资本公积)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007744",
+     "caption": "盈余公积",
+     "auditItem": "盈余公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "30、盈余公积                                             {BBQMA(盈余公积)}",
+     "FootNoteDef": "盈余公积期初数变动的情况说明\r\n本公司由于会计政策变更，调整减少2004年度净利润      元，相应调减了2004年度计提的法定公积金      元，法定公益金     元，任意盈余公积金      元，企业发展基金     元，储备基金       元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007746",
+     "caption": "未分配利润",
+     "auditItem": "未分配利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "31、未分配利润                                           {BBQMA(未分配利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501",
+     "caption": "(二)利润表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008",
+     "caption": "损益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008806",
+     "caption": "主营业务收入",
+     "auditItem": "主营业务收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、主营业务收入                                          {BBQMA(产品销售收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809",
+     "caption": "主营业务成本",
+     "auditItem": "主营业务成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、主营业务成本                                          {BBQMA(产品销售成本)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008811",
+     "caption": "主营业务税金及附加",
+     "auditItem": "主营业务税金及附加",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、主营业务税金及附加                                    {BBQMA(产品销售税金及附加)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008813",
+     "caption": "其他业务利润",
+     "auditItem": "其他业务利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、其他业务利润                                          {BBQMA(其他业务利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008814",
+     "caption": "营业费用",
+     "auditItem": "营业费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、营业费用                                              {BBQMA(营业费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008816",
+     "caption": "管理费用",
+     "auditItem": "管理费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、管理费用                                              {BBQMA(管理费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008817",
+     "caption": "财务费用",
+     "auditItem": "财务费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、财务费用                                              {BBQMA(财务费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008819",
+     "caption": "投资收益",
+     "auditItem": "投资收益",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、投资收益                                              {BBQMA(投资收益)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008820",
+     "caption": "补贴收入",
+     "auditItem": "补贴收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、补贴收入                                              {BBQMA(补贴收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008821",
+     "caption": "营业外收入",
+     "auditItem": "营业外收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、营业外收入                                           {BBQMA(营业外收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008822",
+     "caption": "营业外支出",
+     "auditItem": "营业外支出",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、营业外支出                                           {BBQMA(营业外支出)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008825",
+     "caption": "以前年度损益调整",
+     "auditItem": "以前年度损益调整",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、以前年度损益调整                                     {BBQMA(以前年度损益调整)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "601",
+     "caption": "(三)现金流量表项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601001",
+     "caption": "收到的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1. 收到的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601002",
+     "caption": "支付的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2. 支付的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "900",
+     "caption": "@其他事项",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ其他事项.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "001",
+     "caption": "@附注头",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;附注头.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    }
+   ]
+  },
+  {
+   "id": "2006企业会计准则报表",
+   "group": "2007中注协指南模板",
+   "source": "2006企业会计准则报表.xml",
+   "from_template": "企业会计制度报表",
+   "report_files": [
+    {
+     "Name": "完成阶段工作底稿\\EE-1资产负债表试算平衡表.exl",
+     "ReplaceFolder": "EE试算平衡表",
+     "ReplaceName": "资产负债表试算平衡表",
+     "Type": "3"
+    },
+    {
+     "Name": "完成阶段工作底稿\\EE-2利润表试算平衡表.exl",
+     "ReplaceFolder": "EE试算平衡表",
+     "ReplaceName": "利润表试算平衡表",
+     "Type": "3"
+    }
+   ],
+   "sql_before": [
+    "update settings set SetValue='0' where SetID='FZByScript'",
+    "Update eXLWorkPaperGen Set AccountName='长期股权投资减值准备' where AccountName='长期投资减值准备'",
+    "Update WorkPaperGen Set AccountName='长期股权投资减值准备' where AccountName='长期投资减值准备'",
+    "Update eXLWorkPaperGen Set AccountName='递延所得税负债' where AccountName='递延税款'",
+    "Update WorkPaperGen Set AccountName='递延所得税负债' where AccountName='递延税款'",
+    "Update eXLWorkPaperGen Set AccountName='库存现金' where AccountName='现金'",
+    "Update WorkPaperGen Set AccountName='库存现金' where AccountName='现金'",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='52'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '4' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='51'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '5' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='71'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '63' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='65'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '43' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='66'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '44' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "update workpaperformat set formatdata='52' where col=2 and row=-1 and formattype=17 and formatdata is null and workpaperid in (select id from workpaper &#xD;&#xD;&#xA;where folder='负债类项目附注')"
+   ],
+   "notes": [
+    {
+     "keyID": "000",
+     "caption": "审计报告",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "@include &quot;完成阶段工作底稿\\EN-1标准审计报告.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "001",
+     "caption": "@附注头",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;附注头.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "150",
+     "caption": "@公司基本情况",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ公司基本情况.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500",
+     "caption": "(一)资产负债表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001",
+     "caption": "资产",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001008",
+     "caption": "货币资金",
+     "auditItem": "货币资金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、货币资金                                              {BBQMA(货币资金)}",
+     "FootNoteDef": "注：______账户因_____事项被冻结计______元，存在或有损失。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010",
+     "caption": "交易性金融资产",
+     "auditItem": "交易性金融资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、交易性金融资产                                        {BBQMA(交易性金融资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001012",
+     "caption": "应收票据",
+     "auditItem": "应收票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、应收票据                                              {BBQMA(应收票据)}",
+     "FootNoteDef": "(1)无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n(2)期末无贴现、质押的情况。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015",
+     "caption": "应收账款",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、应收账款                                              {BBQMA(应收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015001",
+     "caption": "期初数",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n应收账款中欠款金额前  名的欠款金额总计为   元，占应收账款账面余额的  %。\r\n其他说明",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001018",
+     "caption": "其他应收款",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": false,
+     "HeadNoteDef": "5、其他应收款                                            {BBQMA(其他应收款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001018001",
+     "caption": "期初数",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "账龄在1年以内的其他应收款，考虑其可收回性较大，故按  %的比例计提坏账准备。\r\n账龄在5年以上的其他应收款，考虑其回收情况可能不理想，故按100%的比例计提坏账准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001019",
+     "caption": "预付账款",
+     "auditItem": "预付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、预付账款                                              {BBQMA(预付账款)}",
+     "FootNoteDef": "(2) 无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n(3)预付账款中欠款金额前  名的欠款金额总计为        元，占预付账款账面余额的   %。\r\n(4)1年以上预付账款未结算的原因说明",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022",
+     "caption": "存货",
+     "auditItem": "存货",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、存货                                                  {BBQMA(存货)}",
+     "FootNoteDef": "说明：作为债务担保的金额_______元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022001",
+     "caption": "存货跌价准备",
+     "auditItem": "存货跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "存货跌价准备",
+     "FootNoteDef": "存货变现净值确定依据的说明\r\n存货可变现净值的确定系按单个存货项目在公平的市场交易中，交易双方自愿进行交易的市场价格扣除为进一步加工或销售需追加的成本后的净值确定。按单个存货项目的可变现净值低于其成本的差额提取存货跌价准备。本报告期内，按材料与库存商品因陈旧过时和销售价格低于成本等原因造成的存货成本与可变现净值的差额提取了存货跌价准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130",
+     "caption": "长期股权投资",
+     "auditItem": "长期股权投资",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "10、长期股权投资                                         {BBQMA(长期股权投资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130001",
+     "caption": "长期股权投资--股票投资",
+     "auditItem": "股票投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--股票投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130002",
+     "caption": "长期股权投资--其他股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--其他股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130003",
+     "caption": "权益法核算的其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "权益法核算的其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130005",
+     "caption": "股权投资差额",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "股权投资差额",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130007",
+     "caption": "成本法核算；其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "成本法核算；其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001236",
+     "caption": "固定资产",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、固定资产及累计折旧、减值准备\r\n固定资产净额                                         {BBQMA(固定资产)}\r\n固定资产原价",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001237",
+     "caption": "累计折旧",
+     "auditItem": "累计折旧",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "累计折旧                                             {BBQMA(累计折旧)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001239",
+     "caption": "固定资产减值准备",
+     "auditItem": "固定资产减值准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产减值准备                                     {BBQMA(固定资产减值准备)}",
+     "FootNoteDef": "固定资产减值准备计提原因说明：",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001241",
+     "caption": "在建工程",
+     "auditItem": "在建工程",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、在建工程                                             {BBQMA(在建工程)}",
+     "FootNoteDef": "增减变动情况\r\n工程项目\t期初数\t本年增加\t本年转入固定资产\t本期其他减少\t期末数",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001245",
+     "caption": "无形资产",
+     "auditItem": "无形资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "13、无形资产                                             {BBQMA(无形资产)}",
+     "FootNoteDef": "(2)无形资产增减变动情况\r\n种类\t取得方式\t初始金额\t期初数\t本期增加\t本期转出\t本期摊销\t期末数\t累计摊销额\t剩余摊销年限\r\n\r\n说明：\r\n1）年末价值人民币       元土地使用权被抵押用于向银行借款。\r\n2）年末无形资产仅土地使用权一项，因地价上升，故未计提无形资产减值准备。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005",
+     "caption": "负债",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500005508",
+     "caption": "短期借款",
+     "auditItem": "短期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "15、短期借款                                             {BBQMA(短期借款)}",
+     "FootNoteDef": "说明：期末余额中美元借款      元，按汇率折合人民币     元，其余均为人民币借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005509",
+     "caption": "应付票据",
+     "auditItem": "应付票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "16、应付票据                                             {BBQMA(应付票据)}",
+     "FootNoteDef": "说明：1、期末，×公司开给本公司尚未到期的商业承兑汇票计    元进行了贴现。\r\n2、无持有本公司5%（含5%）以上表决权股份的股东单位欠款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005510",
+     "caption": "应付账款",
+     "auditItem": "应付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "17、应付账款                                             {BBQMA(应付账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005511",
+     "caption": "预收账款",
+     "auditItem": "预收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "18、预收账款                                             {BBQMA(预收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005514",
+     "caption": "应付职工薪酬",
+     "auditItem": "应付职工薪酬",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "20、应付职工薪酬                                         {BBQMA(应付职工薪酬)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005516",
+     "caption": "应交税费",
+     "auditItem": "应交税费",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "21、应交税费                                             {BBQMA(应交税费)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005518",
+     "caption": "其他应付款",
+     "auditItem": "其他应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "23、其他应付款                                           {BBQMA(其他应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005520",
+     "caption": "一年内到期的非流动负债",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "25、一年内到期的非流动负债                               {BBQMA()}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005629",
+     "caption": "长期借款",
+     "auditItem": "长期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "26、长期借款                                             {BBQMA(长期借款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005631",
+     "caption": "长期应付款",
+     "auditItem": "长期应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "27、长期应付款                                           {BBQMA(长期应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007",
+     "caption": "权益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500007742",
+     "caption": "实收资本（或股本）",
+     "auditItem": "实收资本（或股本）",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "28、实收资本（或股本）                                            {BBQMA(实收资本（或股本）)}",
+     "FootNoteDef": "项目\t\t股东1\t\t股东2\t\t合计\r\n\t\t原币\t折合记账本位币\t\t原币\t折合记账本位币\t\t\t\r\n期初\t\t\t\t\t\t\t\t\t\r\n本期增加\t\t\t\t\t\t\t\t\t\r\n本期减少\t\t\t\t\t\t\t\t\t\r\n期末数\t\t\t\t\t\t\t\t\t\r\n上述实收资本业经×会计师事务所×验字×号《验资报告》审验在案。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007743",
+     "caption": "资本公积",
+     "auditItem": "资本公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "29、资本公积                                             {BBQMA(资本公积)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007744",
+     "caption": "盈余公积",
+     "auditItem": "盈余公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "30、盈余公积                                             {BBQMA(盈余公积)}",
+     "FootNoteDef": "盈余公积期初数变动的情况说明\r\n本公司由于会计政策变更，调整减少2004年度净利润      元，相应调减了2004年度计提的法定公积金      元，法定公益金     元，任意盈余公积金      元，企业发展基金     元，储备基金       元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007746",
+     "caption": "未分配利润",
+     "auditItem": "未分配利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "31、未分配利润                                           {BBQMA(未分配利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501",
+     "caption": "(二)利润表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008",
+     "caption": "损益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008806",
+     "caption": "营业收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、营业收入                                              {BBQMA(营业收入)}\r\n(1)营业收入的构成",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008806001",
+     "caption": "主营业务收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(2)主营业务收入",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008806002",
+     "caption": "其他业务收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(3)其他业务收入",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809",
+     "caption": "营业成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、营业成本                                              {BBQMA(营业成本)}\r\n(1)营业成本的构成",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809001",
+     "caption": "主营业务成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(2)主营业务成本",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809002",
+     "caption": "其他业务成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(3)其他业务成本",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008811",
+     "caption": "营业税金及附加",
+     "auditItem": "营业税金及附加",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、营业税金及附加                                       {BBQMA(营业税金及附加)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008814",
+     "caption": "销售费用",
+     "auditItem": "销售费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、销售费用                                              {BBQMA(销售费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008816",
+     "caption": "管理费用",
+     "auditItem": "管理费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、管理费用                                              {BBQMA(管理费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008817",
+     "caption": "财务费用",
+     "auditItem": "财务费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、财务费用                                              {BBQMA(财务费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008819",
+     "caption": "投资收益",
+     "auditItem": "投资收益",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、投资收益                                              {BBQMA(投资收益)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008821",
+     "caption": "营业外收入",
+     "auditItem": "营业外收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、营业外收入                                           {BBQMA(营业外收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008822",
+     "caption": "营业外支出",
+     "auditItem": "营业外支出",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、营业外支出                                           {BBQMA(营业外支出)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008825",
+     "caption": "以前年度损益调整",
+     "auditItem": "以前年度损益调整",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、以前年度损益调整                                     {BBQMA(以前年度损益调整)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "601",
+     "caption": "(三)现金流量表项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601001",
+     "caption": "收到的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1. 收到的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601002",
+     "caption": "支付的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2. 支付的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "900",
+     "caption": "@其他事项",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ其他事项.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001025",
+     "caption": "可供出售金融资产",
+     "auditItem": "可供出售金融资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、可供出售金融资产                                          {BBQMA(可供出售金融资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001347",
+     "caption": "长期待摊费用",
+     "auditItem": "长期待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、长期待摊费用                                         {BBQMA(长期待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001026",
+     "caption": "持有至到期投资",
+     "auditItem": "持有至到期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、持有至到期投资                                           {BBQMA(持有至到期投资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005502",
+     "caption": "交易性金融负债",
+     "auditItem": "交易性金融负债",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、交易性金融负债                                            {BBQMA(交易性金融负债)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008820",
+     "caption": "资产减值损失",
+     "auditItem": "资产减值损失",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、资产减值损失                                            {BBQMA(资产减值损失)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    }
+   ]
+  },
+  {
+   "id": "企业会计制度报表",
+   "group": "2007中注协指南模板",
+   "source": "企业会计制度报表.xml",
+   "from_template": "2006企业会计准则报表",
+   "report_files": [
+    {
+     "Name": "完成阶段工作底稿\\EE-1资产负债表试算平衡表(企业会计制度).exl",
+     "ReplaceFolder": "EE试算平衡表",
+     "ReplaceName": "资产负债表试算平衡表",
+     "Type": "3"
+    },
+    {
+     "Name": "完成阶段工作底稿\\EE-2利润表试算平衡表(企业会计制度).exl",
+     "ReplaceFolder": "EE试算平衡表",
+     "ReplaceName": "利润表试算平衡表",
+     "Type": "3"
+    }
+   ],
+   "sql_before": [
+    "update settings set SetValue='0' where SetID='FZByScript'",
+    "Update eXLWorkPaperGen Set AccountName='长期投资减值准备' where AccountName='长期股权投资减值准备'",
+    "Update WorkPaperGen Set AccountName='长期投资减值准备' where AccountName='长期股权投资减值准备'",
+    "Update eXLWorkPaperGen Set AccountName='递延税款' where AccountName='递延税款贷项'",
+    "Update WorkPaperGen Set AccountName='递延税款' where AccountName='递延税款贷项'",
+    "Update eXLWorkPaperGen Set AccountName='现金' where AccountName='库存现金'",
+    "Update WorkPaperGen Set AccountName='现金' where AccountName='库存现金'",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='52'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '4' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='51'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '5' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='71'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '63' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='65'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '43' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "Update WorkPaperFormat Inner Join Workpaper on Workpaper.ID=WorkPaperFormat.WorkPaperID Set WorkPaperFormat.FormatData ='66'  Where FormatType &#xD;&#xD;&#xA;= 17 And formatdata = '44' and Workpaper.ExternalRef&lt;&gt;'' and row=-1",
+    "update workpaperformat set formatdata='52' where col=2 and row=-1 and formattype=17 and formatdata is null and workpaperid in (select id from workpaper &#xD;&#xD;&#xA;where folder='负债类项目附注')"
+   ],
+   "notes": [
+    {
+     "keyID": "000",
+     "caption": "审计报告",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "@include &quot;完成阶段工作底稿\\EN-1标准审计报告.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "150",
+     "caption": "@公司基本情况",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ公司基本情况.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500",
+     "caption": "(一)资产负债表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001",
+     "caption": "资产",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001008",
+     "caption": "货币资金",
+     "auditItem": "货币资金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、货币资金                                              {BBQMA(货币资金)}",
+     "FootNoteDef": "注：______账户因_____事项被冻结计______元，存在或有损失。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010",
+     "caption": "短期投资及短期投资跌价准备",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、短期投资及短期投资跌价准备                            {BBQMA(短期投资)-BBQMA(短期投资跌价准备)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010001",
+     "caption": "短期投资--股票投资情况",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资--股票投资情况",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001010002",
+     "caption": "短期投资--基金投资",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资--基金投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001010003",
+     "caption": "短期投资跌价准备",
+     "auditItem": "短期投资跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资跌价准备",
+     "FootNoteDef": "计提短期投资跌价准备所选用的期末市价来源于证券交易所2004年12月31日的收盘价。\r\n\r\n本公司短期投资不存在重大变现限制。\r\n\r\n其他说明：",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001012",
+     "caption": "应收票据",
+     "auditItem": "应收票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、应收票据                                              {BBQMA(应收票据)}",
+     "FootNoteDef": "(1)无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n(2)期末无贴现、质押的情况。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015",
+     "caption": "应收账款",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、应收账款                                              {BBQMA(应收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015001",
+     "caption": "期初数",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n应收账款中欠款金额前  名的欠款金额总计为   元，占应收账款账面余额的  %。\r\n\r\n其他说明",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001018",
+     "caption": "其他应收款",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": false,
+     "HeadNoteDef": "5、其他应收款                                            {BBQMA(其他应收款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001018001",
+     "caption": "期初数",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "账龄在1年以内的其他应收款，考虑其可收回性较大，故按  %的比例计提坏账准备。\r\n\r\n账龄在5年以上的其他应收款，考虑其回收情况可能不理想，故按100%的比例计提坏账准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001019",
+     "caption": "预付账款",
+     "auditItem": "预付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、预付账款                                              {BBQMA(预付账款)}",
+     "FootNoteDef": "(2) 无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n(3)预付账款中欠款金额前  名的欠款金额总计为        元，占预付账款账面余额的   %。\r\n\r\n(4)1年以上预付账款未结算的原因说明",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001021",
+     "caption": "应收补贴款",
+     "auditItem": "应收补贴款",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "7、应收补贴款",
+     "FootNoteDef": "{BBRQ()}余额为人民币{BBQMA(&quot;应收补贴款&quot;)}元，均为应收出口退税款，其中有________元应收出口退税权被抵押用于向银行借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022",
+     "caption": "存货",
+     "auditItem": "存货",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、存货                                                  {BBQMA(存货)}",
+     "FootNoteDef": "说明：作为债务担保的金额_______元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022001",
+     "caption": "存货跌价准备",
+     "auditItem": "存货跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "存货跌价准备",
+     "FootNoteDef": "存货变现净值确定依据的说明\r\n存货可变现净值的确定系按单个存货项目在公平的市场交易中，交易双方自愿进行交易的市场价格扣除为进一步加工或销售需追加的成本后的净值确定。按单个存货项目的可变现净值低于其成本的差额提取存货跌价准备。本报告期内，按材料与库存商品因陈旧过时和销售价格低于成本等原因造成的存货成本与可变现净值的差额提取了存货跌价准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001024",
+     "caption": "待摊费用",
+     "auditItem": "待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、待摊费用                                              {BBQMA(待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130",
+     "caption": "长期投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、长期投资                                             {BBQMA(长期投资)}",
+     "FootNoteDef": "1）长期股权投资\r\n\r\n其中：股票投资\r\n\r\n      其它股权投资\r\n2）长期债权投资\r\n①债券投资\r\n其中：面值\r\n\r\n      溢折价\r\n\r\n应计利息\r\n②其它债权投资",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130001",
+     "caption": "长期股权投资--股票投资",
+     "auditItem": "股票投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--股票投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130002",
+     "caption": "长期股权投资--其他股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--其他股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130003",
+     "caption": "权益法核算的其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "权益法核算的其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130005",
+     "caption": "股权投资差额",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "股权投资差额",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130007",
+     "caption": "成本法核算；其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "成本法核算；其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130008",
+     "caption": "长期债券投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期债券投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001236",
+     "caption": "固定资产原价",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、固定资产及累计折旧、减值准备\r\n\r\n固定资产原价                                         {BBQMA(固定资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001237",
+     "caption": "累计折旧",
+     "auditItem": "累计折旧",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "累计折旧                                             {BBQMA(累计折旧)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001238",
+     "caption": "固定资产净值",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产净值                                         {BBQMA(固定资产净值)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001239",
+     "caption": "固定资产减值准备",
+     "auditItem": "固定资产减值准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产减值准备                                     {BBQMA(固定资产减值准备)}",
+     "FootNoteDef": "固定资产减值准备计提原因说明：",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001240",
+     "caption": "固定资产净额",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产净额                                         {BBQMA(固定资产净额)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001241",
+     "caption": "在建工程",
+     "auditItem": "在建工程",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、在建工程                                             {BBQMA(在建工程)}",
+     "FootNoteDef": "增减变动情况\r\n工程项目\t期初数\t本年增加\t本年转入固定资产\t本期其他减少\t期末数",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001245",
+     "caption": "无形资产",
+     "auditItem": "无形资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "13、无形资产                                             {BBQMA(无形资产)}",
+     "FootNoteDef": "(2)无形资产增减变动情况\r\n种类\t取得方式\t初始金额\t期初数\t本期增加\t本期转出\t本期摊销\t期末数\t累计摊销额\t剩余摊销年限\r\n\r\n说明：\r\n\r\n1）年末价值人民币       元土地使用权被抵押用于向银行借款。\r\n\r\n2）年末无形资产仅土地使用权一项，因地价上升，故未计提无形资产减值准备。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001347",
+     "caption": "长期待摊费用",
+     "auditItem": "长期待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、长期待摊费用                                         {BBQMA(长期待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005",
+     "caption": "负债",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500005508",
+     "caption": "短期借款",
+     "auditItem": "短期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "15、短期借款                                             {BBQMA(短期借款)}",
+     "FootNoteDef": "说明：期末余额中美元借款      元，按汇率折合人民币     元，其余均为人民币借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005509",
+     "caption": "应付票据",
+     "auditItem": "应付票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "16、应付票据                                             {BBQMA(应付票据)}",
+     "FootNoteDef": "说明：1、期末，×公司开给本公司尚未到期的商业承兑汇票计    元进行了贴现。\r\n\r\n2、无持有本公司5%（含5%）以上表决权股份的股东单位欠款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005510",
+     "caption": "应付账款",
+     "auditItem": "应付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "17、应付账款                                             {BBQMA(应付账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005511",
+     "caption": "预收账款",
+     "auditItem": "预收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "18、预收账款                                             {BBQMA(预收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005513",
+     "caption": "应付工资",
+     "auditItem": "应付工资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "19、应付工资                                             {BBQMA(应付工资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005514",
+     "caption": "应付福利费",
+     "auditItem": "应付福利费",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "20、应付福利费                                           {BBQMA(应付福利费)}",
+     "FootNoteDef": "说明：期初数系由于会计政策变更，由职工奖励及福利基金经追溯调整后转入数。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005516",
+     "caption": "应交税金",
+     "auditItem": "应交税金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "21、应交税金                                             {BBQMA(应交税金)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005517",
+     "caption": "其他应交款",
+     "auditItem": "其他应交款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "22、其他应交款                                           {BBQMA(其他应交款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005518",
+     "caption": "其他应付款",
+     "auditItem": "其他应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "23、其他应付款                                           {BBQMA(其他应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005519",
+     "caption": "预提费用",
+     "auditItem": "预提费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "24、预提费用                                             {BBQMA(预提费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005520",
+     "caption": "一年内到期的长期负债",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "25、一年内到期的长期负债                                 {BBQMA()}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005629",
+     "caption": "长期借款",
+     "auditItem": "长期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "26、长期借款                                             {BBQMA(长期借款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005631",
+     "caption": "长期应付款",
+     "auditItem": "长期应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "27、长期应付款                                           {BBQMA(长期应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007",
+     "caption": "权益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500007742",
+     "caption": "实收资本（股本）",
+     "auditItem": "股本;实收资本（或股本）",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "28、实收资本（股本）                                     {BBQMA(股本;实收资本)}",
+     "FootNoteDef": "项目\t\t股东1\t\t股东2\t\t合计\r\n\t\t原币\t折合记账本位币\t\t原币\t折合记账本位币\t\t\t\r\n期初\t\t\t\t\t\t\t\t\t\r\n本期增加\t\t\t\t\t\t\t\t\t\r\n本期减少\t\t\t\t\t\t\t\t\t\r\n期末数\t\t\t\t\t\t\t\t\t\r\n上述实收资本业经×会计师事务所×验字×号《验资报告》审验在案。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007743",
+     "caption": "资本公积",
+     "auditItem": "资本公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "29、资本公积                                             {BBQMA(资本公积)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007744",
+     "caption": "盈余公积",
+     "auditItem": "盈余公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "30、盈余公积                                             {BBQMA(盈余公积)}",
+     "FootNoteDef": "盈余公积期初数变动的情况说明\r\n本公司由于会计政策变更，调整减少2004年度净利润      元，相应调减了2004年度计提的法定公积金      元，法定公益金     元，任意盈余公积金      元，企业发展基金     元，储备基金       元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007746",
+     "caption": "未分配利润",
+     "auditItem": "未分配利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "31、未分配利润                                           {BBQMA(未分配利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501",
+     "caption": "(二)利润表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008",
+     "caption": "损益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008806",
+     "caption": "主营业务收入",
+     "auditItem": "主营业务收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、主营业务收入                                          {BBQMA(产品销售收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809",
+     "caption": "主营业务成本",
+     "auditItem": "主营业务成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、主营业务成本                                          {BBQMA(产品销售成本)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008811",
+     "caption": "主营业务税金及附加",
+     "auditItem": "主营业务税金及附加",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、主营业务税金及附加                                    {BBQMA(产品销售税金及附加)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008813",
+     "caption": "其他业务利润",
+     "auditItem": "其他业务利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、其他业务利润                                          {BBQMA(其他业务利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008814",
+     "caption": "营业费用",
+     "auditItem": "营业费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、营业费用                                              {BBQMA(营业费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008816",
+     "caption": "管理费用",
+     "auditItem": "管理费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、管理费用                                              {BBQMA(管理费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008817",
+     "caption": "财务费用",
+     "auditItem": "财务费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、财务费用                                              {BBQMA(财务费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008819",
+     "caption": "投资收益",
+     "auditItem": "投资收益",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、投资收益                                              {BBQMA(投资收益)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008820",
+     "caption": "补贴收入",
+     "auditItem": "补贴收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、补贴收入                                              {BBQMA(补贴收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008821",
+     "caption": "营业外收入",
+     "auditItem": "营业外收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、营业外收入                                           {BBQMA(营业外收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008822",
+     "caption": "营业外支出",
+     "auditItem": "营业外支出",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、营业外支出                                           {BBQMA(营业外支出)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008825",
+     "caption": "以前年度损益调整",
+     "auditItem": "以前年度损益调整",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、以前年度损益调整                                     {BBQMA(以前年度损益调整)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "601",
+     "caption": "(三)现金流量表项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601001",
+     "caption": "收到的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1. 收到的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601002",
+     "caption": "支付的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2. 支付的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "900",
+     "caption": "@其他事项",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ其他事项.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "001",
+     "caption": "@附注头",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;附注头.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    }
+   ]
+  },
+  {
+   "id": "2006企业会计准则报表",
+   "group": "★2009小企业模板★",
+   "source": "2006企业会计准则报表.xml",
+   "from_template": "企业会计制度报表",
+   "report_files": [
+    {
+     "Name": "完成阶段工作底稿\\6500管理层声明书.doc",
+     "ReplaceFolder": "管理层声明书",
+     "ReplaceName": "6500管理层声明书",
+     "Type": "2"
+    },
+    {
+     "Name": "完成阶段工作底稿\\6800业务复核核对表.exl",
+     "ReplaceFolder": "业务复核核对表",
+     "ReplaceName": "6800业务复核核对表",
+     "Type": "3"
+    },
+    {
+     "Name": "其他项目工作底稿\\5900现金流量表.exl",
+     "ReplaceFolder": "现金流量",
+     "ReplaceName": "5900现金流量表",
+     "Type": "3"
+    }
+   ],
+   "sql_before": [],
+   "notes": [
+    {
+     "keyID": "001",
+     "caption": "@附注头",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;附注头.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "150",
+     "caption": "@公司基本情况",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ公司基本情况（新准则）.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500",
+     "caption": "(一)资产负债表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001",
+     "caption": "资产",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001008",
+     "caption": "货币资金",
+     "auditItem": "货币资金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、货币资金                                              {BBQMA(货币资金)}",
+     "FootNoteDef": "注：______账户因_____事项被冻结计______元，存在或有损失。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010",
+     "caption": "交易性金融资产",
+     "auditItem": "交易性金融资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、交易性金融资产                                        {BBQMA(交易性金融资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001012",
+     "caption": "应收票据",
+     "auditItem": "应收票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、应收票据                                              {BBQMA(应收票据)}",
+     "FootNoteDef": "(1)无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n(2)期末无贴现、质押的情况。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015",
+     "caption": "应收账款",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、应收账款                                              {BBQMA(应收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015001",
+     "caption": "期初数",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n应收账款中欠款金额前  名的欠款金额总计为   元，占应收账款账面余额的  %。\r\n其他说明",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001018",
+     "caption": "其他应收款",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、其他应收款                                            {BBQMA(其他应收款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001018001",
+     "caption": "期初数",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "账龄在1年以内的其他应收款，考虑其可收回性较大，故按  %的比例计提坏账准备。\r\n账龄在5年以上的其他应收款，考虑其回收情况可能不理想，故按100%的比例计提坏账准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001019",
+     "caption": "预付账款",
+     "auditItem": "预付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、预付账款                                              {BBQMA(预付账款)}",
+     "FootNoteDef": "(2) 无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n(3)预付账款中欠款金额前  名的欠款金额总计为        元，占预付账款账面余额的   %。\r\n(4)1年以上预付账款未结算的原因说明",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022",
+     "caption": "存货",
+     "auditItem": "存货",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、存货                                                  {BBQMA(存货)}",
+     "FootNoteDef": "说明：作为债务担保的金额_______元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022001",
+     "caption": "存货跌价准备",
+     "auditItem": "存货跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "存货跌价准备",
+     "FootNoteDef": "存货变现净值确定依据的说明\r\n存货可变现净值的确定系按单个存货项目在公平的市场交易中，交易双方自愿进行交易的市场价格扣除为进一步加工或销售需追加的成本后的净值确定。按单个存货项目的可变现净值低于其成本的差额提取存货跌价准备。本报告期内，按材料与库存商品因陈旧过时和销售价格低于成本等原因造成的存货成本与可变现净值的差额提取了存货跌价准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001025",
+     "caption": "可供出售金融资产",
+     "auditItem": "可供出售金融资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、可供出售金融资产                                          {BBQMA(可供出售金融资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001026",
+     "caption": "持有至到期投资",
+     "auditItem": "持有至到期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、持有至到期投资                                           {BBQMA(持有至到期投资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130",
+     "caption": "长期股权投资",
+     "auditItem": "长期股权投资",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "10、长期股权投资                                         {BBQMA(长期股权投资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130001",
+     "caption": "长期股权投资--股票投资",
+     "auditItem": "股票投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--股票投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130002",
+     "caption": "长期股权投资--其他股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--其他股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130003",
+     "caption": "权益法核算的其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "权益法核算的其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130005",
+     "caption": "股权投资差额",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "股权投资差额",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130007",
+     "caption": "成本法核算；其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "成本法核算；其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001236",
+     "caption": "固定资产",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、固定资产及累计折旧、减值准备\r\n固定资产原价                                         {QMYEA(固定资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001237",
+     "caption": "累计折旧",
+     "auditItem": "累计折旧",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "累计折旧                                             {QMYEA(累计折旧)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001239",
+     "caption": "固定资产减值准备",
+     "auditItem": "固定资产减值准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产减值准备                                     {BBQMA(固定资产减值准备)}",
+     "FootNoteDef": "固定资产减值准备计提原因说明：",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001241",
+     "caption": "在建工程",
+     "auditItem": "在建工程",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、在建工程                                             {BBQMA(在建工程)}",
+     "FootNoteDef": "增减变动情况\r\n工程项目\t期初数\t本年增加\t本年转入固定资产\t本期其他减少\t期末数",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001245",
+     "caption": "无形资产",
+     "auditItem": "无形资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "13、无形资产                                             {BBQMA(无形资产)}",
+     "FootNoteDef": "(2)无形资产增减变动情况\r\n种类\t取得方式\t初始金额\t期初数\t本期增加\t本期转出\t本期摊销\t期末数\t累计摊销额\t剩余摊销年限\r\n\r\n说明：\r\n1）年末价值人民币       元土地使用权被抵押用于向银行借款。\r\n2）年末无形资产仅土地使用权一项，因地价上升，故未计提无形资产减值准备。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001347",
+     "caption": "长期待摊费用",
+     "auditItem": "长期待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、长期待摊费用                                         {BBQMA(长期待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005",
+     "caption": "负债",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500005502",
+     "caption": "交易性金融负债",
+     "auditItem": "交易性金融负债",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、交易性金融负债                                            {BBQMA(交易性金融负债)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005508",
+     "caption": "短期借款",
+     "auditItem": "短期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "15、短期借款                                             {BBQMA(短期借款)}",
+     "FootNoteDef": "说明：期末余额中美元借款      元，按汇率折合人民币     元，其余均为人民币借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005509",
+     "caption": "应付票据",
+     "auditItem": "应付票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "16、应付票据                                             {BBQMA(应付票据)}",
+     "FootNoteDef": "说明：1、期末，×公司开给本公司尚未到期的商业承兑汇票计    元进行了贴现。\r\n2、无持有本公司5%（含5%）以上表决权股份的股东单位欠款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005510",
+     "caption": "应付账款",
+     "auditItem": "应付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "17、应付账款                                             {BBQMA(应付账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005511",
+     "caption": "预收账款",
+     "auditItem": "预收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "18、预收账款                                             {BBQMA(预收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005514",
+     "caption": "应付职工薪酬",
+     "auditItem": "应付职工薪酬",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "20、应付职工薪酬                                         {BBQMA(应付职工薪酬)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005516",
+     "caption": "应交税费",
+     "auditItem": "应交税费",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "21、应交税费                                             {BBQMA(应交税费)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005518",
+     "caption": "其他应付款",
+     "auditItem": "其他应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "23、其他应付款                                           {BBQMA(其他应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005520",
+     "caption": "一年内到期的非流动负债",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "25、一年内到期的非流动负债                               {BBQMA()}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005629",
+     "caption": "长期借款",
+     "auditItem": "长期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "26、长期借款                                             {BBQMA(长期借款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005631",
+     "caption": "长期应付款",
+     "auditItem": "长期应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "27、长期应付款                                           {BBQMA(长期应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007",
+     "caption": "权益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500007742",
+     "caption": "实收资本（或股本）",
+     "auditItem": "实收资本（或股本）",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "28、实收资本（或股本）                                            {BBQMA(实收资本（或股本）)}",
+     "FootNoteDef": "上述实收资本业经×会计师事务所×验字×号《验资报告》审验在案。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007743",
+     "caption": "资本公积",
+     "auditItem": "资本公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "29、资本公积                                             {BBQMA(资本公积)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007744",
+     "caption": "盈余公积",
+     "auditItem": "盈余公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "30、盈余公积                                             {BBQMA(盈余公积)}",
+     "FootNoteDef": "盈余公积期初数变动的情况说明\r\n本公司由于会计政策变更，调整减少2004年度净利润      元，相应调减了2004年度计提的法定公积金      元，法定公益金     元，任意盈余公积金      元，企业发展基金     元，储备基金       元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007746",
+     "caption": "未分配利润",
+     "auditItem": "未分配利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "31、未分配利润                                           {BBQMA(未分配利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501",
+     "caption": "(二)利润表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008",
+     "caption": "损益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008806",
+     "caption": "营业收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、营业收入                                              {BBQMA(营业收入)}\r\n(1)营业收入的构成",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008806001",
+     "caption": "主营业务收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(2)主营业务收入",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008806002",
+     "caption": "其他业务收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(3)其他业务收入",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809",
+     "caption": "营业成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、营业成本                                              {BBQMA(营业成本)}\r\n(1)营业成本的构成",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809001",
+     "caption": "主营业务成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(2)主营业务成本",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809002",
+     "caption": "其他业务成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(3)其他业务成本",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008811",
+     "caption": "营业税金及附加",
+     "auditItem": "营业税金及附加",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、营业税金及附加                                       {BBQMA(营业税金及附加)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008814",
+     "caption": "销售费用",
+     "auditItem": "销售费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、销售费用                                              {BBQMA(销售费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008816",
+     "caption": "管理费用",
+     "auditItem": "管理费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、管理费用                                              {BBQMA(管理费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008817",
+     "caption": "财务费用",
+     "auditItem": "财务费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、财务费用                                              {BBQMA(财务费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008819",
+     "caption": "投资收益",
+     "auditItem": "投资收益",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、投资收益                                              {BBQMA(投资收益)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008820",
+     "caption": "资产减值损失",
+     "auditItem": "资产减值损失",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、资产减值损失                                            {BBQMA(资产减值损失)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008821",
+     "caption": "营业外收入",
+     "auditItem": "营业外收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、营业外收入                                           {BBQMA(营业外收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008822",
+     "caption": "营业外支出",
+     "auditItem": "营业外支出",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、营业外支出                                           {BBQMA(营业外支出)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008825",
+     "caption": "以前年度损益调整",
+     "auditItem": "以前年度损益调整",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、以前年度损益调整                                     {DFFSA(以前年度损益调整)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "900",
+     "caption": "@其他事项",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ其他事项（新准则）.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001020",
+     "caption": "应收利息",
+     "auditItem": "应收利息",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、应收利息                                                  {BBQMA(应收利息)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001021",
+     "caption": "应收股利",
+     "auditItem": "应收股利",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、应收股利                                                  {BBQMA(、应收股利)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    }
+   ]
+  },
+  {
+   "id": "企业会计制度报表",
+   "group": "★2009小企业模板★",
+   "source": "企业会计制度报表.xml",
+   "from_template": "2006企业会计准则报表",
+   "report_files": [
+    {
+     "Name": "完成阶段工作底稿\\6500管理层声明书（企业会计制度）.doc",
+     "ReplaceFolder": "管理层声明书",
+     "ReplaceName": "6500管理层声明书",
+     "Type": "2"
+    },
+    {
+     "Name": "完成阶段工作底稿\\6800业务复核核对表（企业会计制度）.exl",
+     "ReplaceFolder": "业务复核核对表",
+     "ReplaceName": "6800业务复核核对表",
+     "Type": "3"
+    },
+    {
+     "Name": "其他项目工作底稿\\5900现金流量表（企业会计制度）.exl",
+     "ReplaceFolder": "现金流量",
+     "ReplaceName": "5900现金流量表",
+     "Type": "3"
+    }
+   ],
+   "sql_before": [],
+   "notes": [
+    {
+     "keyID": "150",
+     "caption": "@公司基本情况",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ公司基本情况.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500",
+     "caption": "(一)资产负债表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001",
+     "caption": "资产",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001008",
+     "caption": "货币资金",
+     "auditItem": "货币资金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、货币资金                                              {BBQMA(货币资金)}",
+     "FootNoteDef": "注：______账户因_____事项被冻结计______元，存在或有损失。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010",
+     "caption": "短期投资及短期投资跌价准备",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、短期投资及短期投资跌价准备                            {BBQMA(短期投资)-BBQMA(短期投资跌价准备)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010001",
+     "caption": "短期投资--股票投资情况",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资--股票投资情况",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001010002",
+     "caption": "短期投资--基金投资",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资--基金投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001010003",
+     "caption": "短期投资跌价准备",
+     "auditItem": "短期投资跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资跌价准备",
+     "FootNoteDef": "计提短期投资跌价准备所选用的期末市价来源于证券交易所2004年12月31日的收盘价。\r\n\r\n本公司短期投资不存在重大变现限制。\r\n\r\n其他说明：",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001012",
+     "caption": "应收票据",
+     "auditItem": "应收票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、应收票据                                              {BBQMA(应收票据)}",
+     "FootNoteDef": "(1)无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n(2)期末无贴现、质押的情况。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015",
+     "caption": "应收账款",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、应收账款                                              {BBQMA(应收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015001",
+     "caption": "期初数",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n应收账款中欠款金额前  名的欠款金额总计为   元，占应收账款账面余额的  %。\r\n\r\n其他说明",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001018",
+     "caption": "其他应收款",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、其他应收款                                            {BBQMA(其他应收款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001018001",
+     "caption": "期初数",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "账龄在1年以内的其他应收款，考虑其可收回性较大，故按  %的比例计提坏账准备。\r\n\r\n账龄在5年以上的其他应收款，考虑其回收情况可能不理想，故按100%的比例计提坏账准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001019",
+     "caption": "预付账款",
+     "auditItem": "预付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、预付账款                                              {BBQMA(预付账款)}",
+     "FootNoteDef": "(2) 无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n(3)预付账款中欠款金额前  名的欠款金额总计为        元，占预付账款账面余额的   %。\r\n\r\n(4)1年以上预付账款未结算的原因说明",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001021",
+     "caption": "应收补贴款",
+     "auditItem": "应收补贴款",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "7、应收补贴款",
+     "FootNoteDef": "{BBRQ()}余额为人民币{BBQMA(&quot;应收补贴款&quot;)}元，均为应收出口退税款，其中有________元应收出口退税权被抵押用于向银行借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022",
+     "caption": "存货",
+     "auditItem": "存货",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、存货                                                  {BBQMA(存货)}",
+     "FootNoteDef": "说明：作为债务担保的金额_______元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022001",
+     "caption": "存货跌价准备",
+     "auditItem": "存货跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "存货跌价准备",
+     "FootNoteDef": "存货变现净值确定依据的说明\r\n存货可变现净值的确定系按单个存货项目在公平的市场交易中，交易双方自愿进行交易的市场价格扣除为进一步加工或销售需追加的成本后的净值确定。按单个存货项目的可变现净值低于其成本的差额提取存货跌价准备。本报告期内，按材料与库存商品因陈旧过时和销售价格低于成本等原因造成的存货成本与可变现净值的差额提取了存货跌价准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001024",
+     "caption": "待摊费用",
+     "auditItem": "待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、待摊费用                                              {BBQMA(待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130",
+     "caption": "长期投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、长期投资                                             {BBQMA(长期投资)}",
+     "FootNoteDef": "1）长期股权投资\r\n\r\n其中：股票投资\r\n\r\n      其它股权投资\r\n2）长期债权投资\r\n①债券投资\r\n其中：面值\r\n\r\n      溢折价\r\n\r\n应计利息\r\n②其它债权投资",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130001",
+     "caption": "长期股权投资--股票投资",
+     "auditItem": "股票投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--股票投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130002",
+     "caption": "长期股权投资--其他股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--其他股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130003",
+     "caption": "权益法核算的其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "权益法核算的其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130005",
+     "caption": "股权投资差额",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "股权投资差额",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130007",
+     "caption": "成本法核算；其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "成本法核算；其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130008",
+     "caption": "长期债券投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期债券投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001236",
+     "caption": "固定资产原价",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、固定资产及累计折旧、减值准备\r\n\r\n固定资产原价                                         {BBQMA(固定资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001237",
+     "caption": "累计折旧",
+     "auditItem": "累计折旧",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "累计折旧                                             {BBQMA(累计折旧)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001238",
+     "caption": "固定资产净值",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产净值                                         {BBQMA(固定资产净值)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001239",
+     "caption": "固定资产减值准备",
+     "auditItem": "固定资产减值准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产减值准备                                     {BBQMA(固定资产减值准备)}",
+     "FootNoteDef": "固定资产减值准备计提原因说明：",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001240",
+     "caption": "固定资产净额",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产净额                                         {BBQMA(固定资产净额)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001241",
+     "caption": "在建工程",
+     "auditItem": "在建工程",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、在建工程                                             {BBQMA(在建工程)}",
+     "FootNoteDef": "增减变动情况\r\n工程项目\t期初数\t本年增加\t本年转入固定资产\t本期其他减少\t期末数",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001245",
+     "caption": "无形资产",
+     "auditItem": "无形资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "13、无形资产                                             {BBQMA(无形资产)}",
+     "FootNoteDef": "(2)无形资产增减变动情况\r\n种类\t取得方式\t初始金额\t期初数\t本期增加\t本期转出\t本期摊销\t期末数\t累计摊销额\t剩余摊销年限\r\n\r\n说明：\r\n\r\n1）年末价值人民币       元土地使用权被抵押用于向银行借款。\r\n\r\n2）年末无形资产仅土地使用权一项，因地价上升，故未计提无形资产减值准备。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001347",
+     "caption": "长期待摊费用",
+     "auditItem": "长期待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、长期待摊费用                                         {BBQMA(长期待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005",
+     "caption": "负债",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500005508",
+     "caption": "短期借款",
+     "auditItem": "短期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "15、短期借款                                             {BBQMA(短期借款)}",
+     "FootNoteDef": "说明：期末余额中美元借款      元，按汇率折合人民币     元，其余均为人民币借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005509",
+     "caption": "应付票据",
+     "auditItem": "应付票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "16、应付票据                                             {BBQMA(应付票据)}",
+     "FootNoteDef": "说明：1、期末，×公司开给本公司尚未到期的商业承兑汇票计    元进行了贴现。\r\n\r\n2、无持有本公司5%（含5%）以上表决权股份的股东单位欠款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005510",
+     "caption": "应付账款",
+     "auditItem": "应付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "17、应付账款                                             {BBQMA(应付账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005511",
+     "caption": "预收账款",
+     "auditItem": "预收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "18、预收账款                                             {BBQMA(预收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005513",
+     "caption": "应付工资",
+     "auditItem": "应付工资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "19、应付工资                                             {BBQMA(应付工资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005514",
+     "caption": "应付福利费",
+     "auditItem": "应付福利费",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "20、应付福利费                                           {BBQMA(应付福利费)}",
+     "FootNoteDef": "说明：期初数系由于会计政策变更，由职工奖励及福利基金经追溯调整后转入数。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005516",
+     "caption": "应交税金",
+     "auditItem": "应交税金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "21、应交税金                                             {BBQMA(应交税金)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005517",
+     "caption": "其他应交款",
+     "auditItem": "其他应交款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "22、其他应交款                                           {BBQMA(其他应交款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005518",
+     "caption": "其他应付款",
+     "auditItem": "其他应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "23、其他应付款                                           {BBQMA(其他应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005519",
+     "caption": "预提费用",
+     "auditItem": "预提费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "24、预提费用                                             {BBQMA(预提费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005520",
+     "caption": "一年内到期的长期负债",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "25、一年内到期的长期负债                                 {BBQMA()}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005629",
+     "caption": "长期借款",
+     "auditItem": "长期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "26、长期借款                                             {BBQMA(长期借款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005631",
+     "caption": "长期应付款",
+     "auditItem": "长期应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "27、长期应付款                                           {BBQMA(长期应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007",
+     "caption": "权益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500007742",
+     "caption": "实收资本（股本）",
+     "auditItem": "实收资本（或股本）",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "28、实收资本（股本）                                     {BBQMA(实收资本（或股本）)}",
+     "FootNoteDef": "上述实收资本业经×会计师事务所×验字×号《验资报告》审验在案。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007743",
+     "caption": "资本公积",
+     "auditItem": "资本公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "29、资本公积                                             {BBQMA(资本公积)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007744",
+     "caption": "盈余公积",
+     "auditItem": "盈余公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "30、盈余公积                                             {BBQMA(盈余公积)}",
+     "FootNoteDef": "盈余公积期初数变动的情况说明\r\n本公司由于会计政策变更，调整减少2004年度净利润      元，相应调减了2004年度计提的法定公积金      元，法定公益金     元，任意盈余公积金      元，企业发展基金     元，储备基金       元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007746",
+     "caption": "未分配利润",
+     "auditItem": "未分配利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "31、未分配利润                                           {BBQMA(未分配利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501",
+     "caption": "(二)利润表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008",
+     "caption": "损益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008806",
+     "caption": "主营业务收入",
+     "auditItem": "主营业务收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、主营业务收入                                          {BBQMA(主营业务收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809",
+     "caption": "主营业务成本",
+     "auditItem": "主营业务成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、主营业务成本                                          {BBQMA(主营业务成本)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008811",
+     "caption": "主营业务税金及附加",
+     "auditItem": "主营业务税金及附加",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、主营业务税金及附加                                    {BBQMA(主营业务税金及附加)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008813",
+     "caption": "其他业务利润",
+     "auditItem": "其他业务利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、其他业务利润                                          {BBQMA(其他业务利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008814",
+     "caption": "营业费用",
+     "auditItem": "营业费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、营业费用                                              {BBQMA(营业费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008816",
+     "caption": "管理费用",
+     "auditItem": "管理费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、管理费用                                              {BBQMA(管理费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008817",
+     "caption": "财务费用",
+     "auditItem": "财务费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、财务费用                                              {BBQMA(财务费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008819",
+     "caption": "投资收益",
+     "auditItem": "投资收益",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、投资收益                                              {BBQMA(投资收益)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008820",
+     "caption": "补贴收入",
+     "auditItem": "补贴收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、补贴收入                                              {BBQMA(补贴收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008821",
+     "caption": "营业外收入",
+     "auditItem": "营业外收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、营业外收入                                           {BBQMA(营业外收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008822",
+     "caption": "营业外支出",
+     "auditItem": "营业外支出",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、营业外支出                                           {BBQMA(营业外支出)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008825",
+     "caption": "以前年度损益调整",
+     "auditItem": "以前年度损益调整",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、以前年度损益调整                                     {DFFSA(以前年度损益调整)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "601",
+     "caption": "(三)现金流量表项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601001",
+     "caption": "收到的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1. 收到的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601002",
+     "caption": "支付的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2. 支付的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "900",
+     "caption": "@其他事项",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ其他事项.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "001",
+     "caption": "@附注头",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;附注头.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    }
+   ]
+  },
+  {
+   "id": "2006企业会计准则报表",
+   "group": "★2012小企业模板★",
+   "source": "2006企业会计准则报表.xml",
+   "from_template": "企业会计制度报表",
+   "report_files": [
+    {
+     "Name": "完成阶段工作底稿\\6800业务复核核对表.exl",
+     "ReplaceFolder": "业务复核核对表",
+     "ReplaceName": "6800业务复核核对表",
+     "Type": "3"
+    },
+    {
+     "Name": "其他项目工作底稿\\5900现金流量表.exl",
+     "ReplaceFolder": "现金流量",
+     "ReplaceName": "5900现金流量表",
+     "Type": "3"
+    }
+   ],
+   "sql_before": [],
+   "notes": [
+    {
+     "keyID": "001",
+     "caption": "@附注头",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;附注头.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "150",
+     "caption": "@公司基本情况",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ公司基本情况（新准则）.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500",
+     "caption": "(一)资产负债表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001",
+     "caption": "资产",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001008",
+     "caption": "货币资金",
+     "auditItem": "货币资金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、货币资金                                              {BBQMA(货币资金)}",
+     "FootNoteDef": "注：______账户因_____事项被冻结计______元，存在或有损失。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010",
+     "caption": "交易性金融资产",
+     "auditItem": "交易性金融资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、交易性金融资产                                        {BBQMA(交易性金融资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001012",
+     "caption": "应收票据",
+     "auditItem": "应收票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、应收票据                                              {BBQMA(应收票据)}",
+     "FootNoteDef": "(1)无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n(2)期末无贴现、质押的情况。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015",
+     "caption": "应收账款",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、应收账款                                              {BBQMA(应收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015001",
+     "caption": "期初数",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n应收账款中欠款金额前  名的欠款金额总计为   元，占应收账款账面余额的  %。\r\n其他说明",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001018",
+     "caption": "其他应收款",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、其他应收款                                            {BBQMA(其他应收款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001018001",
+     "caption": "期初数",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "账龄在1年以内的其他应收款，考虑其可收回性较大，故按  %的比例计提坏账准备。\r\n账龄在5年以上的其他应收款，考虑其回收情况可能不理想，故按100%的比例计提坏账准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001019",
+     "caption": "预付账款",
+     "auditItem": "预付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、预付账款                                              {BBQMA(预付账款)}",
+     "FootNoteDef": "(2) 无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n(3)预付账款中欠款金额前  名的欠款金额总计为        元，占预付账款账面余额的   %。\r\n(4)1年以上预付账款未结算的原因说明",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022",
+     "caption": "存货",
+     "auditItem": "存货",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、存货                                                  {BBQMA(存货)}",
+     "FootNoteDef": "说明：作为债务担保的金额_______元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022001",
+     "caption": "存货跌价准备",
+     "auditItem": "存货跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "存货跌价准备",
+     "FootNoteDef": "存货变现净值确定依据的说明\r\n存货可变现净值的确定系按单个存货项目在公平的市场交易中，交易双方自愿进行交易的市场价格扣除为进一步加工或销售需追加的成本后的净值确定。按单个存货项目的可变现净值低于其成本的差额提取存货跌价准备。本报告期内，按材料与库存商品因陈旧过时和销售价格低于成本等原因造成的存货成本与可变现净值的差额提取了存货跌价准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001025",
+     "caption": "可供出售金融资产",
+     "auditItem": "可供出售金融资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、可供出售金融资产                                          {BBQMA(可供出售金融资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001026",
+     "caption": "持有至到期投资",
+     "auditItem": "持有至到期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、持有至到期投资                                           {BBQMA(持有至到期投资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130",
+     "caption": "长期股权投资",
+     "auditItem": "长期股权投资",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "10、长期股权投资                                         {BBQMA(长期股权投资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130001",
+     "caption": "长期股权投资--股票投资",
+     "auditItem": "股票投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--股票投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130002",
+     "caption": "长期股权投资--其他股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--其他股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130003",
+     "caption": "权益法核算的其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "权益法核算的其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130005",
+     "caption": "股权投资差额",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "股权投资差额",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130007",
+     "caption": "成本法核算；其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "成本法核算；其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001236",
+     "caption": "固定资产",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、固定资产及累计折旧、减值准备\r\n固定资产原价                                         {QMYEA(固定资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001237",
+     "caption": "累计折旧",
+     "auditItem": "累计折旧",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "累计折旧                                             {QMYEA(累计折旧)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001239",
+     "caption": "固定资产减值准备",
+     "auditItem": "固定资产减值准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产减值准备                                     {BBQMA(固定资产减值准备)}",
+     "FootNoteDef": "固定资产减值准备计提原因说明：",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001241",
+     "caption": "在建工程",
+     "auditItem": "在建工程",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、在建工程                                             {BBQMA(在建工程)}",
+     "FootNoteDef": "增减变动情况\r\n工程项目\t期初数\t本年增加\t本年转入固定资产\t本期其他减少\t期末数",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001245",
+     "caption": "无形资产",
+     "auditItem": "无形资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "13、无形资产                                             {BBQMA(无形资产)}",
+     "FootNoteDef": "(2)无形资产增减变动情况\r\n种类\t取得方式\t初始金额\t期初数\t本期增加\t本期转出\t本期摊销\t期末数\t累计摊销额\t剩余摊销年限\r\n\r\n说明：\r\n1）年末价值人民币       元土地使用权被抵押用于向银行借款。\r\n2）年末无形资产仅土地使用权一项，因地价上升，故未计提无形资产减值准备。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001347",
+     "caption": "长期待摊费用",
+     "auditItem": "长期待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、长期待摊费用                                         {BBQMA(长期待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005",
+     "caption": "负债",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500005502",
+     "caption": "交易性金融负债",
+     "auditItem": "交易性金融负债",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、交易性金融负债                                            {BBQMA(交易性金融负债)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005508",
+     "caption": "短期借款",
+     "auditItem": "短期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "15、短期借款                                             {BBQMA(短期借款)}",
+     "FootNoteDef": "说明：期末余额中美元借款      元，按汇率折合人民币     元，其余均为人民币借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005509",
+     "caption": "应付票据",
+     "auditItem": "应付票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "16、应付票据                                             {BBQMA(应付票据)}",
+     "FootNoteDef": "说明：1、期末，×公司开给本公司尚未到期的商业承兑汇票计    元进行了贴现。\r\n2、无持有本公司5%（含5%）以上表决权股份的股东单位欠款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005510",
+     "caption": "应付账款",
+     "auditItem": "应付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "17、应付账款                                             {BBQMA(应付账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005511",
+     "caption": "预收账款",
+     "auditItem": "预收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "18、预收账款                                             {BBQMA(预收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005514",
+     "caption": "应付职工薪酬",
+     "auditItem": "应付职工薪酬",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "20、应付职工薪酬                                         {BBQMA(应付职工薪酬)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005516",
+     "caption": "应交税费",
+     "auditItem": "应交税费",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "21、应交税费                                             {BBQMA(应交税费)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005518",
+     "caption": "其他应付款",
+     "auditItem": "其他应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "23、其他应付款                                           {BBQMA(其他应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005520",
+     "caption": "一年内到期的非流动负债",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "25、一年内到期的非流动负债                               {BBQMA()}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005629",
+     "caption": "长期借款",
+     "auditItem": "长期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "26、长期借款                                             {BBQMA(长期借款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005631",
+     "caption": "长期应付款",
+     "auditItem": "长期应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "27、长期应付款                                           {BBQMA(长期应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007",
+     "caption": "权益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500007742",
+     "caption": "实收资本（或股本）",
+     "auditItem": "实收资本（或股本）",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "28、实收资本（或股本）                                            {BBQMA(实收资本（或股本）)}",
+     "FootNoteDef": "上述实收资本业经×会计师事务所×验字×号《验资报告》审验在案。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007743",
+     "caption": "资本公积",
+     "auditItem": "资本公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "29、资本公积                                             {BBQMA(资本公积)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007744",
+     "caption": "盈余公积",
+     "auditItem": "盈余公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "30、盈余公积                                             {BBQMA(盈余公积)}",
+     "FootNoteDef": "盈余公积期初数变动的情况说明\r\n本公司由于会计政策变更，调整减少2004年度净利润      元，相应调减了2004年度计提的法定公积金      元，法定公益金     元，任意盈余公积金      元，企业发展基金     元，储备基金       元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007746",
+     "caption": "未分配利润",
+     "auditItem": "未分配利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "31、未分配利润                                           {BBQMA(未分配利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501",
+     "caption": "(二)利润表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008",
+     "caption": "损益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008806",
+     "caption": "营业收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、营业收入                                              {BBQMA(营业收入)}\r\n(1)营业收入的构成",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008806001",
+     "caption": "主营业务收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(2)主营业务收入",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008806002",
+     "caption": "其他业务收入",
+     "auditItem": "营业收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(3)其他业务收入",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809",
+     "caption": "营业成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、营业成本                                              {BBQMA(营业成本)}\r\n(1)营业成本的构成",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809001",
+     "caption": "主营业务成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(2)主营业务成本",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809002",
+     "caption": "其他业务成本",
+     "auditItem": "营业成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "(3)其他业务成本",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008811",
+     "caption": "营业税金及附加",
+     "auditItem": "营业税金及附加",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、营业税金及附加                                       {BBQMA(营业税金及附加)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008814",
+     "caption": "销售费用",
+     "auditItem": "销售费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、销售费用                                              {BBQMA(销售费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008816",
+     "caption": "管理费用",
+     "auditItem": "管理费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、管理费用                                              {BBQMA(管理费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008817",
+     "caption": "财务费用",
+     "auditItem": "财务费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、财务费用                                              {BBQMA(财务费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008819",
+     "caption": "投资收益",
+     "auditItem": "投资收益",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、投资收益                                              {BBQMA(投资收益)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008820",
+     "caption": "资产减值损失",
+     "auditItem": "资产减值损失",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、资产减值损失                                            {BBQMA(资产减值损失)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008821",
+     "caption": "营业外收入",
+     "auditItem": "营业外收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、营业外收入                                           {BBQMA(营业外收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008822",
+     "caption": "营业外支出",
+     "auditItem": "营业外支出",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、营业外支出                                           {BBQMA(营业外支出)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008825",
+     "caption": "以前年度损益调整",
+     "auditItem": "以前年度损益调整",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、以前年度损益调整                                     {DFFSA(以前年度损益调整)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "900",
+     "caption": "@其他事项",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ其他事项（新准则）.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001020",
+     "caption": "应收利息",
+     "auditItem": "应收利息",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、应收利息                                                  {BBQMA(应收利息)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001021",
+     "caption": "应收股利",
+     "auditItem": "应收股利",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、应收股利                                                  {BBQMA(、应收股利)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    }
+   ]
+  },
+  {
+   "id": "企业会计制度报表",
+   "group": "★2012小企业模板★",
+   "source": "企业会计制度报表.xml",
+   "from_template": "2006企业会计准则报表",
+   "report_files": [
+    {
+     "Name": "完成阶段工作底稿\\6800业务复核核对表（企业会计制度）.exl",
+     "ReplaceFolder": "业务复核核对表",
+     "ReplaceName": "6800业务复核核对表",
+     "Type": "3"
+    },
+    {
+     "Name": "其他项目工作底稿\\5900现金流量表（企业会计制度）.exl",
+     "ReplaceFolder": "现金流量",
+     "ReplaceName": "5900现金流量表",
+     "Type": "3"
+    }
+   ],
+   "sql_before": [],
+   "notes": [
+    {
+     "keyID": "150",
+     "caption": "@公司基本情况",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ公司基本情况.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500",
+     "caption": "(一)资产负债表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001",
+     "caption": "资产",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001008",
+     "caption": "货币资金",
+     "auditItem": "货币资金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、货币资金                                              {BBQMA(货币资金)}",
+     "FootNoteDef": "注：______账户因_____事项被冻结计______元，存在或有损失。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010",
+     "caption": "短期投资及短期投资跌价准备",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、短期投资及短期投资跌价准备                            {BBQMA(短期投资)-BBQMA(短期投资跌价准备)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001010001",
+     "caption": "短期投资--股票投资情况",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资--股票投资情况",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001010002",
+     "caption": "短期投资--基金投资",
+     "auditItem": "短期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资--基金投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001010003",
+     "caption": "短期投资跌价准备",
+     "auditItem": "短期投资跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "短期投资跌价准备",
+     "FootNoteDef": "计提短期投资跌价准备所选用的期末市价来源于证券交易所2004年12月31日的收盘价。\r\n\r\n本公司短期投资不存在重大变现限制。\r\n\r\n其他说明：",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001012",
+     "caption": "应收票据",
+     "auditItem": "应收票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、应收票据                                              {BBQMA(应收票据)}",
+     "FootNoteDef": "(1)无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n(2)期末无贴现、质押的情况。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015",
+     "caption": "应收账款",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、应收账款                                              {BBQMA(应收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001015001",
+     "caption": "期初数",
+     "auditItem": "应收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n应收账款中欠款金额前  名的欠款金额总计为   元，占应收账款账面余额的  %。\r\n\r\n其他说明",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001018",
+     "caption": "其他应收款",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、其他应收款                                            {BBQMA(其他应收款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001018001",
+     "caption": "期初数",
+     "auditItem": "其他应收款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "账龄在1年以内的其他应收款，考虑其可收回性较大，故按  %的比例计提坏账准备。\r\n\r\n账龄在5年以上的其他应收款，考虑其回收情况可能不理想，故按100%的比例计提坏账准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001019",
+     "caption": "预付账款",
+     "auditItem": "预付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、预付账款                                              {BBQMA(预付账款)}",
+     "FootNoteDef": "(2) 无持有本公司5%（含5%）以上表决权股份的股东单位欠款。\r\n\r\n(3)预付账款中欠款金额前  名的欠款金额总计为        元，占预付账款账面余额的   %。\r\n\r\n(4)1年以上预付账款未结算的原因说明",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001021",
+     "caption": "应收补贴款",
+     "auditItem": "应收补贴款",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "7、应收补贴款",
+     "FootNoteDef": "{BBRQ()}余额为人民币{BBQMA(&quot;应收补贴款&quot;)}元，均为应收出口退税款，其中有________元应收出口退税权被抵押用于向银行借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022",
+     "caption": "存货",
+     "auditItem": "存货",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、存货                                                  {BBQMA(存货)}",
+     "FootNoteDef": "说明：作为债务担保的金额_______元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001022001",
+     "caption": "存货跌价准备",
+     "auditItem": "存货跌价准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "存货跌价准备",
+     "FootNoteDef": "存货变现净值确定依据的说明\r\n存货可变现净值的确定系按单个存货项目在公平的市场交易中，交易双方自愿进行交易的市场价格扣除为进一步加工或销售需追加的成本后的净值确定。按单个存货项目的可变现净值低于其成本的差额提取存货跌价准备。本报告期内，按材料与库存商品因陈旧过时和销售价格低于成本等原因造成的存货成本与可变现净值的差额提取了存货跌价准备。",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001024",
+     "caption": "待摊费用",
+     "auditItem": "待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、待摊费用                                              {BBQMA(待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130",
+     "caption": "长期投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、长期投资                                             {BBQMA(长期投资)}",
+     "FootNoteDef": "1）长期股权投资\r\n\r\n其中：股票投资\r\n\r\n      其它股权投资\r\n2）长期债权投资\r\n①债券投资\r\n其中：面值\r\n\r\n      溢折价\r\n\r\n应计利息\r\n②其它债权投资",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001130001",
+     "caption": "长期股权投资--股票投资",
+     "auditItem": "股票投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--股票投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130002",
+     "caption": "长期股权投资--其他股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期股权投资--其他股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130003",
+     "caption": "权益法核算的其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "权益法核算的其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130005",
+     "caption": "股权投资差额",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "股权投资差额",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130007",
+     "caption": "成本法核算；其它股权投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "成本法核算；其它股权投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001130008",
+     "caption": "长期债券投资",
+     "auditItem": "长期投资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "长期债券投资",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500001236",
+     "caption": "固定资产原价",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、固定资产及累计折旧、减值准备\r\n\r\n固定资产原价                                         {BBQMA(固定资产)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001237",
+     "caption": "累计折旧",
+     "auditItem": "累计折旧",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "累计折旧                                             {BBQMA(累计折旧)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001238",
+     "caption": "固定资产净值",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产净值                                         {BBQMA(固定资产净值)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001239",
+     "caption": "固定资产减值准备",
+     "auditItem": "固定资产减值准备",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产减值准备                                     {BBQMA(固定资产减值准备)}",
+     "FootNoteDef": "固定资产减值准备计提原因说明：",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001240",
+     "caption": "固定资产净额",
+     "auditItem": "固定资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "固定资产净额                                         {BBQMA(固定资产净额)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1"
+    },
+    {
+     "keyID": "500001241",
+     "caption": "在建工程",
+     "auditItem": "在建工程",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、在建工程                                             {BBQMA(在建工程)}",
+     "FootNoteDef": "增减变动情况\r\n工程项目\t期初数\t本年增加\t本年转入固定资产\t本期其他减少\t期末数",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001245",
+     "caption": "无形资产",
+     "auditItem": "无形资产",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "13、无形资产                                             {BBQMA(无形资产)}",
+     "FootNoteDef": "(2)无形资产增减变动情况\r\n种类\t取得方式\t初始金额\t期初数\t本期增加\t本期转出\t本期摊销\t期末数\t累计摊销额\t剩余摊销年限\r\n\r\n说明：\r\n\r\n1）年末价值人民币       元土地使用权被抵押用于向银行借款。\r\n\r\n2）年末无形资产仅土地使用权一项，因地价上升，故未计提无形资产减值准备。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500001347",
+     "caption": "长期待摊费用",
+     "auditItem": "长期待摊费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "14、长期待摊费用                                         {BBQMA(长期待摊费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005",
+     "caption": "负债",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500005508",
+     "caption": "短期借款",
+     "auditItem": "短期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "15、短期借款                                             {BBQMA(短期借款)}",
+     "FootNoteDef": "说明：期末余额中美元借款      元，按汇率折合人民币     元，其余均为人民币借款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005509",
+     "caption": "应付票据",
+     "auditItem": "应付票据",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "16、应付票据                                             {BBQMA(应付票据)}",
+     "FootNoteDef": "说明：1、期末，×公司开给本公司尚未到期的商业承兑汇票计    元进行了贴现。\r\n\r\n2、无持有本公司5%（含5%）以上表决权股份的股东单位欠款。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005510",
+     "caption": "应付账款",
+     "auditItem": "应付账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "17、应付账款                                             {BBQMA(应付账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005511",
+     "caption": "预收账款",
+     "auditItem": "预收账款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "18、预收账款                                             {BBQMA(预收账款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005513",
+     "caption": "应付工资",
+     "auditItem": "应付工资",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "19、应付工资                                             {BBQMA(应付工资)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005514",
+     "caption": "应付福利费",
+     "auditItem": "应付福利费",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "20、应付福利费                                           {BBQMA(应付福利费)}",
+     "FootNoteDef": "说明：期初数系由于会计政策变更，由职工奖励及福利基金经追溯调整后转入数。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005516",
+     "caption": "应交税金",
+     "auditItem": "应交税金",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "21、应交税金                                             {BBQMA(应交税金)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005517",
+     "caption": "其他应交款",
+     "auditItem": "其他应交款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "22、其他应交款                                           {BBQMA(其他应交款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005518",
+     "caption": "其他应付款",
+     "auditItem": "其他应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "23、其他应付款                                           {BBQMA(其他应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005519",
+     "caption": "预提费用",
+     "auditItem": "预提费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "24、预提费用                                             {BBQMA(预提费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005520",
+     "caption": "一年内到期的长期负债",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "25、一年内到期的长期负债                                 {BBQMA()}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005629",
+     "caption": "长期借款",
+     "auditItem": "长期借款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "26、长期借款                                             {BBQMA(长期借款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500005631",
+     "caption": "长期应付款",
+     "auditItem": "长期应付款",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "27、长期应付款                                           {BBQMA(长期应付款)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007",
+     "caption": "权益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "500007742",
+     "caption": "实收资本（股本）",
+     "auditItem": "实收资本（或股本）",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "28、实收资本（股本）                                     {BBQMA(实收资本（或股本）)}",
+     "FootNoteDef": "上述实收资本业经×会计师事务所×验字×号《验资报告》审验在案。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007743",
+     "caption": "资本公积",
+     "auditItem": "资本公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "29、资本公积                                             {BBQMA(资本公积)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007744",
+     "caption": "盈余公积",
+     "auditItem": "盈余公积",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "30、盈余公积                                             {BBQMA(盈余公积)}",
+     "FootNoteDef": "盈余公积期初数变动的情况说明\r\n本公司由于会计政策变更，调整减少2004年度净利润      元，相应调减了2004年度计提的法定公积金      元，法定公益金     元，任意盈余公积金      元，企业发展基金     元，储备基金       元。",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "500007746",
+     "caption": "未分配利润",
+     "auditItem": "未分配利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "31、未分配利润                                           {BBQMA(未分配利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501",
+     "caption": "(二)利润表主要项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008",
+     "caption": "损益",
+     "auditItem": "",
+     "make": false,
+     "generate": false,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "501008806",
+     "caption": "主营业务收入",
+     "auditItem": "主营业务收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1、主营业务收入                                          {BBQMA(主营业务收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008809",
+     "caption": "主营业务成本",
+     "auditItem": "主营业务成本",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2、主营业务成本                                          {BBQMA(主营业务成本)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008811",
+     "caption": "主营业务税金及附加",
+     "auditItem": "主营业务税金及附加",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "3、主营业务税金及附加                                    {BBQMA(主营业务税金及附加)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008813",
+     "caption": "其他业务利润",
+     "auditItem": "其他业务利润",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "4、其他业务利润                                          {BBQMA(其他业务利润)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008814",
+     "caption": "营业费用",
+     "auditItem": "营业费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "5、营业费用                                              {BBQMA(营业费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008816",
+     "caption": "管理费用",
+     "auditItem": "管理费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "6、管理费用                                              {BBQMA(管理费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008817",
+     "caption": "财务费用",
+     "auditItem": "财务费用",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "7、财务费用                                              {BBQMA(财务费用)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008819",
+     "caption": "投资收益",
+     "auditItem": "投资收益",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "8、投资收益                                              {BBQMA(投资收益)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008820",
+     "caption": "补贴收入",
+     "auditItem": "补贴收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "9、补贴收入                                              {BBQMA(补贴收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008821",
+     "caption": "营业外收入",
+     "auditItem": "营业外收入",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "10、营业外收入                                           {BBQMA(营业外收入)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008822",
+     "caption": "营业外支出",
+     "auditItem": "营业外支出",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "11、营业外支出                                           {BBQMA(营业外支出)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "501008825",
+     "caption": "以前年度损益调整",
+     "auditItem": "以前年度损益调整",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "12、以前年度损益调整                                     {DFFSA(以前年度损益调整)}",
+     "FootNoteDef": "",
+     "OtherSet": "字体=黑体,字号=10.5,粗体=1,编号调整=1"
+    },
+    {
+     "keyID": "601",
+     "caption": "(三)现金流量表项目注释",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601001",
+     "caption": "收到的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "1. 收到的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "601002",
+     "caption": "支付的价值较大的其他与经营活动有关的现金",
+     "auditItem": "",
+     "make": true,
+     "generate": true,
+     "HeadNoteDef": "2. 支付的价值较大的其他与经营活动有关的现金",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "900",
+     "caption": "@其他事项",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;FZ其他事项.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    },
+    {
+     "keyID": "001",
+     "caption": "@附注头",
+     "auditItem": "",
+     "make": false,
+     "generate": true,
+     "HeadNoteDef": "@include &quot;附注头.doc&quot;",
+     "FootNoteDef": "",
+     "OtherSet": ""
+    }
+   ]
+  }
+ ]
+}

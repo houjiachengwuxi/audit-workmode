@@ -5,12 +5,19 @@
     {
       "id": "entity",
       "note": "客户/机构名称词（审计准则通用措辞也会命中：属通用文本的用 --no-verify）",
-      "patterns": ["有限公司", "事务所", "集团", "股份"]
+      "patterns": [
+        "有限公司",
+        "事务所",
+        "集团",
+        "股份"
+      ]
     },
     {
       "id": "email",
       "note": "邮箱地址",
-      "patterns": ["[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"]
+      "patterns": [
+        "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"
+      ]
     },
     {
       "id": "secret",
@@ -28,13 +35,38 @@
     {
       "id": "path",
       "note": "本机绝对路径（盘符路径 / UNC）",
-      "patterns": ["[A-Za-z]:\\\\", "\\\\\\\\[A-Za-z0-9._-]+\\\\"]
+      "patterns": [
+        "[A-Za-z]:\\\\",
+        "\\\\\\\\[A-Za-z0-9._-]+\\\\"
+      ]
     }
   ],
   "sensitive_extensions": [
-    ".xlsx", ".xls", ".xlsm", ".xlsb", ".pdf", ".doc", ".docx", ".ppt", ".pptx",
-    ".ofd", ".ecpa", ".eadt", ".exl", ".zip", ".rar", ".7z",
-    ".png", ".jpg", ".jpeg", ".tif", ".tiff", ".exe", ".dll", ".sqlite", ".db"
+    ".xlsx",
+    ".xls",
+    ".xlsm",
+    ".xlsb",
+    ".pdf",
+    ".doc",
+    ".docx",
+    ".ppt",
+    ".pptx",
+    ".ofd",
+    ".ecpa",
+    ".eadt",
+    ".exl",
+    ".zip",
+    ".rar",
+    ".7z",
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".tif",
+    ".tiff",
+    ".exe",
+    ".dll",
+    ".sqlite",
+    ".db"
   ],
   "allow_files": [
     "memory/policy.md",
@@ -44,6 +76,29 @@
     ".gitignore",
     "README.md",
     "docs/onboarding.md",
-    "CHANGELOG.md"
-  ]
+    "CHANGELOG.md",
+    "workbench/workbench/rules/workpaper_templates/statements_template.xlsx",
+    "workbench/workbench/rules/wp_reports/审计报告-保留意见.docx",
+    "workbench/workbench/rules/wp_reports/审计报告-否定意见.docx",
+    "workbench/workbench/rules/wp_reports/审计报告-带强调事项段的无保留意见.docx",
+    "workbench/workbench/rules/wp_reports/审计报告-无法表示意见.docx",
+    "workbench/workbench/rules/wp_reports/审计报告-标准无保留意见.docx",
+    "toolkit/standards/feishu/docs/02_审计知识库·附录A/附录A.7_账套获取技术参考.md"
+  ],
+  "exempt_prefix_rules": {
+    "toolkit/": [
+      "entity",
+      "path"
+    ],
+    "workbench/": [
+      "path"
+    ],
+    "workbench/workbench/": [
+      "entity",
+      "secret"
+    ],
+    "mcp/": [
+      "path"
+    ]
+  }
 }

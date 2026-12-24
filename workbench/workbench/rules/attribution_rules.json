@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "description": "差异归因规则包（12 条，spec R3 五层勾稽方法论，Task 2 手工录入）",
+    "source": "spec R3 / 白皮书五层勾稽方法论",
+    "generated_at": "2026-10-15T20:05:21+0800",
+    "count": 12
+  },
+  "items": [
+    {
+      "rule_id": "ATTR-01",
+      "name": "上期末审定数≠账面期初",
+      "trigger": "科目上期末审定数 ≠ 本期账面期初余额（差额≠0）",
+      "explanation_template": "科目{account}上期末审定数{prior_final}与本期账面期初{current_opening}差额{diff}，系上年C型重分类调整未过入本期账套所致",
+      "related_adjust_types": [
+        "C型重分类"
+      ]
+    },
+    {
+      "rule_id": "ATTR-02",
+      "name": "处置损益列示差异",
+      "trigger": "固定资产/无形资产等处置净损益在营业外收支单列，与报表科目归集口径不一致",
+      "explanation_template": "差额{diff}源于处置损益{amount}在营业外收入/支出单列，未并入资产处置损益等统一科目列示",
+      "related_adjust_types": [
+        "列报重分类"
+      ]
+    },
+    {
+      "rule_id": "ATTR-03",
+      "name": "A/B型调整三口径不一致",
+      "trigger": "同一调整在合计层计入2次、明细层0次、底稿层1次，三口径金额不一致",
+      "explanation_template": "差额{diff}为A/B型调整{adjust_no}三口径不一致：合计2×{amount}、明细0×、底稿1×{amount}",
+      "related_adjust_types": [
+        "A型调整",
+        "B型调整"
+      ]
+    },
+    {
+      "rule_id": "ATTR-04",
+      "name": "函证差异归因",
+      "trigger": "函证回函金额与账面余额不一致，回函含第三方挂账项",
+      "explanation_template": "科目{account}函证差额{diff}，其中第三方挂账{third_party_amount}（{reason}），属时间性差异，账龄{aging}",
+      "related_adjust_types": []
+    },
+    {
+      "rule_id": "ATTR-05",
+      "name": "重分类串户",
+      "trigger": "同一金额在TB与底稿的列示科目/归属口径不同",
+      "explanation_template": "差额{diff}源于金额{amount}在TB列示于{tb_account}而底稿列示于{wp_account}",
+      "related_adjust_types": [
+        "C型重分类"
+      ]
+    },
+    {
+      "rule_id": "ATTR-06",
+      "name": "外币折算尾差",
+      "trigger": "外币科目折算本位币时汇率/精度差异产生的小额尾差",
+      "explanation_template": "差额{diff}为科目{account}外币折算尾差（适用汇率{rate}），属精度级差异",
+      "related_adjust_types": []
+    },
+    {
+      "rule_id": "ATTR-07",
+      "name": "跨期费用归属",
+      "trigger": "费用入账期间与权责发生制归属期间不一致（预提/待摊）",
+      "explanation_template": "差额{diff}系{account}费用跨期归属：账面入账期间与权责发生制归属期间相差{period}",
+      "related_adjust_types": [
+        "A型调整"
+      ]
+    },
+    {
+      "rule_id": "ATTR-08",
+      "name": "未过账调整",
+      "trigger": "Adjustment 台账存在调整分录，但 TB 未包含该调整影响",
+      "explanation_template": "差额{diff}与调整{adjust_no}（金额{amount}）一致，该调整已在台账登记但未过入TB",
+      "related_adjust_types": [
+        "A型调整",
+        "B型调整",
+        "C型重分类"
+      ]
+    },
+    {
+      "rule_id": "ATTR-09",
+      "name": "科目级次汇总差异",
+      "trigger": "叶子科目汇总数与父级科目账面数不一致",
+      "explanation_template": "差额{diff}为科目{account}叶子级汇总{leaf_sum}与父级账面{parent_value}的级次差异",
+      "related_adjust_types": []
+    },
+    {
+      "rule_id": "ATTR-10",
+      "name": "现金流分类重述",
+      "trigger": "现金流量表项目分类在经营/投资/筹资活动间被重述，与底稿口径不一致",
+      "explanation_template": "差额{diff}源于现金流量项目{cash_item}在{activity_type}活动间的分类重述",
+      "related_adjust_types": [
+        "C型重分类"
+      ]
+    },
+    {
+      "rule_id": "ATTR-11",
+      "name": "期初余额承接差异",
+      "trigger": "上年结转生成的期初余额与上期期末（审定）余额不一致",
+      "explanation_template": "科目{account}期初承接差额{diff}，系上年结转{prior_carry}与上期期末{prior_final}不一致",
+      "related_adjust_types": [
+        "期初结转"
+      ]
+    },
+    {
+      "rule_id": "ATTR-12",
+      "name": "四舍五入累计尾差",
+      "trigger": "多个明细四舍五入累计产生的 <1 元级差异",
+      "explanation_template": "差额{diff}（绝对值<1元）为明细四舍五入累计尾差，无需审计调整，仅作底稿标注",
+      "related_adjust_types": []
+    }
+  ]
+}

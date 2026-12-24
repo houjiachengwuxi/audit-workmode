@@ -1,0 +1,37 @@
+{
+ "schema": "tax-audit-registry/1",
+ "created_at": "2026-11-20",
+ "source": "2026-11-20 用户拍板：在财务报表审计、专项审计之外新增第三板块「税务审计」（决策记录待办 #10）",
+ "track": "税务审计",
+ "positioning": "与财务报表审计（年度报表审计工作流）、专项审计（SPEC-031/033 专项类型）并列的第三审计板块；主线为企业所得税汇算清缴，承接东林 OS 主系统的申报表勾稽链（底稿→Z9→G 审定表→S0 申报主表→S101-S500 附表）与其 53 条税务风险规则",
+ "capability_lines": [
+  {
+   "line_id": "TL-1",
+   "name": "企业所得税汇算清缴",
+   "landed": "registry+rules（53 条规则资产化）",
+   "pending": [
+    "SOP 完整化（当前为骨架）",
+    "申报表底稿包（G/S0/S101-S500 表样与生成）",
+    "求值引擎（触发公式对申报表数据求值，SP3）",
+    "税务审计报告",
+    "e2e 验收"
+   ],
+   "chain": "底稿(Z9 试算平衡) → G 所得税审定表 → S0 纳税申报主表 → S101-S500 附表 → 风险规则核查 → X9 自检输出",
+   "rules_file": "recon_rules.json",
+   "sop_file": "sop.json",
+   "rules_count": 53,
+   "cross_domain": "A0053 等规则跨域引用 Z9 试算平衡表——审计侧数据参与税务风险判定（审计→税务一体化论据）"
+  }
+ ],
+ "future_slots": [
+  "税务健康检查（申报前后自查）",
+  "税收优惠专项核查",
+  "税务尽调"
+ ],
+ "provenance": {
+  "source_file": "[local-path-omitted]",
+  "source_sha256": "b6b4f13612338898fe8ba57e0a8d8f7defd34adddca349f383974414feafcb36",
+  "extraction": "zipfile 解包 xl/worksheets/sheet1.xml + sharedStrings（纯数据读取，未执行宏），2026-11-20",
+  "deliverable": "9.3_REA/06_test/18_东林融合收口_2026-11-20/"
+ }
+}

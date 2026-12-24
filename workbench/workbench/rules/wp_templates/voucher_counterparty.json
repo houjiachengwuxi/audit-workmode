@@ -1,0 +1,142 @@
+{
+  "schema": "wp-template/1",
+  "id": "voucher_counterparty",
+  "name": "带往来户或项目的凭证抽查表",
+  "kind": "voucher_test",
+  "direction": "借",
+  "pl": false,
+  "period_field": "BBRQ",
+  "selection_rule": "往来/项目类科目",
+  "source": {
+    "file": "带往来户或项目的凭证抽查表.exl",
+    "kind": "exl",
+    "bytes": 7369,
+    "sha256": "3610d3f3f5708d6475abe8da4493bbbe8e96593e69ba4c36e94c34debac49eb3",
+    "ecpa_wp_id": 1286
+  },
+  "columns": [
+    {
+      "seq": 1,
+      "name": "BBRQ",
+      "role": "report_date",
+      "byte_offset": 3068
+    },
+    {
+      "seq": 2,
+      "name": "CombineSTR",
+      "role": "combined_label",
+      "byte_offset": 3084
+    },
+    {
+      "seq": 3,
+      "name": "DQKM",
+      "role": "account_code",
+      "byte_offset": 3106
+    },
+    {
+      "seq": 4,
+      "name": "DWMC",
+      "role": "entity_name",
+      "byte_offset": 3122
+    }
+  ],
+  "regions": [
+    {
+      "name": "FHR",
+      "row": 3,
+      "col": 7,
+      "byte_offset": 3224
+    },
+    {
+      "name": "FHRQ",
+      "row": 3,
+      "col": 12,
+      "byte_offset": 3251
+    },
+    {
+      "name": "SJSM",
+      "row": 30,
+      "col": 0,
+      "byte_offset": 3279
+    },
+    {
+      "name": "SYH",
+      "row": 1,
+      "col": 7,
+      "byte_offset": 3307
+    },
+    {
+      "name": "ZXR",
+      "row": 2,
+      "col": 7,
+      "byte_offset": 3334
+    },
+    {
+      "name": "ZXRQ",
+      "row": 2,
+      "col": 12,
+      "byte_offset": 3361
+    }
+  ],
+  "layout": null,
+  "coordinate_note": "row/col 为 .exl 原样存储值（以 0 基为主，个别区域可能 1 基）；P2 渲染时统一按 +1 偏移落格，不做语义归一（避免掩盖源差异）",
+  "header_texts": [
+    "页，共",
+    "被审计单位名称",
+    "索引号:",
+    "日期:",
+    "复核人:",
+    "记账日期",
+    "对应单位",
+    "项目",
+    "贷方金额",
+    "备注"
+  ],
+  "header_texts_source": "utf16-scan(heuristic)",
+  "formulas": {},
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ",
+    "SJSM"
+  ],
+  "merges": [],
+  "parse_status": {
+    "columns": "ok",
+    "regions": "ok",
+    "header_texts": "heuristic",
+    "formulas": "not_applicable",
+    "merges": "unparsed"
+  },
+  "unparsed": [
+    {
+      "byte_range": [
+        0,
+        3068
+      ],
+      "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+    },
+    {
+      "byte_range": [
+        3425,
+        7369
+      ],
+      "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+    }
+  ],
+  "program_identifiers": [],
+  "content_model": null
+}

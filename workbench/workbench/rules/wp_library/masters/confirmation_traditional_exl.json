@@ -1,0 +1,195 @@
+{
+  "schema": "wp-master/1",
+  "id": "confirmation_traditional",
+  "name": "往来款项函询情况表(传统格式)",
+  "engine": "exl",
+  "category": "可选格式的询证函",
+  "kind": "confirmation_letter",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "往来款项函询情况表(传统格式).exl.XML",
+    "master": "往来款项函询情况表(传统格式).exl",
+    "evb": null,
+    "xml_sha256": "22bbfb5a70fbcfc9612c7e97a2c240470753c3828850be990621f61561a70413",
+    "master_bytes": 19375
+  },
+  "workpaper": {
+    "ID": "1480",
+    "Folder": "ParentZC",
+    "sName": "模板科目函询情况表",
+    "iType": "3",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Exl\\往来款项函询情况表(传统格式).exl",
+    "iPosition": "1",
+    "BuildIn": "False",
+    "IndexNo": "111-1"
+  },
+  "generate_def": {
+    "WorkPaperID": "1480",
+    "SubAreaName": "往来询证函",
+    "iType": "-1",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "Filtered": "False",
+    "FilterNum": "0",
+    "SaveExternal": "False",
+    "KeepFormula": "False"
+  },
+  "relation_set": [
+    {
+      "key": "第1列",
+      "source": ""
+    },
+    {
+      "key": "第2列",
+      "source": ""
+    },
+    {
+      "key": "第3列",
+      "source": ""
+    }
+  ],
+  "check_formulas": [],
+  "check_formula_count": 0,
+  "cross_check": {
+    "relation_columns": 3,
+    "binary_bound_columns": 4,
+    "note": "XML RelationSet 记录**可见表格列位**（如第3列=46），二进制扫描记录**命名列绑定**（如 SYH/DWMC）；两者语义不同，均原样保留。"
+  },
+  "evb_inline_bytes": 3529,
+  "evb_inline_sha256": "91ab1236f16b238aa8d4dabed72087214cf4af2745e8eaf2429507484b20dc01",
+  "columns": [
+    {
+      "seq": 1,
+      "name": "BBRQ",
+      "role": "report_date",
+      "byte_offset": 6817
+    },
+    {
+      "seq": 2,
+      "name": "CombineSTR",
+      "role": "combined_label",
+      "byte_offset": 6833
+    },
+    {
+      "seq": 3,
+      "name": "DQKM",
+      "role": "account_code",
+      "byte_offset": 6855
+    },
+    {
+      "seq": 4,
+      "name": "DWMC",
+      "role": "entity_name",
+      "byte_offset": 6871
+    }
+  ],
+  "regions": [
+    {
+      "name": "FHR",
+      "row": 4,
+      "col": 5,
+      "byte_offset": 6949
+    },
+    {
+      "name": "FHRQ",
+      "row": 4,
+      "col": 7,
+      "byte_offset": 6976
+    },
+    {
+      "name": "SYH",
+      "row": 2,
+      "col": 5,
+      "byte_offset": 7004
+    },
+    {
+      "name": "ZXR",
+      "row": 3,
+      "col": 5,
+      "byte_offset": 7031
+    },
+    {
+      "name": "ZXRQ",
+      "row": 3,
+      "col": 7,
+      "byte_offset": 7058
+    }
+  ],
+  "header_texts": [
+    "往来款项函证汇总表",
+    "往来款项函证汇总表（续）",
+    "页，共",
+    "审计底稿软件打印",
+    "索引号:",
+    "审计项目名称",
+    "模板科目",
+    "复核人:",
+    "日期:",
+    "函证情况列表",
+    "回函确认金额",
+    "替代程序",
+    "对不符事项查明差异原因、执行审计程序",
+    "日期",
+    "凭证号",
+    "备注",
+    "其他测试（检查销售合同、销售发票、和发货记录、被审计单位与客户函电记录等）",
+    "本单位与贵单位的往来账项列示如下：",
+    "贵单位欠",
+    "本函仅为复核账目之用，并非催款结算。若款项在上述日期之后已经付清，仍请及时函复为盼",
+    "结论："
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ"
+  ],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "ok",
+    "relation_set": "ok",
+    "check_formulas": "none",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "byte_range": [
+        0,
+        6817
+      ],
+      "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+    },
+    {
+      "byte_range": [
+        7122,
+        19375
+      ],
+      "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+    },
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

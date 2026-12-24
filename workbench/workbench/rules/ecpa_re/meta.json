@@ -1,0 +1,82 @@
+{
+  "schema_version": "ecpa-re/1",
+  "generated_at": "2026-10-19T19:25:16+08:00",
+  "generator": "scripts/build_ecpa_semantics.py",
+  "source_binary": {
+    "path": "02_extracted/3_app/eCPAWorkpaper.exe",
+    "size": 5273360,
+    "sha256": ""
+  },
+  "engine": {
+    "generator_version": "semi-vb-port/1.0",
+    "disassembler": "v6"
+  },
+  "files": {
+    "field_codes.json": {
+      "count": 70,
+      "sha256": "591f04a7074550ece36bf92d8229cf4542af03f5b04dd7955eee51b2f9ebdf09"
+    },
+    "proc_names.json": {
+      "count": 2592,
+      "sha256": "a3065dd86729c4294a452a3287be6c1686f39ec5c3af11b951d093da3589ca79"
+    },
+    "control_map.json": {
+      "count": 1591,
+      "sha256": "c1a5f7b377b2e6d64bb8a91fd1ad4e1f7002a94ec3d87ac07d069b290b8e8037"
+    },
+    "type_members.json": {
+      "count": 4279,
+      "sha256": "219e8d523645c7457c4a13d4fc020e7d81c94ce74db49cbcea4486886e32ff99"
+    }
+  },
+  "metrics": {
+    "procedures": 4114,
+    "instructions": 709450,
+    "unknown_opcode_rate": 0.0073,
+    "exitproc_coverage": 0.9674,
+    "branch_target_consistency": 0.9981,
+    "property_resolution_rate": 0.6441,
+    "control_resolution_rate": 0.849,
+    "procedure_name_rate": 0.6301,
+    "field_codes": 70,
+    "field_codes_missing": 0,
+    "proc_named": 2592,
+    "proc_active": 4114,
+    "controls": 1591,
+    "forms_with_controls": 135,
+    "type_members": 4279
+  },
+  "stats": {
+    "field_codes": {
+      "total": 70,
+      "categories": 12,
+      "by_category": {
+        "调整": 8,
+        "财务报表": 10,
+        "基本信息": 5,
+        "系统": 6,
+        "现金流": 4,
+        "发生额": 2,
+        "上年同期": 9,
+        "上年同期A": 8,
+        "上年同期SQ": 2,
+        "eCPA-builtin": 7,
+        "利润表": 8,
+        "底稿": 1
+      },
+      "missing_impls": []
+    },
+    "proc_names": {
+      "total": 2592,
+      "member": 1630,
+      "event": 962
+    },
+    "controls": {
+      "forms": 135,
+      "controls": 1591
+    },
+    "type_members": {
+      "total": 4279
+    }
+  }
+}

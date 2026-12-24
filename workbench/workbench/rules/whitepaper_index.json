@@ -1,0 +1,220 @@
+{
+ "schema": "workbench/whitepaper_corpus@1",
+ "chunks": 4011,
+ "chars": 1307604,
+ "by_appendix": {
+  "全科目": 806,
+  "正文": 473,
+  "资料核查": 28,
+  "附录A": 18,
+  "附录A.1": 53,
+  "附录A.10": 5,
+  "附录A.11": 2068,
+  "附录A.12": 71,
+  "附录A.13": 33,
+  "附录A.14": 125,
+  "附录A.2": 27,
+  "附录A.3": 32,
+  "附录A.4": 13,
+  "附录A.5": 33,
+  "附录A.6": 37,
+  "附录A.7": 29,
+  "附录A.8": 18,
+  "附录A.9": 19,
+  "附录B": 30,
+  "附录C": 16,
+  "附录D": 3,
+  "附录E": 2,
+  "附录F": 2,
+  "附录G": 23,
+  "附录H": 2,
+  "附录I": 44,
+  "附录X": 1
+ },
+ "sources": [
+  {
+   "file": "AuditPine_白皮书_v6.0.md",
+   "version": "v6.0",
+   "appendix": "正文",
+   "bytes": 386305,
+   "chunks": 552,
+   "status": "ok"
+  },
+  {
+   "file": "AuditPine_白皮书_v5.0.md",
+   "version": "v5.0",
+   "appendix": "正文",
+   "bytes": 380582,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.1_行业知识库.md",
+   "version": "v5.0",
+   "appendix": "附录A.1",
+   "bytes": 48437,
+   "chunks": 52,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.2_资料核查指令库.md",
+   "version": "v5.0",
+   "appendix": "附录A.2",
+   "bytes": 23813,
+   "chunks": 24,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.3_22项勾稽校验规则.md",
+   "version": "v5.0",
+   "appendix": "附录A.3",
+   "bytes": 12514,
+   "chunks": 27,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.4_会计政策问卷模板.md",
+   "version": "v5.0",
+   "appendix": "附录A.4",
+   "bytes": 15856,
+   "chunks": 13,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.5_审计结论模板库.md",
+   "version": "v5.0",
+   "appendix": "附录A.5",
+   "bytes": 12066,
+   "chunks": 25,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.6_调整分录常见场景参考.md",
+   "version": "v5.0",
+   "appendix": "附录A.6",
+   "bytes": 16962,
+   "chunks": 36,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.7_账套获取技术参考.md",
+   "version": "v5.0",
+   "appendix": "附录A.7",
+   "bytes": 20592,
+   "chunks": 28,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.8_标准数据结构参考.md",
+   "version": "v5.0",
+   "appendix": "附录A.8",
+   "bytes": 8789,
+   "chunks": 18,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.9_科目映射规则参考.md",
+   "version": "v5.0",
+   "appendix": "附录A.9",
+   "bytes": 19004,
+   "chunks": 18,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.10_全科目操作指南.md",
+   "version": "v5.0",
+   "appendix": "附录A.10",
+   "bytes": 1842,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.11_底稿撰写操作手册.md",
+   "version": "v5.0",
+   "appendix": "附录A.11",
+   "bytes": 1120507,
+   "chunks": 2064,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.12_特定程序底稿模板.md",
+   "version": "v5.0",
+   "appendix": "附录A.12",
+   "bytes": 55100,
+   "chunks": 68,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.13_审计引擎驱动底稿工作表规范.md",
+   "version": "v5.0",
+   "appendix": "附录A.13",
+   "bytes": 40822,
+   "chunks": 30,
+   "status": "ok"
+  },
+  {
+   "file": "附录A.14_全科目底稿工作表规范_宝光所参照.md",
+   "version": "v5.0",
+   "appendix": "附录A.14",
+   "bytes": 169397,
+   "chunks": 125,
+   "status": "ok"
+  },
+  {
+   "file": "附录B_Agent团队架构与通信协议.md",
+   "version": "v5.0",
+   "appendix": "附录B",
+   "bytes": 21305,
+   "chunks": 25,
+   "status": "ok"
+  },
+  {
+   "file": "附录C_底稿数据模型JSONSchema.md",
+   "version": "v5.0",
+   "appendix": "附录C",
+   "bytes": 16614,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "file": "附录G_审计准则索引.md",
+   "version": "v5.0",
+   "appendix": "附录G",
+   "bytes": 18921,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "file": "附录I_财务报表附注撰写参考.md",
+   "version": "v5.0",
+   "appendix": "附录I",
+   "bytes": 21909,
+   "chunks": 42,
+   "status": "ok"
+  },
+  {
+   "file": "资料清单AI核查逻辑设计.md",
+   "version": "v5.0",
+   "appendix": "资料核查",
+   "bytes": 32468,
+   "chunks": 28,
+   "status": "ok"
+  },
+  {
+   "file": "东林操作系统_全科目操作指南_最终版.md",
+   "version": "v5.0",
+   "appendix": "全科目",
+   "bytes": 64884,
+   "chunks": 112,
+   "status": "ok"
+  },
+  {
+   "file": "东林操作系统_VBA与勾稽关系全集.md",
+   "version": "v5.0",
+   "appendix": "全科目",
+   "bytes": 513063,
+   "chunks": 700,
+   "status": "ok"
+  }
+ ]
+}

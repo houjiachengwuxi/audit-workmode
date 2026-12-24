@@ -1,0 +1,80 @@
+{
+  "schema": "wp-master/1",
+  "id": "voucher_custom",
+  "name": "模板科目凭证抽查表(自选列)",
+  "engine": "xls",
+  "category": "可选格式的凭证抽查表",
+  "kind": "voucher_test",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "模板科目凭证抽查表(自选列).xls.XML",
+    "master": "模板科目凭证抽查表(自选列).xls",
+    "evb": "模板科目凭证抽查表(自选列).xls.evb",
+    "xml_sha256": "d8e4c350d1577b7a6eb794d688b2b373119f976d52dbf53bd88ee0cb6774727b",
+    "master_bytes": 12800
+  },
+  "workpaper": {
+    "ID": "1366",
+    "Folder": "ParentZC",
+    "sName": "{Name}",
+    "iType": "1",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Excel\\模板科目凭证抽查表(自选列).xls",
+    "iPosition": "6",
+    "BuildIn": "False",
+    "IndexNo": "11116"
+  },
+  "generate_def": {
+    "WorkPaperID": "1366",
+    "SubAreaName": "凭证抽查表",
+    "iType": "-1",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "3",
+    "Filtered": "False",
+    "FilterNum": "2",
+    "SaveExternal": "False",
+    "KeepFormula": "False",
+    "AreaName": ""
+  },
+  "relation_set": [],
+  "check_formulas": [],
+  "check_formula_count": 0,
+  "cross_check": {},
+  "evb_inline_bytes": 360,
+  "evb_inline_sha256": "3a81e036eb5bd484a8bbd5332ca8c1ac2c94b00262e741f3560b972b4a6dcd66",
+  "columns": [],
+  "regions": [],
+  "header_texts": [],
+  "signature_slots": [],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "not_parsed_xls",
+    "relation_set": "unparsed",
+    "check_formulas": "none",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

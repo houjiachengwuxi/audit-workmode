@@ -1,0 +1,56 @@
+{
+  "schema": "wp-template-base/1",
+  "id": "ecpa__外汇收支情况表",
+  "name": "外汇收支情况表",
+  "kind": "other",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "xml": "外汇收支情况表.exl.XML",
+    "xml_sha256": "80cbd09b2845c777ec54312f6adbfc43b437bbc0b2ce53248a9024d967b03e11",
+    "xls": "外汇收支情况表.xls",
+    "xls_sha256": null,
+    "root": "[local-path-omitted]"
+  },
+  "ecpa": {
+    "workpaper_id": "1525",
+    "folder": "[Ask]",
+    "i_type": "0",
+    "audit_item": null,
+    "index_no": null,
+    "i_position": "6",
+    "sub_area": null,
+    "head_row": null,
+    "foot_row": null,
+    "keep_formula": null
+  },
+  "columns": [],
+  "columns_source": null,
+  "check_formulas": [],
+  "layout": null,
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ"
+  ],
+  "parse_status": {
+    "structure": "ok",
+    "columns": "not_defined",
+    "layout": "missing",
+    "merges": "none",
+    "checks": "not_defined"
+  },
+  "unparsed": [
+    {
+      "kind": "layout",
+      "reason": "RuntimeError: xlrd 无法读取该 .xls（FormulaError: ERROR *** Token 0x2d (AreaN) found in NAME formula）；版式与合并单元格不可用，结构定义仍可单独使用"
+    }
+  ]
+}

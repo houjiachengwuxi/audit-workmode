@@ -1,0 +1,6607 @@
+{
+  "schema": "wp-template-base/1",
+  "suite": "★2017小企业(VIP)模板★",
+  "archive": "企业准则底稿1.zip",
+  "root": "<unpacked>",
+  "master_count": 47,
+  "pending_count": 0,
+  "coverage": {
+    "voucher_test": 9,
+    "audit": 11,
+    "detail": 11,
+    "review": 4,
+    "confirmation": 2,
+    "count": 1,
+    "inspection": 2,
+    "measurement": 4,
+    "analysis_program": 3
+  },
+  "masters": [
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__专项应付款凭证抽查表",
+      "name": "专项应付款凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\专项应付款\\专项应付款凭证抽查表.exl",
+        "exl_sha256": "253f254fa0a02f82f7cf46efb7b81bcafabb9cf5f629c8ee70d81c9eb6ef226d"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 5,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3405
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3432
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3493
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3521
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3548
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3575
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3230
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3639,
+            8200
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__专项应付款审定表",
+      "name": "专项应付款审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\专项应付款\\专项应付款审定表.exl",
+        "exl_sha256": "6733fd0d5c8919137906d1c6e87e56c642d84d920e38fa1ddae313517cb652d8"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3259
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 3286
+        },
+        {
+          "name": "SJJL",
+          "row": 27,
+          "col": 1,
+          "byte_offset": 3314
+        },
+        {
+          "name": "SJSM",
+          "row": 26,
+          "col": 0,
+          "byte_offset": 3342
+        },
+        {
+          "name": "SJTZ",
+          "row": 26,
+          "col": 5,
+          "byte_offset": 3370
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3398
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3425
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3452
+        },
+        {
+          "name": "pe",
+          "row": 24,
+          "col": 6,
+          "byte_offset": 3488
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3151
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3552,
+            8954
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__专项应付款明细表",
+      "name": "专项应付款明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\专项应付款\\专项应付款明细表.exl",
+        "exl_sha256": "81abd857b56ec13501b7209221659b782223c2b15056c1fc920b1a6e15cf6f01"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 5,
+          "byte_offset": 3111
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 3138
+        },
+        {
+          "name": "SJSM",
+          "row": 32,
+          "col": 0,
+          "byte_offset": 3166
+        },
+        {
+          "name": "SJTZ",
+          "row": 32,
+          "col": 3,
+          "byte_offset": 3194
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 5,
+          "byte_offset": 3222
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 5,
+          "byte_offset": 3249
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 3276
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2935
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3340,
+            8752
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融负债凭证抽查表",
+      "name": "交易性金融负债凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融负债\\交易性金融负债凭证抽查表.exl",
+        "exl_sha256": "61c9233b00157b8d3ad60d3a24444011a004e29b87f4aab0c34ade783ce6b5a9"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3262
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3289
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3350
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3378
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3405
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3432
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3100
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3496,
+            8080
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融负债审定表",
+      "name": "交易性金融负债审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融负债\\交易性金融负债审定表.exl",
+        "exl_sha256": "91d21bac71b03fa145266d93b88631b7ebf093c56b14ca8bcaf72327aea778a6"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3011
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 3038
+        },
+        {
+          "name": "SJJL",
+          "row": 24,
+          "col": 1,
+          "byte_offset": 3099
+        },
+        {
+          "name": "SJSM",
+          "row": 23,
+          "col": 0,
+          "byte_offset": 3127
+        },
+        {
+          "name": "SJTZ",
+          "row": 23,
+          "col": 5,
+          "byte_offset": 3155
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3183
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3210
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3237
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2867
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3301,
+            8064
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融负债明细表",
+      "name": "交易性金融负债明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融负债\\交易性金融负债明细表.exl",
+        "exl_sha256": "c71bcb0d0cb514776851f2ebf2ce5eded878cfeb56e7de0467704433124fc7e9"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 5,
+          "byte_offset": 2725
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 2752
+        },
+        {
+          "name": "SJSM",
+          "row": 21,
+          "col": 0,
+          "byte_offset": 2780
+        },
+        {
+          "name": "SJTZ",
+          "row": 21,
+          "col": 3,
+          "byte_offset": 2808
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 5,
+          "byte_offset": 2836
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 5,
+          "byte_offset": 2863
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 2890
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2605
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2954,
+            6827
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融资产公允价值复核表",
+      "name": "交易性金融资产公允价值复核表",
+      "kind": "review",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融资产\\交易性金融资产公允价值复核表.exl",
+        "exl_sha256": "ef1b140b9ffd3fe143499846854b4c7051b9485fd634bae7550a189db7a66728"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 2616
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 9,
+          "byte_offset": 2643
+        },
+        {
+          "name": "SJSM",
+          "row": 25,
+          "col": 0,
+          "byte_offset": 2671
+        },
+        {
+          "name": "SJTZ",
+          "row": 25,
+          "col": 5,
+          "byte_offset": 2699
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 7,
+          "byte_offset": 2727
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 2754
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 9,
+          "byte_offset": 2781
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2508
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2845,
+            7742
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融资产凭证抽查表",
+      "name": "交易性金融资产凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融资产\\交易性金融资产凭证抽查表.exl",
+        "exl_sha256": "a88fba8345a5d607715383ed72612da1fe084cd40c86cc093e8ab4b42ce98ec7"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 3557
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 12,
+          "byte_offset": 3584
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3645
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 7,
+          "byte_offset": 3673
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 3700
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 12,
+          "byte_offset": 3727
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3395
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3791,
+            8460
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融资产函证情况汇总表",
+      "name": "交易性金融资产函证情况汇总表",
+      "kind": "confirmation",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融资产\\交易性金融资产函证情况汇总表.exl",
+        "exl_sha256": "d0965f27180288f38578868659b2b52b27a1b3810aa4f7d3b914be8539cda980"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 2822
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 10,
+          "byte_offset": 2849
+        },
+        {
+          "name": "SJSM",
+          "row": 20,
+          "col": 0,
+          "byte_offset": 2877
+        },
+        {
+          "name": "SJTZ",
+          "row": 20,
+          "col": 5,
+          "byte_offset": 2905
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 8,
+          "byte_offset": 2933
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 2960
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 10,
+          "byte_offset": 2987
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2714
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3051,
+            6366
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融资产审定表",
+      "name": "交易性金融资产审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融资产\\交易性金融资产审定表.exl",
+        "exl_sha256": "6f016dc8e74817b6d78c98351c02c50dc1337910e601dc899faafe45b56991e1"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3062
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 3089
+        },
+        {
+          "name": "SJJL",
+          "row": 23,
+          "col": 1,
+          "byte_offset": 3150
+        },
+        {
+          "name": "SJSM",
+          "row": 22,
+          "col": 0,
+          "byte_offset": 3178
+        },
+        {
+          "name": "SJTZ",
+          "row": 22,
+          "col": 5,
+          "byte_offset": 3206
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3234
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3261
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3288
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2906
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3352,
+            8156
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融资产明细表",
+      "name": "交易性金融资产明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融资产\\交易性金融资产明细表.exl",
+        "exl_sha256": "a0eda35aeb06889ab7efa5b3eb131e18c5e23869bca3e0fcaeedcc0b233e21b1"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 4,
+          "byte_offset": 2671
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2698
+        },
+        {
+          "name": "SJSM",
+          "row": 32,
+          "col": 0,
+          "byte_offset": 2726
+        },
+        {
+          "name": "SJTZ",
+          "row": 32,
+          "col": 3,
+          "byte_offset": 2754
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 4,
+          "byte_offset": 2782
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 4,
+          "byte_offset": 2809
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 2836
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2539
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2900,
+            7089
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__交易性金融资产监盘表",
+      "name": "交易性金融资产监盘表",
+      "kind": "count",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融资产\\交易性金融资产监盘表.exl",
+        "exl_sha256": "6039255df55a4c8028455ff677c3d9c0b3e37d0957b8acc6e0148b2b84ba8a2c"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 3,
+          "col": 15,
+          "byte_offset": 3056
+        },
+        {
+          "name": "FHRQ",
+          "row": 3,
+          "col": 17,
+          "byte_offset": 3083
+        },
+        {
+          "name": "SJSM",
+          "row": 26,
+          "col": 0,
+          "byte_offset": 3111
+        },
+        {
+          "name": "SJTZ",
+          "row": 26,
+          "col": 9,
+          "byte_offset": 3139
+        },
+        {
+          "name": "SYH",
+          "row": 1,
+          "col": 15,
+          "byte_offset": 3167
+        },
+        {
+          "name": "ZXR",
+          "row": 2,
+          "col": 15,
+          "byte_offset": 3194
+        },
+        {
+          "name": "ZXRQ",
+          "row": 2,
+          "col": 17,
+          "byte_offset": 3221
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2948
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3285,
+            7343
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__证券投资询证函",
+      "name": "证券投资询证函",
+      "kind": "confirmation",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\交易性金融资产\\证券投资询证函.exl",
+        "exl_sha256": "3ac98786c96a111a133ac90429234af46a65759703225ed79e7aadd84031028b"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3718
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3750,
+            8379
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__公允价值变动损益凭证抽查表",
+      "name": "公允价值变动损益凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": true,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\公允价值变动损益\\公允价值变动损益凭证抽查表.exl",
+        "exl_sha256": "5917c61575df0427e675c6d053f37ac03895c233489be92ba89884b8dbb990ae"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3262
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3289
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3350
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3378
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3405
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3432
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3100
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3496,
+            8065
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__公允价值变动损益审定表",
+      "name": "公允价值变动损益审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": true,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\公允价值变动损益\\公允价值变动损益审定表.exl",
+        "exl_sha256": "ddbb6783b283fd8fee69ffb4f6d2c7ed3f0d9bca6ce4dc4ba2425ac8bc625a34"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 4,
+          "byte_offset": 2863
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2890
+        },
+        {
+          "name": "SJJL",
+          "row": 27,
+          "col": 1,
+          "byte_offset": 2951
+        },
+        {
+          "name": "SJSM",
+          "row": 26,
+          "col": 0,
+          "byte_offset": 2979
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 4,
+          "byte_offset": 3035
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 4,
+          "byte_offset": 3062
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3089
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2731
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3153,
+            7440
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__可供出售金融资产审定表",
+      "name": "可供出售金融资产审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\可供出售金融资产\\可供出售金融资产审定表.exl",
+        "exl_sha256": "6128a507aa69486f5f44748d982b3854dcba63f821d57c5780fa81e2f3270952"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2999
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 3026
+        },
+        {
+          "name": "SJJL",
+          "row": 24,
+          "col": 1,
+          "byte_offset": 3087
+        },
+        {
+          "name": "SJSM",
+          "row": 23,
+          "col": 0,
+          "byte_offset": 3115
+        },
+        {
+          "name": "SJTZ",
+          "row": 23,
+          "col": 5,
+          "byte_offset": 3143
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3171
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3198
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3225
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2867
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3289,
+            8050
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__可供出售金融资产明细表",
+      "name": "可供出售金融资产明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\可供出售金融资产\\可供出售金融资产明细表.exl",
+        "exl_sha256": "3dfb11877860c34728672cf86ac6d466f30bbbdbf2a1087fc931726f77d593ab"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 5,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 4,
+          "byte_offset": 2605
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2632
+        },
+        {
+          "name": "SJSM",
+          "row": 32,
+          "col": 0,
+          "byte_offset": 2660
+        },
+        {
+          "name": "SJTZ",
+          "row": 32,
+          "col": 3,
+          "byte_offset": 2688
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 4,
+          "byte_offset": 2716
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 4,
+          "byte_offset": 2743
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 2770
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2464
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2834,
+            6609
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__商誉凭证抽查表",
+      "name": "商誉凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\商誉\\商誉凭证抽查表.exl",
+        "exl_sha256": "0a1af93799ab38e9bef4d99662670fa9aac171ad01601f362cbade2cc2133e5a"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3262
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3289
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3350
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3378
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3405
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3432
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3100
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3496,
+            8041
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__商誉审定表",
+      "name": "商誉审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\商誉\\商誉审定表.exl",
+        "exl_sha256": "829ef2d7d90298b88d265f7032539ac534e070371ba1c64db8d787a4d6bd9818"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2951
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 2978
+        },
+        {
+          "name": "SJJL",
+          "row": 26,
+          "col": 1,
+          "byte_offset": 3068
+        },
+        {
+          "name": "SJSM",
+          "row": 25,
+          "col": 0,
+          "byte_offset": 3096
+        },
+        {
+          "name": "SJTZ",
+          "row": 25,
+          "col": 5,
+          "byte_offset": 3124
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3152
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3179
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3206
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2819
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3270,
+            9132
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__商誉明细表",
+      "name": "商誉明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\商誉\\商誉明细表.exl",
+        "exl_sha256": "c994cad252ced6a38f25c88b3134c791bc530d2c30e3dc8cbc9bdbf8383c522d"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 4,
+          "byte_offset": 2471
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2498
+        },
+        {
+          "name": "SJSM",
+          "row": 31,
+          "col": 0,
+          "byte_offset": 2526
+        },
+        {
+          "name": "SJTZ",
+          "row": 31,
+          "col": 3,
+          "byte_offset": 2554
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 4,
+          "byte_offset": 2582
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 4,
+          "byte_offset": 2609
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 2636
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2351
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2700,
+            6370
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__在建工程减少检查表",
+      "name": "在建工程减少检查表",
+      "kind": "inspection",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\在建工程\\在建工程减少检查表.exl",
+        "exl_sha256": "5baa959ec9209222ff313ee88fa87f53f42e41aca82d05a135aabf70ce2da519"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 12,
+          "byte_offset": 3179
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 15,
+          "byte_offset": 3206
+        },
+        {
+          "name": "SJSM",
+          "row": 20,
+          "col": 0,
+          "byte_offset": 3267
+        },
+        {
+          "name": "SJTZ",
+          "row": 20,
+          "col": 8,
+          "byte_offset": 3295
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 12,
+          "byte_offset": 3323
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 12,
+          "byte_offset": 3350
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 15,
+          "byte_offset": 3377
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3029
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3441,
+            8153
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产与自用房地产互转审核表（公允价值模式）",
+      "name": "投资性房地产与自用房地产互转审核表（公允价值模式）",
+      "kind": "review",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产与自用房地产互转审核表（公允价值模式）.exl",
+        "exl_sha256": "c87d693e4a0173abed1ec59555c7af87e78a2d7ff8196195992384be0dd946fb"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 2813
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 9,
+          "byte_offset": 2840
+        },
+        {
+          "name": "SJSM",
+          "row": 16,
+          "col": 0,
+          "byte_offset": 2868
+        },
+        {
+          "name": "SJTZ",
+          "row": 16,
+          "col": 5,
+          "byte_offset": 2896
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 7,
+          "byte_offset": 2924
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 2951
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 9,
+          "byte_offset": 2978
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2705
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3042,
+            7246
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产与自用房地产互转审核表（成本模式）",
+      "name": "投资性房地产与自用房地产互转审核表（成本模式）",
+      "kind": "review",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产与自用房地产互转审核表（成本模式）.exl",
+        "exl_sha256": "81401ee792fad7803ef3dd5cdf2ecb7bf0b8997c66ae2b3f114f5ceec6594bc4"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 2677
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 9,
+          "byte_offset": 2704
+        },
+        {
+          "name": "SJSM",
+          "row": 21,
+          "col": 0,
+          "byte_offset": 2732
+        },
+        {
+          "name": "SJTZ",
+          "row": 21,
+          "col": 5,
+          "byte_offset": 2760
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 7,
+          "byte_offset": 2788
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 2815
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 9,
+          "byte_offset": 2842
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2569
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2906,
+            6652
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产产权证明核对表",
+      "name": "投资性房地产产权证明核对表",
+      "kind": "inspection",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产产权证明核对表.exl",
+        "exl_sha256": "e753d047a23dec23f16e1770a469e01c07d7078562f69216a90a41b65f38bfab"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3016
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 13,
+          "byte_offset": 3043
+        },
+        {
+          "name": "SJSM",
+          "row": 19,
+          "col": 0,
+          "byte_offset": 3071
+        },
+        {
+          "name": "SJTZ",
+          "row": 19,
+          "col": 8,
+          "byte_offset": 3099
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 11,
+          "byte_offset": 3127
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3154
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 13,
+          "byte_offset": 3181
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2872
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3245,
+            6718
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产公允价值复核表",
+      "name": "投资性房地产公允价值复核表",
+      "kind": "review",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产公允价值复核表.exl",
+        "exl_sha256": "ce39100a8eac7f4c9adf149a0564a5477dbd1480d217807f25fb091dbb56dd2a"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 2747
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 9,
+          "byte_offset": 2774
+        },
+        {
+          "name": "SJSM",
+          "row": 17,
+          "col": 0,
+          "byte_offset": 2802
+        },
+        {
+          "name": "SJTZ",
+          "row": 17,
+          "col": 5,
+          "byte_offset": 2830
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 7,
+          "byte_offset": 2858
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 2885
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 9,
+          "byte_offset": 2912
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2603
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2976,
+            6821
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产凭证抽查表",
+      "name": "投资性房地产凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产凭证抽查表.exl",
+        "exl_sha256": "081091719abd22a9143d099f9bcc608df082e9227dfa2543558908a89e895419"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3262
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3289
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3350
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3378
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3405
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3432
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3100
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3496,
+            8093
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产审定表",
+      "name": "投资性房地产审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产审定表.exl",
+        "exl_sha256": "a72c7a0ce838fac346a229da3b6a5487781171c042b2387ec05c483c432da259"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3251
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 3278
+        },
+        {
+          "name": "SJJL",
+          "row": 28,
+          "col": 1,
+          "byte_offset": 3372
+        },
+        {
+          "name": "SJSM",
+          "row": 27,
+          "col": 0,
+          "byte_offset": 3400
+        },
+        {
+          "name": "SJTZ",
+          "row": 27,
+          "col": 5,
+          "byte_offset": 3428
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3456
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3483
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3510
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3125
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3574,
+            7369
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产明细变动表（公允价值模式）",
+      "name": "投资性房地产明细变动表（公允价值模式）",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产明细变动表（公允价值模式）.exl",
+        "exl_sha256": "2e27530f313f9182925f514d3cc84c984027cf4ccd8b8815d191a0725d34183a"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 3,
+          "byte_offset": 2531
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 5,
+          "byte_offset": 2558
+        },
+        {
+          "name": "SJSM",
+          "row": 29,
+          "col": 0,
+          "byte_offset": 2586
+        },
+        {
+          "name": "SJTZ",
+          "row": 29,
+          "col": 2,
+          "byte_offset": 2614
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 3,
+          "byte_offset": 2642
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 3,
+          "byte_offset": 2669
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 5,
+          "byte_offset": 2696
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2411
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2760,
+            6395
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产明细变动表（成本模式）",
+      "name": "投资性房地产明细变动表（成本模式）",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产明细变动表（成本模式）.exl",
+        "exl_sha256": "598158c7ab6829578df31c210ffa29bbb276fd7acc81ac4aa0c083c03f4bd772"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 3,
+          "byte_offset": 2501
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 5,
+          "byte_offset": 2528
+        },
+        {
+          "name": "SJSM",
+          "row": 31,
+          "col": 0,
+          "byte_offset": 2556
+        },
+        {
+          "name": "SJTZ",
+          "row": 31,
+          "col": 2,
+          "byte_offset": 2584
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 3,
+          "byte_offset": 2612
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 3,
+          "byte_offset": 2639
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 5,
+          "byte_offset": 2666
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2381
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2730,
+            6568
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__投资性房地产租金收入测算表",
+      "name": "投资性房地产租金收入测算表",
+      "kind": "measurement",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\投资性房地产\\投资性房地产租金收入测算表.exl",
+        "exl_sha256": "2e5728fa258635f775583749ff16c12653dff617f7ea48a67338c5586e891edd"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 2687
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 10,
+          "byte_offset": 2714
+        },
+        {
+          "name": "SJSM",
+          "row": 17,
+          "col": 0,
+          "byte_offset": 2775
+        },
+        {
+          "name": "SJTZ",
+          "row": 17,
+          "col": 5,
+          "byte_offset": 2803
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 8,
+          "byte_offset": 2831
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 2858
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 10,
+          "byte_offset": 2885
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2579
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2949,
+            7128
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__持有至到期投资--债券投资利息测算表",
+      "name": "持有至到期投资--债券投资利息测算表",
+      "kind": "measurement",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\持有至到期投资\\持有至到期投资--债券投资利息测算表.exl",
+        "exl_sha256": "5cd4602854a69690f8d27da89daa8582f6c1c5e1e5b974c6e03122fb10930221"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 2925
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 13,
+          "byte_offset": 2952
+        },
+        {
+          "name": "SJSM",
+          "row": 22,
+          "col": 0,
+          "byte_offset": 2980
+        },
+        {
+          "name": "SJTZ",
+          "row": 22,
+          "col": 7,
+          "byte_offset": 3008
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 11,
+          "byte_offset": 3036
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3063
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 13,
+          "byte_offset": 3090
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2817
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3154,
+            9220
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__持有至到期投资审定表",
+      "name": "持有至到期投资审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\持有至到期投资\\持有至到期投资审定表.exl",
+        "exl_sha256": "1bb1f31303285575241e1063185f46796f6e0992c64325905a3bf90c63f774d9"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2987
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 3014
+        },
+        {
+          "name": "SJJL",
+          "row": 24,
+          "col": 1,
+          "byte_offset": 3075
+        },
+        {
+          "name": "SJSM",
+          "row": 23,
+          "col": 0,
+          "byte_offset": 3103
+        },
+        {
+          "name": "SJTZ",
+          "row": 23,
+          "col": 5,
+          "byte_offset": 3131
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3159
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3186
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3213
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2867
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3277,
+            7747
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__持有至到期投资明细表",
+      "name": "持有至到期投资明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\持有至到期投资\\持有至到期投资明细表.exl",
+        "exl_sha256": "84e5569fd0c4d80c86d27257a24fa06570ecb4dd582f4c6e5b13a458d6309593"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 2428
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 9,
+          "byte_offset": 2455
+        },
+        {
+          "name": "SJSM",
+          "row": 21,
+          "col": 0,
+          "byte_offset": 2483
+        },
+        {
+          "name": "SJTZ",
+          "row": 21,
+          "col": 5,
+          "byte_offset": 2511
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 7,
+          "byte_offset": 2539
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 2566
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 9,
+          "byte_offset": 2593
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2308
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2657,
+            6507
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__资产减值损失凭证抽查表",
+      "name": "资产减值损失凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\资产减值损失\\资产减值损失凭证抽查表.exl",
+        "exl_sha256": "b6b06c37cdb6808efd5dbd97b0746983819bb4b83e3148fe8cc29119f79e8957"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3262
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3289
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3350
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3378
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3405
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3432
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3100
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3496,
+            8057
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__资产减值损失审定表",
+      "name": "资产减值损失审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\资产减值损失\\资产减值损失审定表.exl",
+        "exl_sha256": "ebc894251dba99eb2e8f97b11063e1137f5935ae3bae33277d0dc924ead62b16"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 4,
+          "byte_offset": 2905
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2932
+        },
+        {
+          "name": "SJJL",
+          "row": 27,
+          "col": 1,
+          "byte_offset": 2993
+        },
+        {
+          "name": "SJSM",
+          "row": 26,
+          "col": 0,
+          "byte_offset": 3021
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 4,
+          "byte_offset": 3077
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 4,
+          "byte_offset": 3104
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3131
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2749
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3195,
+            7853
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__递延所得税审定表",
+      "name": "递延所得税审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\递延所得税资产负债\\递延所得税审定表.exl",
+        "exl_sha256": "e117b3e228bbc28f11ccca5a85bf1957d692535ffb11bc5b600f9dcf39d68966"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "pe",
+          "row": 22,
+          "col": 6,
+          "byte_offset": 3395
+        },
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3675
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 3702
+        },
+        {
+          "name": "SJSM",
+          "row": 24,
+          "col": 0,
+          "byte_offset": 3791
+        },
+        {
+          "name": "SJTZ",
+          "row": 24,
+          "col": 5,
+          "byte_offset": 3819
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3847
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3874
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3901
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3251
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3965,
+            8937
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__递延所得税明细表",
+      "name": "递延所得税明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\递延所得税资产负债\\递延所得税明细表.exl",
+        "exl_sha256": "057d7939a0a63769d5ec2da7633189ec3efe904302c890b807858f2969e5bf6a"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 3,
+          "byte_offset": 2991
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 5,
+          "byte_offset": 3018
+        },
+        {
+          "name": "SJSM",
+          "row": 30,
+          "col": 0,
+          "byte_offset": 3046
+        },
+        {
+          "name": "SJTZ",
+          "row": 30,
+          "col": 3,
+          "byte_offset": 3074
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 3,
+          "byte_offset": 3102
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 3,
+          "byte_offset": 3129
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 5,
+          "byte_offset": 3156
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2883
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3220,
+            7308
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__递延所得税负债测算表",
+      "name": "递延所得税负债测算表",
+      "kind": "measurement",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\递延所得税资产负债\\递延所得税负债测算表.exl",
+        "exl_sha256": "a6f13d4f1a2926849555ebb83894fa75ba7d7cd98ec7aec5df5d2dae484cf1e0"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 3008
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 9,
+          "byte_offset": 3035
+        },
+        {
+          "name": "SJSM",
+          "row": 22,
+          "col": 0,
+          "byte_offset": 3063
+        },
+        {
+          "name": "SJTZ",
+          "row": 22,
+          "col": 5,
+          "byte_offset": 3091
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 7,
+          "byte_offset": 3119
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 3146
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 9,
+          "byte_offset": 3173
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2900
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3237,
+            7569
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__递延所得税资产递延所得税负债凭证抽查表",
+      "name": "递延所得税资产递延所得税负债凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\递延所得税资产负债\\递延所得税资产递延所得税负债凭证抽查表.exl",
+        "exl_sha256": "0a1af93799ab38e9bef4d99662670fa9aac171ad01601f362cbade2cc2133e5a"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3262
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3289
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3350
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3378
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3405
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3432
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3100
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3496,
+            8041
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__递延所得税资产递延所得税负债测算表",
+      "name": "递延所得税资产递延所得税负债测算表",
+      "kind": "measurement",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\递延所得税资产负债\\递延所得税资产递延所得税负债测算表.exl",
+        "exl_sha256": "8d13ff6453220ed68355dc5313e6789b7c6ba4f5f7543be7eb0b10611e433fdb"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 7,
+          "byte_offset": 3086
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 9,
+          "byte_offset": 3113
+        },
+        {
+          "name": "SJSM",
+          "row": 23,
+          "col": 0,
+          "byte_offset": 3141
+        },
+        {
+          "name": "SJTZ",
+          "row": 23,
+          "col": 5,
+          "byte_offset": 3169
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 7,
+          "byte_offset": 3197
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 7,
+          "byte_offset": 3224
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 9,
+          "byte_offset": 3251
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2978
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3315,
+            7885
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__销售费用明细表(格式2)",
+      "name": "销售费用明细表(格式2)",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\销售费用\\销售费用明细表(格式2).exl",
+        "exl_sha256": "dbf35ab33f54840d92192c2fd63d316bee007c628cb2271f95b1ee8758d1c168"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 5,
+          "name": "BBQJ",
+          "role": "report_period",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 13,
+          "byte_offset": 2683
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 15,
+          "byte_offset": 2710
+        },
+        {
+          "name": "SJSM",
+          "row": 22,
+          "col": 0,
+          "byte_offset": 2738
+        },
+        {
+          "name": "SJTZ",
+          "row": 22,
+          "col": 9,
+          "byte_offset": 2766
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 13,
+          "byte_offset": 2794
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 13,
+          "byte_offset": 2821
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 15,
+          "byte_offset": 2848
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2547
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2912,
+            9108
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__预计负债凭证抽查表",
+      "name": "预计负债凭证抽查表",
+      "kind": "voucher_test",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\预计负债\\预计负债凭证抽查表.exl",
+        "exl_sha256": "bbdbd3a4829400bae7eceb4cf81f4ae70380fd903f048f87e1fe63d6f0847664"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 3262
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 11,
+          "byte_offset": 3289
+        },
+        {
+          "name": "SJSM",
+          "row": 33,
+          "col": 0,
+          "byte_offset": 3350
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3378
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3405
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 11,
+          "byte_offset": 3432
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3100
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3496,
+            8053
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__预计负债审定表",
+      "name": "预计负债审定表",
+      "kind": "audit",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\预计负债\\预计负债审定表.exl",
+        "exl_sha256": "2057824504d8ff49c8334f04daf063a9c9eb543afab42b379bc2601681c70c0d"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2935
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 8,
+          "byte_offset": 2962
+        },
+        {
+          "name": "SJJL",
+          "row": 24,
+          "col": 1,
+          "byte_offset": 3023
+        },
+        {
+          "name": "SJSM",
+          "row": 23,
+          "col": 0,
+          "byte_offset": 3051
+        },
+        {
+          "name": "SJTZ",
+          "row": 23,
+          "col": 5,
+          "byte_offset": 3079
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 6,
+          "byte_offset": 3107
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 3134
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 8,
+          "byte_offset": 3161
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2815
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3225,
+            7797
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__预计负债明细表",
+      "name": "预计负债明细表",
+      "kind": "detail",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "进一步审计程序工作底稿\\实质性程序工作底稿\\预计负债\\预计负债明细表.exl",
+        "exl_sha256": "232cfdcb3aa936a7ba65698201a9fe984e8d2119cb61356434e7fba2316fc806"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 5,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [
+        {
+          "name": "FHR",
+          "row": 4,
+          "col": 4,
+          "byte_offset": 2692
+        },
+        {
+          "name": "FHRQ",
+          "row": 4,
+          "col": 6,
+          "byte_offset": 2719
+        },
+        {
+          "name": "SJSM",
+          "row": 32,
+          "col": 0,
+          "byte_offset": 2747
+        },
+        {
+          "name": "SJTZ",
+          "row": 32,
+          "col": 3,
+          "byte_offset": 2775
+        },
+        {
+          "name": "SYH",
+          "row": 2,
+          "col": 4,
+          "byte_offset": 2803
+        },
+        {
+          "name": "ZXR",
+          "row": 3,
+          "col": 4,
+          "byte_offset": 2830
+        },
+        {
+          "name": "ZXRQ",
+          "row": 3,
+          "col": 6,
+          "byte_offset": 2857
+        }
+      ],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [
+        "SYH",
+        "ZXR",
+        "ZXRQ",
+        "FHR",
+        "FHRQ"
+      ],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2551
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2921,
+            7032
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__分析程序表(主要财务指标)",
+      "name": "分析程序表(主要财务指标)",
+      "kind": "analysis_program",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "风险评估工作底稿\\了解被审计单位及其环境\\分析程序表(主要财务指标).exl",
+        "exl_sha256": "185f58b96eb8e44858cc27041e54c18fa9a2e123fa73700007ab3030fdacfc52"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 5,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 6,
+          "name": "BBQM",
+          "role": "unaudited_amount",
+          "source_code": null
+        },
+        {
+          "seq": 7,
+          "name": "BBQC",
+          "role": "unknown",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2402
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2535,
+            7074
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__分析程序表(利润表项目)",
+      "name": "分析程序表(利润表项目)",
+      "kind": "analysis_program",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "风险评估工作底稿\\了解被审计单位及其环境\\分析程序表(利润表项目).exl",
+        "exl_sha256": "6947e3aeec92372d3d0aac2750b27c611a25f0330c4433914cb6a0b86ddf1ccf"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "DQKM",
+          "role": "account_code",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 5,
+          "name": "BBQM",
+          "role": "unaudited_amount",
+          "source_code": null
+        },
+        {
+          "seq": 6,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        },
+        {
+          "seq": 7,
+          "name": "BBQC",
+          "role": "unknown",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            2597
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            2730,
+            13106
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    },
+    {
+      "schema": "wp-template-base/1",
+      "id": "ecpa__分析程序表（用做风险评估程序）",
+      "name": "分析程序表（用做风险评估程序）",
+      "kind": "analysis_program",
+      "direction": null,
+      "pl": false,
+      "source": {
+        "root": "<unpacked>",
+        "exl": "风险评估工作底稿\\了解被审计单位及其环境\\分析程序表（用做风险评估程序）.exl",
+        "exl_sha256": "8fba7de2001b483ab29e1ab8347f7d124a45159f441893fdbc95633e51789823"
+      },
+      "ecpa": {
+        "workpaper_id": null,
+        "folder": null,
+        "i_type": null,
+        "audit_item": null,
+        "index_no": null,
+        "i_position": null,
+        "sub_area": null,
+        "head_row": null,
+        "foot_row": null,
+        "keep_formula": null
+      },
+      "columns": [
+        {
+          "seq": 1,
+          "name": "BBQC",
+          "role": "unknown",
+          "source_code": null
+        },
+        {
+          "seq": 2,
+          "name": "BBQM",
+          "role": "unaudited_amount",
+          "source_code": null
+        },
+        {
+          "seq": 3,
+          "name": "BBRQ",
+          "role": "report_date",
+          "source_code": null
+        },
+        {
+          "seq": 4,
+          "name": "CombineSTR",
+          "role": "combined_label",
+          "source_code": null
+        },
+        {
+          "seq": 5,
+          "name": "DWMC",
+          "role": "entity_name",
+          "source_code": null
+        },
+        {
+          "seq": 6,
+          "name": "SYH",
+          "role": "index_no",
+          "source_code": null
+        }
+      ],
+      "columns_source": "exl_named",
+      "check_formulas": [],
+      "layout": null,
+      "regions": [],
+      "required_fields": [
+        "SYH",
+        "DWMC",
+        "BBRQ"
+      ],
+      "signature_slots": [],
+      "parse_status": {
+        "structure": "missing",
+        "columns": "ok",
+        "layout": "missing",
+        "merges": "none",
+        "checks": "not_defined",
+        "binary": "ok"
+      },
+      "unparsed": [
+        {
+          "byte_range": [
+            0,
+            3209
+          ],
+          "reason": "样式/字体/数字格式串区（非结构信息，不影响列与区域）"
+        },
+        {
+          "byte_range": [
+            3340,
+            25787
+          ],
+          "reason": "单元格网格/列宽/打印设置等私有记录（P1 未解码）"
+        },
+        {
+          "byte_range": null,
+          "scope": "whole_file",
+          "reason": "合并单元格（merge）记录未定位——私有格式，P1 未解码；不影响列/区域/公式"
+        },
+        {
+          "kind": "structure",
+          "reason": "无同名 XML 结构定义：列语义由 .exl 命名绑定 / .xls 表头推断，RelationSet 字段码与勾稽规则不可得"
+        }
+      ]
+    }
+  ],
+  "pending": []
+}

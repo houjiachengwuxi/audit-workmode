@@ -1,0 +1,504 @@
+{
+  "meta": {
+    "description": "多厂商账套导入接口注册表（复刻 eCPA「电子数据的获取和处理」35 家财务软件接口）",
+    "source_ini": "[local-path-omitted]",
+    "interface_count_in_ini": 35,
+    "count": 35,
+    "family_counts": {
+      "直读": 24,
+      "交换文件": 2,
+      "中间库": 9
+    },
+    "supported_count": 14,
+    "unsupported_count": 21,
+    "generated_at": "2026-10-16T10:31:11",
+    "encoding": "gbk"
+  },
+  "vendors": [
+    {
+      "index": 1,
+      "code": "eCPAUFO7",
+      "name": "eCPA用友7.0接口",
+      "progid": "eCPAUFO7.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "用友7.0 Access(Jet)账套库，可由 ACE 直读；格式级支持，无样本实测。"
+    },
+    {
+      "index": 2,
+      "code": "eCPAUFO8",
+      "name": "eCPA用友8.x(Access)接口",
+      "progid": "eCPAUFO8.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "用友8.x Access(Jet)账套库，可由 ACE 直读；格式级支持，无样本实测。"
+    },
+    {
+      "index": 3,
+      "code": "eCPAUFO8SQL",
+      "name": "eCPA用友8.x U8/M8/财务通/用友Tong(SQL)接口",
+      "progid": "eCPAUFO8SQL.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".sql"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "U8/M8/财务通/Tong 需 SQL Server 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 4,
+      "code": "eCPAUFONC",
+      "name": "eCPA用友NC专用接口*",
+      "progid": "eCPAUFONC.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".sql"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "用友 NC 需 Oracle/SQL Server 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 5,
+      "code": "eCPAKingDee",
+      "name": "eCPA金蝶6.x/2000/XP/KIS标准版接口",
+      "progid": "eCPAKingDee.clsMain",
+      "family": "交换文件",
+      "file_exts": [
+        ".ais",
+        ".mdb"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "金蝶 KIS/标准版账套 .AIS 需随附 .mdw 工作组凭据方可打开（已知受限，本框架不支持）。实测（样本 Sample\\金蝶.AIS，2.9MB）：64 位 Jet4 未注册；ACE 12.0 报『较早版本创建的数据库』；32 位 Jet4 报『没有必要的权限』（workgroup 安全）。已排除 无凭据/金蝶SYSTEM.MDA/小蜜蜂BeeSource.mdw/俊和在线Va.mdw × 匿名/admin/口令SYSTEM 共 24 组组合——需账套原始 system.mdw 与有效用户名。"
+    },
+    {
+      "index": 6,
+      "code": "eCPAK3",
+      "name": "eCPA金蝶K3/KIS专业版专用接口",
+      "progid": "eCPAK3.clsmain",
+      "family": "直读",
+      "file_exts": [
+        ".sql"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "金蝶 K3/KIS 专业版需 SQL Server 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 7,
+      "code": "anyi311",
+      "name": "eCPA安易311接口",
+      "progid": "anyi311.clsmain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "安易311 Access(Jet)账套库，可由 ACE 直读；格式级支持，无样本实测。"
+    },
+    {
+      "index": 8,
+      "code": "anyi311New",
+      "name": "eCPA安易311接口(带辅助核算)",
+      "progid": "anyi311New.clsmain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "安易311(带辅助核算) Access(Jet)账套库，可由 ACE 直读；格式级支持，无样本实测。"
+    },
+    {
+      "index": 9,
+      "code": "anyi2kdll",
+      "name": "eCPA用友安易GRP-R9/安易2000接口",
+      "progid": "anyi2kdll.clsmain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".sql"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "用友安易 GRP-R9/安易2000 需 SQL Server/Sybase 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 10,
+      "code": "eUFR9ASD",
+      "name": "eCPA用友安易GRP-R9/安易2000接口(ASD)",
+      "progid": "eUFR9ASD.clsmain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "安易 GRP-R9/安易2000 的 ASD 变体依赖厂商专用引擎，未实现。"
+    },
+    {
+      "index": 11,
+      "code": "ng5",
+      "name": "eCPA新中大5.x接口",
+      "progid": "ng5.clsmain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "新中大 5.x Access(Jet)账套库，可由 ACE 直读；格式级支持，无样本实测。"
+    },
+    {
+      "index": 12,
+      "code": "ng6ASA",
+      "name": "eCPA新中大6.x-7.x接口(Sybase)",
+      "progid": "ng6ASA.clsmain",
+      "family": "直读",
+      "file_exts": [
+        ".db"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "新中大 6.x-7.x 需 Sybase ASA 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 13,
+      "code": "ng6SQL",
+      "name": "eCPA新中大6.x-7.x接口(SQL Server)",
+      "progid": "ng6SQL.clsmain",
+      "family": "直读",
+      "file_exts": [
+        ".sql"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "新中大 6.x-7.x 需 SQL Server 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 14,
+      "code": "ng6txt",
+      "name": "eCPA新中大6.x-7.x接口(备份文件)",
+      "progid": "ng6txt.clsmain",
+      "family": "中间库",
+      "file_exts": [
+        ".txt"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "新中大 6.x-7.x 文本备份（厂商自定义文件头）解析器未实现。"
+    },
+    {
+      "index": 15,
+      "code": "eCPAA3TXT",
+      "name": "eCPA新中大A3(备份文件)",
+      "progid": "eCPAA3TXT.clsmain",
+      "family": "中间库",
+      "file_exts": [
+        ".txt"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "新中大 A3 文本备份（厂商自定义文件头）解析器未实现。"
+    },
+    {
+      "index": 16,
+      "code": "eCPABOKE",
+      "name": "eCPA博科5.0-B8接口",
+      "progid": "eCPABOKE.clsmain",
+      "family": "中间库",
+      "file_exts": [
+        ".txt",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "博科 5.0-B8 中间库/文本型（DB2/文本）解析器未实现。"
+    },
+    {
+      "index": 17,
+      "code": "eCPABOKE9000",
+      "name": "eCPA博科Open9000接口",
+      "progid": "eCPABOKE9000.clsmain",
+      "family": "中间库",
+      "file_exts": [
+        ".mdb",
+        ".txt"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "博科 Open9000 中间库/文本型（DB2/文本）解析器未实现。"
+    },
+    {
+      "index": 18,
+      "code": "prjGasSoft",
+      "name": "eCPA金算盘6.x接口",
+      "progid": "prjGasSoft.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "金算盘 6.x Access(Jet)账套库，可由 ACE 直读；格式级支持，无样本实测。"
+    },
+    {
+      "index": 19,
+      "code": "prjGasSoft8E",
+      "name": "eCPA金算盘8e(Oracle)接口",
+      "progid": "prjGasSoft8E.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".sql"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "金算盘 8e 需 Oracle 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 20,
+      "code": "eCPALC",
+      "name": "eCPA浪潮通软8.x接口(ODBC)",
+      "progid": "eCPALC.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "浪潮通软 8.x 经 ODBC 连接浪潮 ERP 库；本框架无连接器。"
+    },
+    {
+      "index": 21,
+      "code": "eCPALCTXT",
+      "name": "eCPA浪潮通软8.x接口(备份文件)",
+      "progid": "eCPALCTXT.clsMain",
+      "family": "中间库",
+      "file_exts": [
+        ".txt"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "浪潮通软 8.x 文本备份解析器未实现。"
+    },
+    {
+      "index": 22,
+      "code": "prjSuperData",
+      "name": "eCPA速达5000系列接口",
+      "progid": "prjSuperData.clsMain",
+      "family": "中间库",
+      "file_exts": [
+        ".mdb",
+        ".txt"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "速达 5000 中间库/专有格式解析器未实现。"
+    },
+    {
+      "index": 23,
+      "code": "eCPASD3KDll",
+      "name": "eCPA速达3000系列接口",
+      "progid": "eCPASD3KDll.App",
+      "family": "中间库",
+      "file_exts": [
+        ".mdb",
+        ".txt"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "速达 3000 中间库/专有格式解析器未实现。"
+    },
+    {
+      "index": 24,
+      "code": "PrjSDE2",
+      "name": "eCPA速达E2系列接口",
+      "progid": "PrjSDE2.clsMain",
+      "family": "中间库",
+      "file_exts": [
+        ".mdb",
+        ".txt"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "速达 E2 中间库/专有格式解析器未实现。"
+    },
+    {
+      "index": 25,
+      "code": "eCPASDE3",
+      "name": "eCPA速达E3系列接口",
+      "progid": "eCPASDE3.clsMain",
+      "family": "中间库",
+      "file_exts": [
+        ".mdb",
+        ".txt"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "速达 E3 中间库/专有格式解析器未实现。"
+    },
+    {
+      "index": 26,
+      "code": "RunSoftASA",
+      "name": "eCPA衡润软件接口",
+      "progid": "RunSoftASA.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".db"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "衡润软件需 Sybase ASA 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 27,
+      "code": "ECPAHZH",
+      "name": "eCPA华正软件接口",
+      "progid": "ECPAHZH.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".dbf",
+        ".mdb"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "华正软件 dBASE(IV)/Access 账套，可由 DBF/ACE 直读；无样本实测。"
+    },
+    {
+      "index": 28,
+      "code": "ECPAXMF2004",
+      "name": "eCPA小蜜蜂2004专用接口",
+      "progid": "ECPAXMF2004.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "小蜜蜂 2004 Access(Jet)/dBASE 账套，可由 ACE/DBF 直读；无样本实测。"
+    },
+    {
+      "index": 29,
+      "code": "ECPAXMF2007",
+      "name": "eCPA蜜蜂源2007专用接口",
+      "progid": "ECPAXMF2007.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "蜜蜂源 2007 Access(Jet)/dBASE 账套，可由 ACE/DBF 直读；无样本实测。"
+    },
+    {
+      "index": 30,
+      "code": "ECPAAC990",
+      "name": "eCPA-AC990会计软件接口",
+      "progid": "ECPAAC990.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".dbf",
+        ".mdb"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "AC990 dBASE(IV)/Access 账套，可由 DBF/ACE 直读；无样本实测。"
+    },
+    {
+      "index": 31,
+      "code": "eCPASAPB1",
+      "name": "eCPA SAP-Business-One 专用接口",
+      "progid": "eCPASAPB1.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".sql"
+      ],
+      "default_password": null,
+      "supported": false,
+      "notes": "SAP Business One 需 SQL Server 连接；本框架无数据库连接器。"
+    },
+    {
+      "index": 32,
+      "code": "PrjWinner",
+      "name": "eCPA万能财务软件接口",
+      "progid": "PrjWinner.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "万能财务软件 Access(Jet)/dBASE 账套，可由 ACE/DBF 直读；无样本实测。"
+    },
+    {
+      "index": 33,
+      "code": "AnyiV5",
+      "name": "eCPA安易V5-V6转换程序(Access)",
+      "progid": "AnyiV5.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "安易 V5-V6 转换程序，Access(Jet)账套，可由 ACE 直读；无样本实测。"
+    },
+    {
+      "index": 34,
+      "code": "eCPATY",
+      "name": "eCPA通用科技通用财会软件接口",
+      "progid": "eCPATY.clsMain",
+      "family": "直读",
+      "file_exts": [
+        ".mdb",
+        ".dbf"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "通用科技通用财会软件 Access(Jet)/dBASE 账套，可由 ACE/DBF 直读；无样本实测。"
+    },
+    {
+      "index": 35,
+      "code": "eCPAGenDB",
+      "name": "eCPA通用接口(适用任何财务软件)",
+      "progid": "eCPAGenDB.clsMain",
+      "family": "交换文件",
+      "file_exts": [
+        ".ecpa",
+        ".eadt",
+        ".mdb",
+        ".accdb",
+        ".dbf",
+        ".xlsx",
+        ".xls",
+        ".xml",
+        ".txt",
+        ".edat",
+        ".adt",
+        ".jsonl"
+      ],
+      "default_password": null,
+      "supported": true,
+      "notes": "通用接口（适用任何财务软件）：按扩展名 + 文件签名分派到已实现的读取器。已实测可读：.ecpa/.eadt/.mdb（Jet，ACE）、.dbf（dBASE IV）、.xlsx（Excel 备份）、国标 XML、原始 JSONL 表包、**.eDat（ZIP：SHCT.txt 声明 + KM/PZ/YE 文本表；未加密直接读，加密包需导出时人工口令）**、**eCPA 接口目录（含 SHCZ.DEF 的 SH2.1 文本表）**。已知受限：.Adt（Jet3 库口令未知）；.ais 由专门的金蝶厂商条目登记为受限（见 eCPAKingDee）。"
+    }
+  ]
+}

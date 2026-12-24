@@ -1,0 +1,208 @@
+{
+  "schema": "auditpine.template_contract/1",
+  "template_id": "WP-VOUCHER",
+  "version": "1.0.0",
+  "family": "凭证抽查",
+  "name": "模板科目凭证抽查表（分借贷方）",
+  "sheet": "模板科目凭证抽查表(分借贷方)",
+  "description": "按科目抽取凭证，核对原始凭证、账务处理和记录完整性；抽样方法/总体金额/样本占比是审计证据元数据，不得留空；核对结果与不符事项处理必须有人工结论。",
+  "input_columns": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M"
+  ],
+  "yellow_fill": "FFFFF2CC",
+  "layout": {
+    "header_rows": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "data_region": "A11:M60",
+    "data_end_rule": "last_nonempty_row",
+    "protected_ranges": [
+      "A1:M10",
+      "A61:M65"
+    ],
+    "print_area": "A1:M65"
+  },
+  "columns": [
+    {
+      "key": "date",
+      "header": "记账日期",
+      "col": "A",
+      "header_row": 6,
+      "role": "text",
+      "source": "ledger.voucher.date",
+      "editable": false,
+      "required": true,
+      "meaning": "凭证记账日期；用于截止性/期间归属判断"
+    },
+    {
+      "key": "voucher_no",
+      "header": "凭证编号",
+      "col": "B",
+      "header_row": 6,
+      "role": "text",
+      "source": "ledger.voucher.number",
+      "editable": false,
+      "required": true,
+      "meaning": "凭证号；抽查样本的唯一键"
+    },
+    {
+      "key": "content",
+      "header": "业务内容",
+      "col": "C",
+      "header_row": 6,
+      "role": "text",
+      "source": "ledger.voucher.summary",
+      "editable": false,
+      "required": true,
+      "meaning": "业务摘要；判断交易实质与科目归属"
+    },
+    {
+      "key": "counter_account",
+      "header": "对应科目",
+      "col": "D",
+      "header_row": 6,
+      "role": "text",
+      "source": "ledger.voucher.counter_account",
+      "editable": false,
+      "required": false,
+      "meaning": "对方科目；用于识别异常对应关系"
+    },
+    {
+      "key": "debit",
+      "header": "借方金额",
+      "col": "E",
+      "header_row": 6,
+      "role": "ledger_movement",
+      "source": "ledger.voucher.debit",
+      "editable": false,
+      "required": true,
+      "meaning": "凭证借方发生额；与账套一致"
+    },
+    {
+      "key": "credit",
+      "header": "贷方金额",
+      "col": "F",
+      "header_row": 6,
+      "role": "ledger_movement",
+      "source": "ledger.voucher.credit",
+      "editable": false,
+      "required": true,
+      "meaning": "凭证贷方发生额；与账套一致"
+    },
+    {
+      "key": "checklist",
+      "header": "核对内容",
+      "col": "G",
+      "col_span": 5,
+      "header_row": 6,
+      "role": "checklist",
+      "editable": true,
+      "required": true,
+      "meaning": "原始凭证齐全/与记账凭证相符/账务处理正确/记录完整/其他；逐项打勾或写说明"
+    },
+    {
+      "key": "note",
+      "header": "备注",
+      "col": "L",
+      "col_span": 2,
+      "header_row": 6,
+      "role": "note",
+      "editable": true,
+      "required": false,
+      "meaning": "异常、替代程序、附件缺失等说明"
+    }
+  ],
+  "formula_templates": {},
+  "sections": [
+    {
+      "key": "check_note",
+      "label": "核对内容说明",
+      "range": "A61:M61",
+      "placement": "after_data",
+      "offset": 1,
+      "required": true,
+      "min_chars": 10,
+      "meaning": "核对项定义与抽样口径"
+    },
+    {
+      "key": "exception_handling",
+      "label": "对不符事项的处理",
+      "range": "A62:M62",
+      "placement": "after_data",
+      "offset": 2,
+      "required": true,
+      "min_chars": 2,
+      "meaning": "无异常写‘无’，有异常写处理/追加程序"
+    },
+    {
+      "key": "audit_note",
+      "label": "审计说明",
+      "range": "A64:M65",
+      "placement": "after_data",
+      "offset": 4,
+      "required": true,
+      "min_chars": 20,
+      "meaning": "抽样方法、总体/样本金额、覆盖率、结论"
+    }
+  ],
+  "evidence_requirements": [
+    {
+      "key": "voucher_population",
+      "label": "凭证总体（张数/金额）",
+      "required": true,
+      "source": "ledger.vouchers"
+    },
+    {
+      "key": "sampling_plan",
+      "label": "抽样方法与样本量",
+      "required": true,
+      "source": "sampling.plan"
+    },
+    {
+      "key": "source_documents",
+      "label": "原始凭证/附件",
+      "required": true,
+      "source": "client.documents"
+    },
+    {
+      "key": "exception_followup",
+      "label": "不符事项追加程序",
+      "required": false,
+      "source": "followup.workpaper"
+    }
+  ],
+  "allowed_ops": [
+    "insert_rows",
+    "delete_rows"
+  ],
+  "validation": [
+    "A8-A10 抽样方法/总体金额/样本占比不得为空",
+    "数据区至少 1 行样本，且凭证编号不得为空",
+    "核对内容 G:K 不得全部为空",
+    "对不符事项的处理不得为空；无异常写‘无’",
+    "审计说明不得为空"
+  ],
+  "lock": {
+    "locked": true,
+    "hash": "tc:bb5545f5bb6ee9efa6a55f923a74fbfeeb67d2855dfdaf59d4465204ecafee3f",
+    "baseline_id": "firm-baseline-2026-11",
+    "locked_by": "JIACH",
+    "locked_at": "2026-11-21T01:21:59+08:00"
+  }
+}

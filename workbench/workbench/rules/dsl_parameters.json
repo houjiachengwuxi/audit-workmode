@@ -1,0 +1,1121 @@
+{
+ "meta": {
+  "source_file": "_re/workpaper/evidence/workpaper-sys-AuditFormulaPara.csv",
+  "source_sha256": "aceb33a8e8b4c288628a8ff76acfdc70518e466e5cbc651bd2c79fefd1da239a",
+  "extracted_at": "2026-11-03T22:37:56+08:00",
+  "generated_by": "scripts/build_wp_formula_catalog.py",
+  "schema": "wp-dsl-parameters/1",
+  "description": "eCPA 取数公式参数签名（workpaper-sys-AuditFormulaPara 全量回落）",
+  "companion_source": "workpaper-sys-AuditFormulaPara.csv",
+  "count": 65,
+  "param_count": 97,
+  "notes": [
+   "bOptional 的取值只出现 True/False；这里转成 JSON 布尔",
+   "field_type / dic_type 为 sys 库原值，取值域未取证其完整字典含义（实测仅见 0/1 与 0/1/2/5）",
+   "空参数公式（MinPara=0）在该表里没有行，故本文件不含对应键"
+  ]
+ },
+ "params": {
+  "DFFS": {
+   "formula": "DFFS",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "JFFS": {
+   "formula": "JFFS",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "QCYE": {
+   "formula": "QCYE",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QMYE": {
+   "formula": "QMYE",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "YE": {
+   "formula": "YE",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "BBQC": {
+   "formula": "BBQC",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBQM": {
+   "formula": "BBQM",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBTZQCJF": {
+   "formula": "BBTZQCJF",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBTZQCDF": {
+   "formula": "BBTZQCDF",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBCFLTZQCJF": {
+   "formula": "BBCFLTZQCJF",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBCFLTZQCDF": {
+   "formula": "BBCFLTZQCDF",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBQCA": {
+   "formula": "BBQCA",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBTZJF": {
+   "formula": "BBTZJF",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBTZDF": {
+   "formula": "BBTZDF",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBCFLTZJF": {
+   "formula": "BBCFLTZJF",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBCFLTZDF": {
+   "formula": "BBCFLTZDF",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "BBQMA": {
+   "formula": "BBQMA",
+   "params": [
+    {
+     "index": 1,
+     "name": "行次或报表项目",
+     "field_type": 0,
+     "dic_type": 1,
+     "optional": false,
+     "description": "选择报表项目"
+    },
+    {
+     "index": 2,
+     "name": "对应报表",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "(0=资产1=权益2=利润3=现金)"
+    }
+   ]
+  },
+  "MXBData": {
+   "formula": "MXBData",
+   "params": [
+    {
+     "index": 1,
+     "name": "明细表名或ID",
+     "field_type": 0,
+     "dic_type": 5,
+     "optional": false,
+     "description": "明细表名字或者ID"
+    },
+    {
+     "index": 2,
+     "name": "列号",
+     "field_type": 0,
+     "dic_type": 0,
+     "optional": false,
+     "description": "明细表的列名、或者列号(1-255)"
+    },
+    {
+     "index": 3,
+     "name": "行号",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "明细表的行号，如果为空，则表示该列合计"
+    }
+   ]
+  },
+  "DFFSJ1": {
+   "formula": "DFFSJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "JFFSJ1": {
+   "formula": "JFFSJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "QMYEJ1": {
+   "formula": "QMYEJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QCYEJ1": {
+   "formula": "QCYEJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "YEJ1": {
+   "formula": "YEJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "JFQCYEJ1": {
+   "formula": "JFQCYEJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "DFQCYEJ1": {
+   "formula": "DFQCYEJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "JFQMYEJ1": {
+   "formula": "JFQMYEJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "DFQMYEJ1": {
+   "formula": "DFQMYEJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "YEA": {
+   "formula": "YEA",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "QCYEA": {
+   "formula": "QCYEA",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QMYEA": {
+   "formula": "QMYEA",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "DFQCYEJ1A": {
+   "formula": "DFQCYEJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "DFQMYEJ1A": {
+   "formula": "DFQMYEJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "JFQCYEJ1A": {
+   "formula": "JFQCYEJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "JFQMYEJ1A": {
+   "formula": "JFQMYEJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "LRJZFS": {
+   "formula": "LRJZFS",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "LRJZFSJ1": {
+   "formula": "LRJZFSJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "LRJZFSJ1A": {
+   "formula": "LRJZFSJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "LRJZFSA": {
+   "formula": "LRJZFSA",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "JFFSA": {
+   "formula": "JFFSA",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "JFFSJ1A": {
+   "formula": "JFFSJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "DFFSA": {
+   "formula": "DFFSA",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "DFFSJ1A": {
+   "formula": "DFFSJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QCYEJ1A": {
+   "formula": "QCYEJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QMYEJ1A": {
+   "formula": "QMYEJ1A",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "LRJZFS_SQ": {
+   "formula": "LRJZFS_SQ",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "上年会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "LRJZFSJ1_SQ": {
+   "formula": "LRJZFSJ1_SQ",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "上年会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "QCTZD": {
+   "formula": "QCTZD",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QCCFLJ": {
+   "formula": "QCCFLJ",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QCCFLD": {
+   "formula": "QCCFLD",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "TZJ": {
+   "formula": "TZJ",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "TZD": {
+   "formula": "TZD",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "CFLJ": {
+   "formula": "CFLJ",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "CFLD": {
+   "formula": "CFLD",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QCTZJJ1": {
+   "formula": "QCTZJJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QCTZDJ1": {
+   "formula": "QCTZDJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QCCFLJJ1": {
+   "formula": "QCCFLJJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "QCCFLDJ1": {
+   "formula": "QCCFLDJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "TZJJ1": {
+   "formula": "TZJJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "TZDJ1": {
+   "formula": "TZDJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "CFLJJ1": {
+   "formula": "CFLJJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "CFLDJ1": {
+   "formula": "CFLDJ1",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    }
+   ]
+  },
+  "LRJZFS_SQ_UNADJ": {
+   "formula": "LRJZFS_SQ_UNADJ",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "上年会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "LRJZFSJ1_SQ_UNADJ": {
+   "formula": "LRJZFSJ1_SQ_UNADJ",
+   "params": [
+    {
+     "index": 1,
+     "name": "科目代码",
+     "field_type": 0,
+     "dic_type": 2,
+     "optional": false,
+     "description": "输入客户会计科目"
+    },
+    {
+     "index": 2,
+     "name": "上年会计期",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "输入1-12会计期"
+    }
+   ]
+  },
+  "MXBDataText": {
+   "formula": "MXBDataText",
+   "params": [
+    {
+     "index": 1,
+     "name": "明细表名或ID",
+     "field_type": 0,
+     "dic_type": 5,
+     "optional": false,
+     "description": "明细表名字或者ID"
+    },
+    {
+     "index": 2,
+     "name": "列号",
+     "field_type": 0,
+     "dic_type": 0,
+     "optional": false,
+     "description": "明细表的列名、或者列号(1-255)"
+    },
+    {
+     "index": 3,
+     "name": "行号",
+     "field_type": 1,
+     "dic_type": 0,
+     "optional": true,
+     "description": "明细表的行号，如果为空，则表示该列合计"
+    }
+   ]
+  },
+  "VLOOKUP": {
+   "formula": "VLOOKUP",
+   "params": [
+    {
+     "index": 1,
+     "name": "查找匹配文字",
+     "field_type": 0,
+     "dic_type": 0,
+     "optional": false,
+     "description": "输入查找匹配关键字"
+    },
+    {
+     "index": 2,
+     "name": "明细表名或ID",
+     "field_type": 0,
+     "dic_type": 5,
+     "optional": false,
+     "description": "明细表名字或者ID"
+    },
+    {
+     "index": 3,
+     "name": "查找列号",
+     "field_type": 0,
+     "dic_type": 0,
+     "optional": false,
+     "description": "查找数值所在列的明细表的列名、或者列号(1-255)"
+    },
+    {
+     "index": 4,
+     "name": "返回列号",
+     "field_type": 0,
+     "dic_type": 0,
+     "optional": false,
+     "description": "返回数据所在列的明细表的列名、或者列号(1-255)"
+    }
+   ]
+  }
+ }
+}

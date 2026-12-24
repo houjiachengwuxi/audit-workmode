@@ -1,0 +1,80 @@
+{
+  "schema": "wp-master/1",
+  "id": "confirmation_mixed",
+  "name": "往来款项函询情况表(混合格式)",
+  "engine": "xls",
+  "category": "可选格式的询证函",
+  "kind": "confirmation_letter",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "library_root": "[local-path-omitted]",
+    "xml": "往来款项函询情况表(混合格式).xls.XML",
+    "master": "往来款项函询情况表(混合格式).xls",
+    "evb": null,
+    "xml_sha256": "6b02b3b174ed2de241cd68678c2910cb8afdc9b9ffa482f4f5173ac88542ca81",
+    "master_bytes": 31744
+  },
+  "workpaper": {
+    "ID": "1483",
+    "Folder": "ParentZC",
+    "sName": "模板科目函证结果汇总表",
+    "iType": "1",
+    "AuditItem": "{KM}",
+    "ExternalRef": "{TemplatePath}\\表格模板\\Excel\\往来款项函询情况表(混合格式).xls",
+    "iPosition": "4",
+    "BuildIn": "False",
+    "IndexNo": "111-4"
+  },
+  "generate_def": {
+    "WorkPaperID": "1483",
+    "SubAreaName": "往来询证函",
+    "iType": "-1",
+    "HeadRow": "0",
+    "FootRow": "0",
+    "bCombine": "False",
+    "AccountName": "{KM}",
+    "iLevel": "1",
+    "Filtered": "False",
+    "FilterNum": "0",
+    "SaveExternal": "False",
+    "KeepFormula": "False",
+    "AreaName": ""
+  },
+  "relation_set": [],
+  "check_formulas": [],
+  "check_formula_count": 0,
+  "cross_check": {},
+  "evb_inline_bytes": 3575,
+  "evb_inline_sha256": "be606b193aba22a27e262e74890ff8353962066921cd2cd1f7ed7a99ceb08552",
+  "columns": [],
+  "regions": [],
+  "header_texts": [],
+  "signature_slots": [],
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "missing_required_in_template": [
+    "SYH",
+    "DWMC",
+    "BBRQ"
+  ],
+  "parse_status": {
+    "xml": "ok",
+    "binary": "not_parsed_xls",
+    "relation_set": "unparsed",
+    "check_formulas": "none",
+    "evb": "inline",
+    "merges": "unparsed"
+  },
+  "warnings": [],
+  "unparsed": [
+    {
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未解码；不影响列映射/勾稽规则/命名区域"
+    }
+  ],
+  "entry_status": "complete"
+}

@@ -1,15 +1,44 @@
 # audit-workmode
 
-同事部署底稿和函证请使用[空白模板快速部署](templates/README.md)。
+同事部署底稿和函证请使用[空白模板快速部署](templates/README.md)。当前仓库已开源：<https://github.com/houjiachengwuxi/audit-workmode>（Gitee 同步镜像）。
 
 > 审计工作模式仓库（做法 3 · vendor-neutral）：把「怎么审」——**角色提示词、技能、工具入口、任务/验收/复核模板、记忆规则**——当作方法资产统一版本化。Orca、DSH 只是运行时，换宿主只改 `install\` 脚本，方法资产不丢。
 
 | | |
 |---|---|
-| 位置 | `E:\5_auditpine\audit-workmode`（独立 Git 仓库，与 `..\_toolkit`、`..\pine-orca` 等并列） |
+| 位置 | GitHub 公开仓库：<https://github.com/houjiachengwuxi/audit-workmode>（Gitee 同步镜像；本地 clone 路径任意） |
 | 当前版本 | 见 `VERSION` 与 `CHANGELOG.md` |
-| 性质 | **私有**。客户数据、密钥、本机路径不进仓库（见 §3） |
-| 不包含 | 运行时功能：Orca / DSH 的 Items、Asks、Look around、会话等仍由各自宿主提供；引擎与工具代码仍在同级 `..\_toolkit` 与工作台工程目录（本机路径只写在各机器的 `install\env.local.ps1`） |
+| 性质 | **公开开源**。客户数据、密钥、本机路径仍然严禁进仓库（见 §2/§3）；所有示例/模板已脱敏 |
+| 包含 | 角色提示词、36 个技能、模板、安装/维护脚本，以及随仓库分发的审计运行时：`toolkit/`（工具链）、`workbench/`（年审引擎 + 规则）、`mcp/`（MCP server） |
+| 不包含 | Orca / DSH 应用本体与账号、Python venv 二进制、客户账套/项目数据、`wp_corpus` 第三方模板语料（约 200 MB，可按需另放） |
+
+---
+
+## 0. 同事新机器：一键配置（0.4.0 起）
+
+> 前置：安装 Orca 并登录；在 Orca 里创建 7 个 Bot（名称与 `install\workmode.json` 一致，默认 Agent 选 DSH／DeepSeek Harness）：
+> `财务报表审计的负责人`、`文档处理`、`底稿编制人`、`总审`、`计划与风险分析`、`底稿排版与交付`、`项目承揽`。
+
+```powershell
+git clone https://github.com/houjiachengwuxi/audit-workmode.git <本地目录>\audit-workmode
+cd <本地目录>\audit-workmode
+powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1 -Check   # 先看检查与计划，不写入
+powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1           # 一键安装
+```
+
+`bootstrap.ps1` 依次完成：
+
+1. 检查 Node.js ≥ 24.9（缺失时尝试 `winget` 安装 LTS），确认/安装 `@deepseek-ai/dsh@0.2.2-rc.5`；
+2. 在 `workbench\.venv` 建 venv，安装 `requirements.lock.txt` 并 editable 安装工作台包；
+3. 扫描 `%USERPROFILE%\.orca\bots\*\bot.json`，按 Bot 显示名生成 `install\targets.local.json`（角色→真实目录名，并带岗位导航链接）；
+4. 生成 `install\env.local.ps1`（指向仓库内 `toolkit/`、`workbench/`、`mcp/`）与 `toolkit\config\engine.json` 模板；
+5. 运行 `install\orca.ps1 -Check` → `install\orca.ps1` → `install\status.ps1`。
+
+完成后设置项目账套：编辑 `toolkit\config\engine.json` 的 `source`（也可重跑 bootstrap 加 `-Source "<账套路径>"`），再启动引擎 `bin\engine-up.cmd`（或 `bin\wb.cmd` 相关技能会按需拉起）。
+
+可选项：只在同事本机用文件/模板类技能时不需要 `wp_corpus`；要模板原型匹配时把原机器的 `workbench\workbench\rules\wp_corpus`（约 200 MB）放到同路径即可，已被 `.gitignore` 忽略。
+
+> 凭据（Orca 账号、模型 API key）永远只放本机/环境变量/被忽略的 `.env` 或 `.credentials.yaml`，不要发到仓库或聊天记录。模型配置在 DSH/Orca 侧完成。
 
 ---
 
@@ -31,12 +60,16 @@ audit-workmode/
 ├── skills/                     # 审计技能（每个 <id>/SKILL.md），36 个已脱敏入仓
 │   ├── README.md               #   脱敏记录 + 新增/修改技能自查清单
 │   └── manifest.json           #   36 个技能登记（status 全部 ready）+ 默认归属角色
-├── toolkit/                    # _toolkit 的可移植发布落点
-│   ├── README.md               #   发布条件 / 永不入库清单 / 编码坑
+├── toolkit/                    # 随仓库分发的审计工具链与启动器源
+│   ├── README.md               #   工具链说明 / 本地专用文件 / 编码坑
+│   ├── tools/ standards/ contracts/  # 引擎/门禁/导出/标准资料/契约
+│   ├── config/engine.example.json    # 项目引擎配置模板（engine.json 本地忽略）
 │   ├── engagement.py           #   项目承揽：模板校验、字段校验、渲染、PDF、关键词分类
 │   ├── test_engagement.py      #   项目承揽虚构数据测试
-│   └── bin/*.cmd.tmpl          #   15 个启动器模板（占位符版）
-├── mcp/
+│   └── bin/*.cmd.tmpl          #   启动器模板（占位符版）
+├── workbench/                  # 年审智能工作台引擎 + 规则 + 锁定依赖
+├── mcp/                        # rea-workbench MCP server 源码 + 模板
+│   ├── server.py service.py ...      # MCP stdio server / schema / tools / client
 │   ├── rea-workbench.template.json   # Orca .orca\bot-tools.json 形态的 MCP 配置模板
 │   └── README.md
 ├── tasks/                      # 母版：任务模板、验收标准、复核清单
@@ -61,6 +94,7 @@ audit-workmode/
 │   ├── targets.example.json    # 角色 → Orca bot 目录映射示例（复制为 targets.local.json）
 │   ├── env.example.ps1         # 本机环境变量示例（复制为 env.local.ps1，已被忽略）
 │   ├── _common.ps1             # 安装 / 维护脚本共用函数
+│   ├── bootstrap.ps1           # 新机器一键配置（0.4.0 起）
 │   ├── orca.ps1                # Orca 安装脚本（0.2.0 起已对真实 bot 执行）
 │   ├── dsh.ps1                 # DSH 安装脚本【草案】
 │   ├── update.ps1              # 一键更新：pull → 安装（§4.4）
@@ -83,7 +117,7 @@ audit-workmode/
 
 1. **客户数据不进仓库**：客户名、金额、账套、底稿、影像、报告、项目路径、结论——统统只在项目本地。真实记忆按项目本地生成，政策见 `memory/policy.md`。
 2. **密钥不进仓库**：API Key、密码、Cookie、Token、私钥。模板只留环境变量占位；`*.local.ps1` / `*.local.json` 已被忽略。**示例文件里也不写真实密钥。**
-3. **保持私有**：远端只建私有仓库（GitHub Private / 所内 GitLab）；推送前做 `memory/policy.md` §7 的 30 秒自查。
+3. **公开但绝不泄露**：GitHub 仓库为 Public（开源，便于同事 clone）；Gitee 同步镜像可保持私有或受控。推送前仍必须做 `memory/policy.md` §7 的 30 秒自查与 preflight；客户数据、密钥、个人路径一律不得提交。
 
 ---
 
@@ -93,14 +127,14 @@ audit-workmode/
 
 | 占位符 | 含义 | 取值来源 | 缺值时的行为 |
 |---|---|---|---|
-| `{{TOOLKIT}}` | 本机 `_toolkit` 绝对路径 | `WORKMODE_TOOLKIT`；未设则默认取仓库同级 `..\_toolkit`（存在时） | 若仍为空/不存在 → 脚本直接报错退出 |
+| `{{TOOLKIT}}` | 仓库内 `toolkit` 绝对路径 | `WORKMODE_TOOLKIT`；未设时取仓库 `toolkit\`（无则回退同级 `..\_toolkit`） | 若仍为空/不存在 → 脚本直接报错退出 |
 | `{{NODE}}` | `node.exe` 绝对路径 | `WORKMODE_NODE`；未设则取 PATH 里的 `node` | 跳过需要 node 的启动器 |
-| `{{PYTHON}}` | 工作台 venv 的 `python.exe` | `WORKMODE_PYTHON`（无默认） | 跳过需要 Python 的启动器；技能文档里保留原样并告警 |
-| `{{MCP_SERVER}}` | MCP `server.py` 绝对路径 | `WORKMODE_MCP_SERVER`（无默认） | 跳过 MCP 启动器与 MCP 配置 |
+| `{{PYTHON}}` | 工作台 venv 的 `python.exe` | `WORKMODE_PYTHON`（默认仓库内 `workbench\.venv\Scripts\python.exe`，由 bootstrap 建） | 跳过需要 Python 的启动器；技能文档里保留原样并告警 |
+| `{{MCP_SERVER}}` | MCP `server.py` 绝对路径 | `WORKMODE_MCP_SERVER`（默认仓库内 `mcp\server.py`） | 跳过 MCP 启动器与 MCP 配置 |
 | `{{ENGINE_PORT}}` | 引擎端口（默认 `8790`） | `WORKMODE_ENGINE_PORT` | 用默认值 |
 | `{{BOT_HOME}}` | 目标 bot 家目录（DSH 安装时为 `DSH_SKILLS_DIR` 的上级，若该目录叫 `skills`） | 安装脚本计算 | 仅用于 `mcp/rea-workbench.template.json` 与技能文档 |
-| `{{WORKBENCH}}` | 工作台工程目录绝对路径 | `WORKMODE_WORKBENCH`（无默认） | 仅用于技能文档；缺值保留原样并告警 |
-| `{{REA_HOME}}` | 工作区根目录绝对路径 | `WORKMODE_REA_HOME`（无默认） | 仅用于技能文档；缺值保留原样并告警 |
+| `{{WORKBENCH}}` | 工作台工程目录绝对路径 | `WORKMODE_WORKBENCH`（默认仓库内 `workbench`） | 仅用于技能文档；缺值保留原样并告警 |
+| `{{REA_HOME}}` | 工作区根目录绝对路径 | `WORKMODE_REA_HOME`（默认仓库根目录；其下含 `mcp\`、`workbench\`） | 仅用于技能文档；缺值保留原样并告警 |
 
 约定：安装用占位符是 `{{UPPER_SNAKE}}`；给人填的模板槽位用 `<说明>`，两套不要混用。
 
@@ -112,12 +146,7 @@ audit-workmode/
 
 > **状态**：两个脚本已用合成临时目录验证过 `-Check` 与完整写入路径；0.2.0 起对 4 个真实 Orca bot 执行安装（结果见 `workmode-installed.json`）。正式跑之前仍建议先看 `-Check` 的计划输出，并保留好备份（脚本自动留 `.bak-<时间戳>`）。
 
-准备本机环境（每个新终端一次，或写进你的 PowerShell profile）：
-
-```powershell
-Copy-Item install\env.example.ps1 install\env.local.ps1   # 按机器改；env.local.ps1 已被忽略
-. .\install\env.local.ps1
-```
+准备本机环境：新机器直接运行 §0 的 `install\bootstrap.ps1` 即可；也可手工 `Copy-Item install\env.example.ps1 install\env.local.ps1`（默认已指向仓库内运行时，无需改路径）后 `. .\install\env.local.ps1`。
 
 ### 4.1 Orca：`install\orca.ps1`
 
@@ -170,13 +199,13 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 | `DSH_HOME` | `%USERPROFILE%\.dsh` | DSH 数据目录 |
 | `DSH_SKILLS_DIR` | `%USERPROFILE%\.agents\skills` | DSH 读取技能的目录（也可指向某 preset 的 `skillsDir`） |
 | `WORKMODE_TARGETS` | `install\targets.local.json` → 否则 `targets.example.json` | 角色→bot 映射文件 |
-| `WORKMODE_TOOLKIT` | 仓库同级 `..\_toolkit` | 工具链根目录 |
+| `WORKMODE_TOOLKIT` | 仓库内 `toolkit`（回退同级 `..\_toolkit`） | 工具链根目录 |
 | `WORKMODE_NODE` | PATH 里的 `node` | node.exe |
-| `WORKMODE_PYTHON` | 无 | 工作台 venv 的 python.exe |
-| `WORKMODE_MCP_SERVER` | 无 | MCP `server.py` |
+| `WORKMODE_PYTHON` | 仓库内 `workbench\.venv\Scripts\python.exe` | 工作台 venv 的 python.exe |
+| `WORKMODE_MCP_SERVER` | 仓库内 `mcp\server.py` | MCP server.py |
 | `WORKMODE_ENGINE_PORT` | `8790` | 引擎端口 |
-| `WORKMODE_WORKBENCH` | 无 | 工作台工程目录（渲染 `{{WORKBENCH}}`） |
-| `WORKMODE_REA_HOME` | 无 | 工作区根目录（渲染 `{{REA_HOME}}`） |
+| `WORKMODE_WORKBENCH` | 仓库内 `workbench` | 工作台工程目录（渲染 `{{WORKBENCH}}`） |
+| `WORKMODE_REA_HOME` | 仓库根目录 | 工作区根目录（渲染 `{{REA_HOME}}`，其下含 `mcp\`） |
 
 换机器 = 只改 `env.local.ps1`（和必要时的 `targets.local.json`），不改脚本、不改模板。
 
@@ -210,14 +239,15 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 | 记忆规则与模板 | ✅ 已入仓 | `memory\`（无客户数据） |
 | 安装脚本 | ✅ 已对真实 bot 执行（0.2.0 起） | 安装脚本已扩展：技能复制时渲染 `{{占位符}}` |
 | 维护脚本（update / preflight / release / status） | ✅ 已入仓（0.3.0 起） | 见 §4.4；`.githooks/pre-commit` 需每台机器 `git config core.hooksPath .githooks` 启用 |
-| 工具代码本体（tools/spine/standards） | ⏳ 未发布 | 仍在 `_toolkit` 开发；发布条件见 `toolkit/README.md` |
-| 远端私有仓库 | ✅ 已建（GitHub Private，`origin/main` 已推） | 地址看本机 `git remote -v`；新机器按 §7 克隆后配 env/targets、启用 hook、`update.ps1 -Check` |
+| 工具与运行时（toolkit/workbench/mcp） | ✅ 已入仓（0.4.0 起） | `toolkit/`（tools/standards/contracts/bin）、`workbench/`（引擎+规则+锁定依赖）、`mcp/`（server 源码）随公开仓库分发；`wp_corpus` 200MB 第三方模板语料除外 |
+| 新机器一键配置 | ✅ `install\bootstrap.ps1`（0.4.0 起） | `-Check` 预览；自动检查 Node/DSH、建 venv、装依赖、识别 7 个 Bot、生成 targets/env、执行 orca.ps1 → status |
+| 远端仓库 | ✅ GitHub **Public** + Gitee 同步 | GitHub: <https://github.com/houjiachengwuxi/audit-workmode>；新机器 clone 后跑 `bootstrap.ps1` 即可 |
 
 下一步待办（建议顺序）：
 
-1. 同事机器：`git clone` → 按 §7 配 `env.local.ps1` / `targets.local.json` → `git config core.hooksPath .githooks` → `install\update.ps1 -Check` 再正式；之后每次更新只跑 `install\update.ps1`。
+1. 同事机器：`git clone` → 安装/登录 Orca 并创建 7 个 Bot → 跑 `install\bootstrap.ps1 -Check` 再正式；之后每次更新只需 `install\update.ps1`（或 `git pull` 后重跑 `bootstrap.ps1`）。
 2. 新项目开工时写 `workmode-record.json`（见 §6）；已开的项目补记。
-3. 单独立项发布 `toolkit\tools`（先参数化、自检、脱敏）。
+3. 如需要模板原型匹配，把原 `workbench\workbench\rules\wp_corpus` 另行拷到新机同路径（不入公开仓库）。
 4. 确认 DSH 的 MCP 注册格式后补 `dsh.ps1`；如要在 DSH 全局技能目录也装一份技能，跑 `dsh.ps1 -Check` 确认后正式执行。
 
 ---
@@ -250,15 +280,14 @@ git show v0.2.0 --stat             # 某版本包含什么
 
 回滚：首选 `git revert <sha>`（保留历史）；或从旧 tag 重新安装。**不要对已经共享的 `main` 强推重写历史**（清理泄露数据是唯一例外，按 `memory/policy.md` §6 由维护者执行）。
 
-远端已建（GitHub 私有仓库 `origin`）。新机器首次取用：
+远端已公开（GitHub `origin` = <https://github.com/houjiachengwuxi/audit-workmode>，Public；Gitee 同步镜像）。新机器首次取用：
 
 ```powershell
-git clone <私有仓库URL> E:\5_auditpine\audit-workmode
-cd E:\5_auditpine\audit-workmode
-Copy-Item install\env.example.ps1 install\env.local.ps1          # 按本机改；已被忽略
-Copy-Item install\targets.example.json install\targets.local.json
+git clone https://github.com/houjiachengwuxi/audit-workmode.git <本地目录>\audit-workmode
+cd <本地目录>\audit-workmode
 git config core.hooksPath .githooks                               # 启用提交前自查
-powershell -NoProfile -ExecutionPolicy Bypass -File install\update.ps1 -Check
+powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1 -Check
+powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1
 ```
 
 ## 8. 去哪看什么

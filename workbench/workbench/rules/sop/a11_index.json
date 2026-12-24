@@ -1,0 +1,7724 @@
+{
+  "source": "[local-path-omitted]",
+  "source_lines": 25558,
+  "generated_by": "06_test/_build_sop_index.py",
+  "note": "仅索引位置，不复制正文；正文按 line_start/line_end 回读原文件。",
+  "family_stats": {
+    "X": 15,
+    "Y": 7,
+    "Z": 22,
+    "A": 34,
+    "B": 22,
+    "C": 8,
+    "D": 18,
+    "G": 18,
+    "H": 1,
+    "S": 18,
+    "TK": 6
+  },
+  "entries": [
+    {
+      "logical_index": "X1",
+      "title": "企业/客户基本情况表",
+      "body_title": "企业/客户基本情况表",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.1",
+      "source_file": "M2prime_X1_sample.md",
+      "source_chars": 14346,
+      "line_start": 404,
+      "line_end": 710,
+      "elements": {
+        "物理定位": {
+          "line_start": 420,
+          "line_end": 439,
+          "lines": 20
+        },
+        "表头与全区域列名": {
+          "line_start": 440,
+          "line_end": 526,
+          "lines": 87
+        },
+        "锚点与关键公式": {
+          "line_start": 527,
+          "line_end": 581,
+          "lines": 55
+        },
+        "AI填列指令": {
+          "line_start": 582,
+          "line_end": 620,
+          "lines": 39
+        },
+        "附注联动": {
+          "line_start": 621,
+          "line_end": 651,
+          "lines": 31
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 652,
+          "line_end": 664,
+          "lines": 13
+        },
+        "准则依据": {
+          "line_start": 665,
+          "line_end": 671,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 681,
+          "line_end": 710,
+          "lines": 30
+        },
+        "常见问题": {
+          "line_start": 672,
+          "line_end": 680,
+          "lines": 9
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X2",
+      "title": "初步业务活动程序表",
+      "body_title": "初步业务活动程序表",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.2",
+      "source_file": "M3prime_X_batch4_X2_1.md",
+      "source_chars": 4750,
+      "line_start": 711,
+      "line_end": 845,
+      "elements": {
+        "物理定位": {
+          "line_start": 728,
+          "line_end": 746,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 747,
+          "line_end": 759,
+          "lines": 13
+        },
+        "锚点与关键公式": {
+          "line_start": 760,
+          "line_end": 789,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 790,
+          "line_end": 810,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 811,
+          "line_end": 827,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 828,
+          "line_end": 836,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 837,
+          "line_end": 839,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X3",
+      "title": "项目工作计划（含项目工时预算）",
+      "body_title": "项目工作计划（含项目工时预算）",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.3",
+      "source_file": "M3prime_X_batch4_X3.md",
+      "source_chars": 5088,
+      "line_start": 846,
+      "line_end": 981,
+      "elements": {
+        "物理定位": {
+          "line_start": 863,
+          "line_end": 881,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 882,
+          "line_end": 895,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 896,
+          "line_end": 925,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 926,
+          "line_end": 946,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 947,
+          "line_end": 963,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 964,
+          "line_end": 972,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 973,
+          "line_end": 975,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X4",
+      "title": "内部控制的调查问卷",
+      "body_title": "内部控制的调查问卷",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.4",
+      "source_file": "M3prime_X_batch4_X4.md",
+      "source_chars": 5274,
+      "line_start": 982,
+      "line_end": 1117,
+      "elements": {
+        "物理定位": {
+          "line_start": 999,
+          "line_end": 1017,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 1018,
+          "line_end": 1030,
+          "lines": 13
+        },
+        "锚点与关键公式": {
+          "line_start": 1031,
+          "line_end": 1061,
+          "lines": 31
+        },
+        "AI填列指令": {
+          "line_start": 1062,
+          "line_end": 1082,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 1083,
+          "line_end": 1099,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 1100,
+          "line_end": 1108,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 1109,
+          "line_end": 1111,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X5",
+      "title": "会计政策调查表",
+      "body_title": "会计政策调查表",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.5",
+      "source_file": "M3prime_X_batch4_X5.md",
+      "source_chars": 4711,
+      "line_start": 1118,
+      "line_end": 1252,
+      "elements": {
+        "物理定位": {
+          "line_start": 1135,
+          "line_end": 1153,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 1154,
+          "line_end": 1165,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 1166,
+          "line_end": 1196,
+          "lines": 31
+        },
+        "AI填列指令": {
+          "line_start": 1197,
+          "line_end": 1217,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 1218,
+          "line_end": 1234,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 1235,
+          "line_end": 1243,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 1244,
+          "line_end": 1246,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X6",
+      "title": "审核标识及货币符号",
+      "body_title": "审核标识及货币符号",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.6",
+      "source_file": "M3prime_X_batch4_X6.md",
+      "source_chars": 4903,
+      "line_start": 1253,
+      "line_end": 1386,
+      "elements": {
+        "物理定位": {
+          "line_start": 1270,
+          "line_end": 1288,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 1289,
+          "line_end": 1300,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 1301,
+          "line_end": 1330,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 1331,
+          "line_end": 1351,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 1352,
+          "line_end": 1368,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 1369,
+          "line_end": 1377,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 1378,
+          "line_end": 1380,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X7",
+      "title": "客户提交资料清单",
+      "body_title": "客户提交资料清单",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.7",
+      "source_file": "M3prime_X_batch4_X7.md",
+      "source_chars": 4907,
+      "line_start": 1387,
+      "line_end": 1521,
+      "elements": {
+        "物理定位": {
+          "line_start": 1404,
+          "line_end": 1422,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 1423,
+          "line_end": 1434,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 1435,
+          "line_end": 1465,
+          "lines": 31
+        },
+        "AI填列指令": {
+          "line_start": 1466,
+          "line_end": 1486,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 1487,
+          "line_end": 1503,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 1504,
+          "line_end": 1512,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 1513,
+          "line_end": 1515,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X8",
+      "title": "企业内部控制测试",
+      "body_title": "企业内部控制测试",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.8",
+      "source_file": "M3prime_X_batch4_X8.md",
+      "source_chars": 4693,
+      "line_start": 1522,
+      "line_end": 1655,
+      "elements": {
+        "物理定位": {
+          "line_start": 1539,
+          "line_end": 1557,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 1558,
+          "line_end": 1569,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 1570,
+          "line_end": 1599,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 1600,
+          "line_end": 1620,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 1621,
+          "line_end": 1637,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 1638,
+          "line_end": 1646,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 1647,
+          "line_end": 1649,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X10",
+      "title": "适用企业所得税主要优惠政策情况",
+      "body_title": "适用企业所得税主要优惠政策情况",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.9",
+      "source_file": "M3prime_X_batch4_X10.md",
+      "source_chars": 5198,
+      "line_start": 1656,
+      "line_end": 1789,
+      "elements": {
+        "物理定位": {
+          "line_start": 1673,
+          "line_end": 1691,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 1692,
+          "line_end": 1703,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 1704,
+          "line_end": 1733,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 1734,
+          "line_end": 1754,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 1755,
+          "line_end": 1771,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 1772,
+          "line_end": 1780,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 1781,
+          "line_end": 1783,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X11",
+      "title": "业务承接/保持评价表",
+      "body_title": "业务承接/保持评价表",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.10",
+      "source_file": "M3prime_X_batch4_X11.md",
+      "source_chars": 4828,
+      "line_start": 1790,
+      "line_end": 1923,
+      "elements": {
+        "物理定位": {
+          "line_start": 1807,
+          "line_end": 1825,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 1826,
+          "line_end": 1837,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 1838,
+          "line_end": 1867,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 1868,
+          "line_end": 1888,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 1889,
+          "line_end": 1905,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 1906,
+          "line_end": 1914,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 1915,
+          "line_end": 1917,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X12",
+      "title": "项目组构成人员审批表",
+      "body_title": "项目组构成人员审批表",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.11",
+      "source_file": "M3prime_X_batch4_X12.md",
+      "source_chars": 4869,
+      "line_start": 1924,
+      "line_end": 2058,
+      "elements": {
+        "物理定位": {
+          "line_start": 1941,
+          "line_end": 1959,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 1960,
+          "line_end": 1972,
+          "lines": 13
+        },
+        "锚点与关键公式": {
+          "line_start": 1973,
+          "line_end": 2002,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 2003,
+          "line_end": 2023,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 2024,
+          "line_end": 2040,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 2041,
+          "line_end": 2049,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 2050,
+          "line_end": 2052,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "X13",
+      "title": "项目组资源和专业胜任能力的调查记录",
+      "body_title": "项目组资源和专业胜任能力的调查记录",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.12",
+      "source_file": "M3prime_X_batch4_X13.md",
+      "source_chars": 5018,
+      "line_start": 2059,
+      "line_end": 2193,
+      "elements": {
+        "物理定位": {
+          "line_start": 2076,
+          "line_end": 2094,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 2095,
+          "line_end": 2107,
+          "lines": 13
+        },
+        "锚点与关键公式": {
+          "line_start": 2108,
+          "line_end": 2137,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 2138,
+          "line_end": 2158,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 2159,
+          "line_end": 2175,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 2176,
+          "line_end": 2184,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 2185,
+          "line_end": 2187,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "XK2",
+      "title": "业务约定书（备用）",
+      "body_title": "业务约定书（备用）",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.13",
+      "source_file": "M3prime_X_batch4_XK2.md",
+      "source_chars": 4675,
+      "line_start": 2194,
+      "line_end": 2327,
+      "elements": {
+        "物理定位": {
+          "line_start": 2211,
+          "line_end": 2229,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 2230,
+          "line_end": 2241,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 2242,
+          "line_end": 2271,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 2272,
+          "line_end": 2292,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 2293,
+          "line_end": 2309,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 2310,
+          "line_end": 2318,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 2319,
+          "line_end": 2321,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "XS2",
+      "title": "涉税服务业务委托协议（备用）",
+      "body_title": "涉税服务业务委托协议（备用）",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.14",
+      "source_file": "M3prime_X_batch4_XS2.md",
+      "source_chars": 4744,
+      "line_start": 2328,
+      "line_end": 2461,
+      "elements": {
+        "物理定位": {
+          "line_start": 2345,
+          "line_end": 2363,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 2364,
+          "line_end": 2375,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 2376,
+          "line_end": 2405,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 2406,
+          "line_end": 2426,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 2427,
+          "line_end": 2443,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 2444,
+          "line_end": 2452,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 2453,
+          "line_end": 2455,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "XS9",
+      "title": "报告风险提示自检表(测试版本@2023)",
+      "body_title": "报告风险提示自检表(测试版本@2023)",
+      "family": "X",
+      "family_name": "前期承接与准备",
+      "section": "§3.15",
+      "source_file": "M3prime_X_batch4_XS9.md",
+      "source_chars": 5009,
+      "line_start": 2462,
+      "line_end": 2604,
+      "elements": {
+        "物理定位": {
+          "line_start": 2479,
+          "line_end": 2497,
+          "lines": 19
+        },
+        "表头与全区域列名": {
+          "line_start": 2498,
+          "line_end": 2509,
+          "lines": 12
+        },
+        "锚点与关键公式": {
+          "line_start": 2510,
+          "line_end": 2539,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 2540,
+          "line_end": 2560,
+          "lines": 21
+        },
+        "附注联动": {
+          "line_start": 2561,
+          "line_end": 2577,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 2578,
+          "line_end": 2586,
+          "lines": 9
+        },
+        "准则依据": {
+          "line_start": 2587,
+          "line_end": 2589,
+          "lines": 3
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Y1",
+      "title": "了解被审计单位及其环境(不包括内部控制)程序表",
+      "body_title": "了解被审计单位及其环境(不包括内部控制)程序表",
+      "family": "Y",
+      "family_name": "了解与评估风险",
+      "section": "§4.1",
+      "source_file": "M3prime_Y_batch3_Y1.md",
+      "source_chars": 4579,
+      "line_start": 2605,
+      "line_end": 2715,
+      "elements": {
+        "物理定位": {
+          "line_start": 2622,
+          "line_end": 2635,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 2636,
+          "line_end": 2649,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 2650,
+          "line_end": 2672,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 2673,
+          "line_end": 2697,
+          "lines": 25
+        },
+        "附注联动": {
+          "line_start": 2698,
+          "line_end": 2715,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Y2",
+      "title": "了解和评价整体层面内部控制汇总表",
+      "body_title": "了解和评价整体层面内部控制汇总表",
+      "family": "Y",
+      "family_name": "了解与评估风险",
+      "section": "§4.2",
+      "source_file": "M3prime_Y_batch3_Y2.md",
+      "source_chars": 5029,
+      "line_start": 2716,
+      "line_end": 2831,
+      "elements": {
+        "物理定位": {
+          "line_start": 2733,
+          "line_end": 2746,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 2747,
+          "line_end": 2765,
+          "lines": 19
+        },
+        "锚点与关键公式": {
+          "line_start": 2766,
+          "line_end": 2788,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 2789,
+          "line_end": 2813,
+          "lines": 25
+        },
+        "附注联动": {
+          "line_start": 2814,
+          "line_end": 2831,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Y3",
+      "title": "确定重要性水平",
+      "body_title": "确定重要性水平",
+      "family": "Y",
+      "family_name": "了解与评估风险",
+      "section": "§4.3",
+      "source_file": "M3prime_Y_batch3_Y3.md",
+      "source_chars": 4193,
+      "line_start": 2832,
+      "line_end": 2943,
+      "elements": {
+        "物理定位": {
+          "line_start": 2849,
+          "line_end": 2862,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 2863,
+          "line_end": 2877,
+          "lines": 15
+        },
+        "锚点与关键公式": {
+          "line_start": 2878,
+          "line_end": 2900,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 2901,
+          "line_end": 2925,
+          "lines": 25
+        },
+        "附注联动": {
+          "line_start": 2926,
+          "line_end": 2943,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Y4",
+      "title": "了解采购与付款循环—程序表",
+      "body_title": "了解采购与付款循环—程序表",
+      "family": "Y",
+      "family_name": "了解与评估风险",
+      "section": "§4.4",
+      "source_file": "M3prime_Y_batch3_Y4.md",
+      "source_chars": 4181,
+      "line_start": 2944,
+      "line_end": 3054,
+      "elements": {
+        "物理定位": {
+          "line_start": 2961,
+          "line_end": 2974,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 2975,
+          "line_end": 2988,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 2989,
+          "line_end": 3011,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3012,
+          "line_end": 3036,
+          "lines": 25
+        },
+        "附注联动": {
+          "line_start": 3037,
+          "line_end": 3054,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Y5",
+      "title": "对小型企业的特殊考虑",
+      "body_title": "对小型企业的特殊考虑",
+      "family": "Y",
+      "family_name": "了解与评估风险",
+      "section": "§4.5",
+      "source_file": "M3prime_Y_batch3_Y5.md",
+      "source_chars": 4044,
+      "line_start": 3055,
+      "line_end": 3165,
+      "elements": {
+        "物理定位": {
+          "line_start": 3072,
+          "line_end": 3085,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 3086,
+          "line_end": 3099,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 3100,
+          "line_end": 3122,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3123,
+          "line_end": 3147,
+          "lines": 25
+        },
+        "附注联动": {
+          "line_start": 3148,
+          "line_end": 3165,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Y10",
+      "title": "总体审计策略",
+      "body_title": "总体审计策略",
+      "family": "Y",
+      "family_name": "了解与评估风险",
+      "section": "§4.10",
+      "source_file": "M3prime_Y_batch3_Y10.md",
+      "source_chars": 4054,
+      "line_start": 3166,
+      "line_end": 3276,
+      "elements": {
+        "物理定位": {
+          "line_start": 3183,
+          "line_end": 3196,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 3197,
+          "line_end": 3210,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 3211,
+          "line_end": 3233,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3234,
+          "line_end": 3258,
+          "lines": 25
+        },
+        "附注联动": {
+          "line_start": 3259,
+          "line_end": 3276,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Y11",
+      "title": "快递票据留档",
+      "body_title": "快递票据留档",
+      "family": "Y",
+      "family_name": "了解与评估风险",
+      "section": "§4.11",
+      "source_file": "M3prime_Y_batch3_Y11.md",
+      "source_chars": 3949,
+      "line_start": 3277,
+      "line_end": 3396,
+      "elements": {
+        "物理定位": {
+          "line_start": 3294,
+          "line_end": 3307,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 3308,
+          "line_end": 3321,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 3322,
+          "line_end": 3344,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3345,
+          "line_end": 3369,
+          "lines": 25
+        },
+        "附注联动": {
+          "line_start": 3370,
+          "line_end": 3387,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z0",
+      "title": "业务报告签发表",
+      "body_title": "业务报告签发表",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.1",
+      "source_file": "M3prime_Z_batch10_Z0.md",
+      "source_chars": 4600,
+      "line_start": 3397,
+      "line_end": 3521,
+      "elements": {
+        "物理定位": {
+          "line_start": 3414,
+          "line_end": 3427,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 3428,
+          "line_end": 3441,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 3442,
+          "line_end": 3464,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3465,
+          "line_end": 3491,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 3492,
+          "line_end": 3510,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z",
+      "title": "A.11 · Z 完成阶段 · Z 卷 · 所 属 年 度",
+      "body_title": "A.11 · Z 完成阶段 · Z 卷 · 所 属 年 度",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.2",
+      "source_file": "M3prime_Z_batch10_Z.md",
+      "source_chars": 4599,
+      "line_start": 3522,
+      "line_end": 3646,
+      "elements": {
+        "物理定位": {
+          "line_start": 3539,
+          "line_end": 3552,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 3553,
+          "line_end": 3566,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 3567,
+          "line_end": 3589,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3590,
+          "line_end": 3617,
+          "lines": 28
+        },
+        "附注联动": {
+          "line_start": 3618,
+          "line_end": 3635,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z1",
+      "title": "三级复核记录表",
+      "body_title": "三级复核记录表",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.3",
+      "source_file": "M3prime_Z_batch10_Z1.md",
+      "source_chars": 4597,
+      "line_start": 3647,
+      "line_end": 3770,
+      "elements": {
+        "物理定位": {
+          "line_start": 3664,
+          "line_end": 3677,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 3678,
+          "line_end": 3691,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 3692,
+          "line_end": 3714,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3715,
+          "line_end": 3740,
+          "lines": 26
+        },
+        "附注联动": {
+          "line_start": 3741,
+          "line_end": 3759,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z01",
+      "title": "业务完成阶段审计工作程序表",
+      "body_title": "业务完成阶段审计工作程序表",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.4",
+      "source_file": "M3prime_Z_batch10_Z01.md",
+      "source_chars": 4702,
+      "line_start": 3771,
+      "line_end": 3895,
+      "elements": {
+        "物理定位": {
+          "line_start": 3788,
+          "line_end": 3801,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 3802,
+          "line_end": 3815,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 3816,
+          "line_end": 3838,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3839,
+          "line_end": 3865,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 3866,
+          "line_end": 3884,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z5",
+      "title": "项目工作总结",
+      "body_title": "项目工作总结",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.5",
+      "source_file": "M3prime_Z_batch10_Z5.md",
+      "source_chars": 4416,
+      "line_start": 3896,
+      "line_end": 4020,
+      "elements": {
+        "物理定位": {
+          "line_start": 3913,
+          "line_end": 3926,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 3927,
+          "line_end": 3940,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 3941,
+          "line_end": 3963,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 3964,
+          "line_end": 3990,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 3991,
+          "line_end": 4009,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z6",
+      "title": "审计调整及重分类分录汇总表",
+      "body_title": "审计调整及重分类分录汇总表",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.6",
+      "source_file": "M3prime_Z_batch10_Z6.md",
+      "source_chars": 4324,
+      "line_start": 4021,
+      "line_end": 4129,
+      "elements": {
+        "物理定位": {
+          "line_start": 4036,
+          "line_end": 4049,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 4050,
+          "line_end": 4062,
+          "lines": 13
+        },
+        "锚点与关键公式": {
+          "line_start": 4063,
+          "line_end": 4081,
+          "lines": 19
+        },
+        "AI填列指令": {
+          "line_start": 4082,
+          "line_end": 4108,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 4109,
+          "line_end": 4129,
+          "lines": 21
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z7",
+      "title": "纳税调整汇总表",
+      "body_title": "纳税调整汇总表",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.7",
+      "source_file": "M3prime_Z_batch10_Z7.md",
+      "source_chars": 4666,
+      "line_start": 4130,
+      "line_end": 4254,
+      "elements": {
+        "物理定位": {
+          "line_start": 4147,
+          "line_end": 4160,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 4161,
+          "line_end": 4174,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 4175,
+          "line_end": 4197,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 4198,
+          "line_end": 4224,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 4225,
+          "line_end": 4243,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z8",
+      "title": "重大问题请示报告",
+      "body_title": "重大问题请示报告",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.8",
+      "source_file": "M3prime_Z_batch10_Z8.md",
+      "source_chars": 4611,
+      "line_start": 4255,
+      "line_end": 4379,
+      "elements": {
+        "物理定位": {
+          "line_start": 4272,
+          "line_end": 4285,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 4286,
+          "line_end": 4299,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 4300,
+          "line_end": 4322,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 4323,
+          "line_end": 4349,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 4350,
+          "line_end": 4368,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z9",
+      "title": "试算平衡表工作底稿",
+      "body_title": "试算平衡表工作底稿",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.9",
+      "source_file": "M3prime_Z_batch10_Z9.md",
+      "source_chars": 4438,
+      "line_start": 4380,
+      "line_end": 4496,
+      "elements": {
+        "物理定位": {
+          "line_start": 4395,
+          "line_end": 4408,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 4409,
+          "line_end": 4421,
+          "lines": 13
+        },
+        "锚点与关键公式": {
+          "line_start": 4422,
+          "line_end": 4449,
+          "lines": 28
+        },
+        "AI填列指令": {
+          "line_start": 4450,
+          "line_end": 4476,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 4477,
+          "line_end": 4496,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z11",
+      "title": "与客户交换意见记录",
+      "body_title": "与客户交换意见记录",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.10",
+      "source_file": "M3prime_Z_batch10_Z11.md",
+      "source_chars": 4661,
+      "line_start": 4497,
+      "line_end": 4621,
+      "elements": {
+        "物理定位": {
+          "line_start": 4514,
+          "line_end": 4527,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 4528,
+          "line_end": 4541,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 4542,
+          "line_end": 4564,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 4565,
+          "line_end": 4591,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 4592,
+          "line_end": 4610,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z12",
+      "title": "已更正错报汇总表（不包括列报和披露错报）",
+      "body_title": "已更正错报汇总表（不包括列报和披露错报）",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.11",
+      "source_file": "M3prime_Z_batch10_Z12.md",
+      "source_chars": 4611,
+      "line_start": 4622,
+      "line_end": 4733,
+      "elements": {
+        "物理定位": {
+          "line_start": 4637,
+          "line_end": 4650,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 4651,
+          "line_end": 4665,
+          "lines": 15
+        },
+        "锚点与关键公式": {
+          "line_start": 4666,
+          "line_end": 4687,
+          "lines": 22
+        },
+        "AI填列指令": {
+          "line_start": 4688,
+          "line_end": 4713,
+          "lines": 26
+        },
+        "附注联动": {
+          "line_start": 4714,
+          "line_end": 4733,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z13",
+      "title": "与治理层沟通函",
+      "body_title": "与治理层沟通函",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.12",
+      "source_file": "M3prime_Z_batch10_Z13.md",
+      "source_chars": 4515,
+      "line_start": 4734,
+      "line_end": 4858,
+      "elements": {
+        "物理定位": {
+          "line_start": 4751,
+          "line_end": 4764,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 4765,
+          "line_end": 4778,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 4779,
+          "line_end": 4801,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 4802,
+          "line_end": 4828,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 4829,
+          "line_end": 4847,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z14",
+      "title": "审计工作完成情况核对表",
+      "body_title": "审计工作完成情况核对表",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.13",
+      "source_file": "M3prime_Z_batch10_Z14.md",
+      "source_chars": 4640,
+      "line_start": 4859,
+      "line_end": 4983,
+      "elements": {
+        "物理定位": {
+          "line_start": 4876,
+          "line_end": 4889,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 4890,
+          "line_end": 4903,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 4904,
+          "line_end": 4926,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 4927,
+          "line_end": 4953,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 4954,
+          "line_end": 4972,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Z15",
+      "title": "业务复核核对表",
+      "body_title": "业务复核核对表",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.14",
+      "source_file": "M3prime_Z_batch10_Z15.md",
+      "source_chars": 4447,
+      "line_start": 4984,
+      "line_end": 5107,
+      "elements": {
+        "物理定位": {
+          "line_start": 5001,
+          "line_end": 5014,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5015,
+          "line_end": 5028,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 5029,
+          "line_end": 5051,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 5052,
+          "line_end": 5077,
+          "lines": 26
+        },
+        "附注联动": {
+          "line_start": 5078,
+          "line_end": 5096,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "ZK3",
+      "title": "A.11 · Z 完成阶段 · ZK3 卷（逻辑父表）",
+      "body_title": "A.11 · Z 完成阶段 · ZK3 卷（逻辑父表）",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.15",
+      "source_file": "M3prime_Z_batch10_ZK3.md",
+      "source_chars": 5001,
+      "line_start": 5108,
+      "line_end": 5227,
+      "elements": {
+        "物理定位": {
+          "line_start": 5123,
+          "line_end": 5136,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5137,
+          "line_end": 5152,
+          "lines": 16
+        },
+        "锚点与关键公式": {
+          "line_start": 5153,
+          "line_end": 5182,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 5183,
+          "line_end": 5208,
+          "lines": 26
+        },
+        "附注联动": {
+          "line_start": 5209,
+          "line_end": 5227,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "ZK4",
+      "title": "A.11 · Z 完成阶段 · ZK4 卷 ·",
+      "body_title": "A.11 · Z 完成阶段 · ZK4 卷 ·",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.16",
+      "source_file": "M3prime_Z_batch10_ZK4.md",
+      "source_chars": 3427,
+      "line_start": 5228,
+      "line_end": 5336,
+      "elements": {
+        "物理定位": {
+          "line_start": 5245,
+          "line_end": 5258,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5259,
+          "line_end": 5272,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 5273,
+          "line_end": 5291,
+          "lines": 19
+        },
+        "AI填列指令": {
+          "line_start": 5292,
+          "line_end": 5317,
+          "lines": 26
+        },
+        "附注联动": {
+          "line_start": 5318,
+          "line_end": 5336,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "ZK5",
+      "title": "现金流量表补充资料",
+      "body_title": "现金流量表补充资料",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.17",
+      "source_file": "M3prime_Z_batch10_ZK5.md",
+      "source_chars": 3951,
+      "line_start": 5337,
+      "line_end": 5443,
+      "elements": {
+        "物理定位": {
+          "line_start": 5352,
+          "line_end": 5365,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5366,
+          "line_end": 5378,
+          "lines": 13
+        },
+        "锚点与关键公式": {
+          "line_start": 5379,
+          "line_end": 5397,
+          "lines": 19
+        },
+        "AI填列指令": {
+          "line_start": 5398,
+          "line_end": 5424,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 5425,
+          "line_end": 5443,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "ZK10",
+      "title": "管理层声明书",
+      "body_title": "管理层声明书",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.18",
+      "source_file": "M3prime_Z_batch10_ZK10.md",
+      "source_chars": 4614,
+      "line_start": 5444,
+      "line_end": 5568,
+      "elements": {
+        "物理定位": {
+          "line_start": 5461,
+          "line_end": 5474,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5475,
+          "line_end": 5488,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 5489,
+          "line_end": 5511,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 5512,
+          "line_end": 5538,
+          "lines": 27
+        },
+        "附注联动": {
+          "line_start": 5539,
+          "line_end": 5557,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "ZS2",
+      "title": "A.11 · Z 完成阶段 · ZS2 卷 · =\"主管税务机关：\"&IF(首页!F17<>\"其他税务局\",TEXT(首页!F17,\"#\"),IF(AND(首页!F17=\"其他税务局\",首页!F19=\"\"),TEXT(首页!F17,\"#\"),TEXT(首页!F19,\"#\")))",
+      "body_title": "A.11 · Z 完成阶段 · ZS2 卷 · =\"主管税务机关：\"&IF(首页!F17<>\"其他税务局\",TEXT(首页!F17,\"#\"),IF(AND(首页!F17=\"其他税务局\",首页!F19=\"\"),TEXT(首页!F17,\"#\"),TEXT(首页!F19,\"#\")))",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.19",
+      "source_file": "M3prime_Z_batch10_ZS2.md",
+      "source_chars": 5220,
+      "line_start": 5569,
+      "line_end": 5692,
+      "elements": {
+        "物理定位": {
+          "line_start": 5586,
+          "line_end": 5599,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5600,
+          "line_end": 5613,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 5614,
+          "line_end": 5636,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 5637,
+          "line_end": 5662,
+          "lines": 26
+        },
+        "附注联动": {
+          "line_start": 5663,
+          "line_end": 5681,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "ZS3",
+      "title": "A.11 · Z 完成阶段 · ZS3 卷 · =首页!F7&\"：\"",
+      "body_title": "A.11 · Z 完成阶段 · ZS3 卷 · =首页!F7&\"：\"",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.20",
+      "source_file": "M3prime_Z_batch10_ZS3.md",
+      "source_chars": 4668,
+      "line_start": 5693,
+      "line_end": 5815,
+      "elements": {
+        "物理定位": {
+          "line_start": 5710,
+          "line_end": 5723,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5724,
+          "line_end": 5737,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 5738,
+          "line_end": 5760,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 5761,
+          "line_end": 5786,
+          "lines": 26
+        },
+        "附注联动": {
+          "line_start": 5787,
+          "line_end": 5804,
+          "lines": 18
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "ZS4",
+      "title": "A.11 · Z 完成阶段 · ZS4 卷 · =\"2.注册地址：\"&'X1'!C9",
+      "body_title": "A.11 · Z 完成阶段 · ZS4 卷 · =\"2.注册地址：\"&'X1'!C9",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.21",
+      "source_file": "M3prime_Z_batch10_ZS4.md",
+      "source_chars": 3320,
+      "line_start": 5816,
+      "line_end": 5923,
+      "elements": {
+        "物理定位": {
+          "line_start": 5833,
+          "line_end": 5846,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5847,
+          "line_end": 5860,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 5861,
+          "line_end": 5879,
+          "lines": 19
+        },
+        "AI填列指令": {
+          "line_start": 5880,
+          "line_end": 5904,
+          "lines": 25
+        },
+        "附注联动": {
+          "line_start": 5905,
+          "line_end": 5923,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "ZS10",
+      "title": "A.11 · Z 完成阶段 · ZS10 卷 · 管理层声明书",
+      "body_title": "A.11 · Z 完成阶段 · ZS10 卷 · 管理层声明书",
+      "family": "Z",
+      "family_name": "完成阶段",
+      "section": "§5.22",
+      "source_file": "M3prime_Z_batch10_ZS10.md",
+      "source_chars": 4448,
+      "line_start": 5924,
+      "line_end": 6056,
+      "elements": {
+        "物理定位": {
+          "line_start": 5941,
+          "line_end": 5954,
+          "lines": 14
+        },
+        "表头与全区域列名": {
+          "line_start": 5955,
+          "line_end": 5968,
+          "lines": 14
+        },
+        "锚点与关键公式": {
+          "line_start": 5969,
+          "line_end": 5991,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 5992,
+          "line_end": 6017,
+          "lines": 26
+        },
+        "附注联动": {
+          "line_start": 6018,
+          "line_end": 6036,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A1",
+      "title": "货币资金",
+      "body_title": "货币资金",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A1.md",
+      "source_chars": 4951,
+      "line_start": 6057,
+      "line_end": 6186,
+      "elements": {
+        "物理定位": {
+          "line_start": 6075,
+          "line_end": 6089,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 6090,
+          "line_end": 6113,
+          "lines": 24
+        },
+        "锚点与关键公式": {
+          "line_start": 6114,
+          "line_end": 6137,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 6138,
+          "line_end": 6166,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 6167,
+          "line_end": 6186,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A2",
+      "title": "以公允价值计量且其变动计入当期损益的金融资产",
+      "body_title": "以公允价值计量且其变动计入当期损益的金融资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A2.md",
+      "source_chars": 16293,
+      "line_start": 6187,
+      "line_end": 6469,
+      "elements": {
+        "物理定位": {
+          "line_start": 6203,
+          "line_end": 6224,
+          "lines": 22
+        },
+        "表头与全区域列名": {
+          "line_start": 6225,
+          "line_end": 6273,
+          "lines": 49
+        },
+        "锚点与关键公式": {
+          "line_start": 6274,
+          "line_end": 6333,
+          "lines": 60
+        },
+        "AI填列指令": {
+          "line_start": 6334,
+          "line_end": 6389,
+          "lines": 56
+        },
+        "附注联动": {
+          "line_start": 6390,
+          "line_end": 6419,
+          "lines": 30
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 6420,
+          "line_end": 6436,
+          "lines": 17
+        },
+        "准则依据": {
+          "line_start": 6437,
+          "line_end": 6445,
+          "lines": 9
+        },
+        "本卷交付确认": {
+          "line_start": 6456,
+          "line_end": 6469,
+          "lines": 14
+        },
+        "常见问题": {
+          "line_start": 6446,
+          "line_end": 6455,
+          "lines": 10
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A3",
+      "title": "交易性金融资产",
+      "body_title": "交易性金融资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A3.md",
+      "source_chars": 18479,
+      "line_start": 6470,
+      "line_end": 6763,
+      "elements": {
+        "物理定位": {
+          "line_start": 6486,
+          "line_end": 6506,
+          "lines": 21
+        },
+        "表头与全区域列名": {
+          "line_start": 6507,
+          "line_end": 6556,
+          "lines": 50
+        },
+        "锚点与关键公式": {
+          "line_start": 6557,
+          "line_end": 6616,
+          "lines": 60
+        },
+        "AI填列指令": {
+          "line_start": 6617,
+          "line_end": 6674,
+          "lines": 58
+        },
+        "附注联动": {
+          "line_start": 6675,
+          "line_end": 6712,
+          "lines": 38
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 6713,
+          "line_end": 6730,
+          "lines": 18
+        },
+        "准则依据": {
+          "line_start": 6731,
+          "line_end": 6739,
+          "lines": 9
+        },
+        "本卷交付确认": {
+          "line_start": 6750,
+          "line_end": 6763,
+          "lines": 14
+        },
+        "常见问题": {
+          "line_start": 6740,
+          "line_end": 6749,
+          "lines": 10
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A4",
+      "title": "衍生金融资产",
+      "body_title": "衍生金融资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A4.md",
+      "source_chars": 4375,
+      "line_start": 6764,
+      "line_end": 6887,
+      "elements": {
+        "物理定位": {
+          "line_start": 6782,
+          "line_end": 6796,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 6797,
+          "line_end": 6814,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 6815,
+          "line_end": 6838,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 6839,
+          "line_end": 6867,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 6868,
+          "line_end": 6887,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A5",
+      "title": "应收票据",
+      "body_title": "应收票据",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A5.md",
+      "source_chars": 18502,
+      "line_start": 6888,
+      "line_end": 7182,
+      "elements": {
+        "物理定位": {
+          "line_start": 6904,
+          "line_end": 6925,
+          "lines": 22
+        },
+        "表头与全区域列名": {
+          "line_start": 6926,
+          "line_end": 6970,
+          "lines": 45
+        },
+        "锚点与关键公式": {
+          "line_start": 6971,
+          "line_end": 7033,
+          "lines": 63
+        },
+        "AI填列指令": {
+          "line_start": 7034,
+          "line_end": 7093,
+          "lines": 60
+        },
+        "附注联动": {
+          "line_start": 7094,
+          "line_end": 7129,
+          "lines": 36
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 7130,
+          "line_end": 7148,
+          "lines": 19
+        },
+        "准则依据": {
+          "line_start": 7149,
+          "line_end": 7157,
+          "lines": 9
+        },
+        "本卷交付确认": {
+          "line_start": 7168,
+          "line_end": 7182,
+          "lines": 15
+        },
+        "常见问题": {
+          "line_start": 7158,
+          "line_end": 7167,
+          "lines": 10
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A6",
+      "title": "应收账款",
+      "body_title": "应收账款",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A6.md",
+      "source_chars": 14289,
+      "line_start": 7183,
+      "line_end": 7451,
+      "elements": {
+        "物理定位": {
+          "line_start": 7200,
+          "line_end": 7221,
+          "lines": 22
+        },
+        "表头与全区域列名": {
+          "line_start": 7222,
+          "line_end": 7276,
+          "lines": 55
+        },
+        "锚点与关键公式": {
+          "line_start": 7277,
+          "line_end": 7325,
+          "lines": 49
+        },
+        "AI填列指令": {
+          "line_start": 7326,
+          "line_end": 7376,
+          "lines": 51
+        },
+        "附注联动": {
+          "line_start": 7377,
+          "line_end": 7402,
+          "lines": 26
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 7403,
+          "line_end": 7420,
+          "lines": 18
+        },
+        "准则依据": {
+          "line_start": 7421,
+          "line_end": 7429,
+          "lines": 9
+        },
+        "本卷交付确认": {
+          "line_start": 7440,
+          "line_end": 7451,
+          "lines": 12
+        },
+        "常见问题": {
+          "line_start": 7430,
+          "line_end": 7439,
+          "lines": 10
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A7",
+      "title": "应收款项融资",
+      "body_title": "应收款项融资",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A7.md",
+      "source_chars": 14849,
+      "line_start": 7452,
+      "line_end": 7721,
+      "elements": {
+        "物理定位": {
+          "line_start": 7469,
+          "line_end": 7489,
+          "lines": 21
+        },
+        "表头与全区域列名": {
+          "line_start": 7490,
+          "line_end": 7550,
+          "lines": 61
+        },
+        "锚点与关键公式": {
+          "line_start": 7551,
+          "line_end": 7595,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 7596,
+          "line_end": 7647,
+          "lines": 52
+        },
+        "附注联动": {
+          "line_start": 7648,
+          "line_end": 7672,
+          "lines": 25
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 7673,
+          "line_end": 7690,
+          "lines": 18
+        },
+        "准则依据": {
+          "line_start": 7691,
+          "line_end": 7699,
+          "lines": 9
+        },
+        "本卷交付确认": {
+          "line_start": 7710,
+          "line_end": 7721,
+          "lines": 12
+        },
+        "常见问题": {
+          "line_start": 7700,
+          "line_end": 7709,
+          "lines": 10
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A8",
+      "title": "预付款项",
+      "body_title": "预付款项",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A8.md",
+      "source_chars": 15134,
+      "line_start": 7722,
+      "line_end": 8019,
+      "elements": {
+        "物理定位": {
+          "line_start": 7739,
+          "line_end": 7759,
+          "lines": 21
+        },
+        "表头与全区域列名": {
+          "line_start": 7760,
+          "line_end": 7844,
+          "lines": 85
+        },
+        "锚点与关键公式": {
+          "line_start": 7845,
+          "line_end": 7890,
+          "lines": 46
+        },
+        "AI填列指令": {
+          "line_start": 7891,
+          "line_end": 7943,
+          "lines": 53
+        },
+        "附注联动": {
+          "line_start": 7944,
+          "line_end": 7967,
+          "lines": 24
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 7968,
+          "line_end": 7986,
+          "lines": 19
+        },
+        "准则依据": {
+          "line_start": 7987,
+          "line_end": 7996,
+          "lines": 10
+        },
+        "本卷交付确认": {
+          "line_start": 8007,
+          "line_end": 8019,
+          "lines": 13
+        },
+        "常见问题": {
+          "line_start": 7997,
+          "line_end": 8006,
+          "lines": 10
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A9",
+      "title": "其他应收款",
+      "body_title": "其他应收款",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A9.md",
+      "source_chars": 16749,
+      "line_start": 8020,
+      "line_end": 8302,
+      "elements": {
+        "物理定位": {
+          "line_start": 8037,
+          "line_end": 8099,
+          "lines": 63
+        },
+        "表头与全区域列名": {
+          "line_start": 8100,
+          "line_end": 8219,
+          "lines": 120
+        },
+        "锚点与关键公式": {
+          "line_start": 8220,
+          "line_end": 8249,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 8250,
+          "line_end": 8279,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 8280,
+          "line_end": 8302,
+          "lines": 23
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A10",
+      "title": "存货",
+      "body_title": "存货",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A10.md",
+      "source_chars": 6047,
+      "line_start": 8303,
+      "line_end": 8444,
+      "elements": {
+        "物理定位": {
+          "line_start": 8321,
+          "line_end": 8335,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 8336,
+          "line_end": 8371,
+          "lines": 36
+        },
+        "锚点与关键公式": {
+          "line_start": 8372,
+          "line_end": 8395,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 8396,
+          "line_end": 8424,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 8425,
+          "line_end": 8444,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A11",
+      "title": "合同资产",
+      "body_title": "合同资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A11.md",
+      "source_chars": 17868,
+      "line_start": 8445,
+      "line_end": 8778,
+      "elements": {
+        "物理定位": {
+          "line_start": 8462,
+          "line_end": 8482,
+          "lines": 21
+        },
+        "表头与全区域列名": {
+          "line_start": 8483,
+          "line_end": 8557,
+          "lines": 75
+        },
+        "锚点与关键公式": {
+          "line_start": 8558,
+          "line_end": 8603,
+          "lines": 46
+        },
+        "AI填列指令": {
+          "line_start": 8604,
+          "line_end": 8669,
+          "lines": 66
+        },
+        "附注联动": {
+          "line_start": 8670,
+          "line_end": 8711,
+          "lines": 42
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 8712,
+          "line_end": 8727,
+          "lines": 16
+        },
+        "准则依据": {
+          "line_start": 8728,
+          "line_end": 8737,
+          "lines": 10
+        },
+        "本卷交付确认": {
+          "line_start": 8752,
+          "line_end": 8778,
+          "lines": 27
+        },
+        "常见问题": {
+          "line_start": 8738,
+          "line_end": 8751,
+          "lines": 14
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A12",
+      "title": "持有待售资产",
+      "body_title": "持有待售资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A12.md",
+      "source_chars": 4585,
+      "line_start": 8779,
+      "line_end": 8903,
+      "elements": {
+        "物理定位": {
+          "line_start": 8797,
+          "line_end": 8811,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 8812,
+          "line_end": 8830,
+          "lines": 19
+        },
+        "锚点与关键公式": {
+          "line_start": 8831,
+          "line_end": 8854,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 8855,
+          "line_end": 8883,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 8884,
+          "line_end": 8903,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A13",
+      "title": "一年内到期的非流动资产",
+      "body_title": "一年内到期的非流动资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A13.md",
+      "source_chars": 4659,
+      "line_start": 8904,
+      "line_end": 9027,
+      "elements": {
+        "物理定位": {
+          "line_start": 8922,
+          "line_end": 8936,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 8937,
+          "line_end": 8954,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 8955,
+          "line_end": 8978,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 8979,
+          "line_end": 9007,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 9008,
+          "line_end": 9027,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A14",
+      "title": "其他流动资产",
+      "body_title": "其他流动资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A14.md",
+      "source_chars": 20935,
+      "line_start": 9028,
+      "line_end": 9393,
+      "elements": {
+        "物理定位": {
+          "line_start": 9045,
+          "line_end": 9077,
+          "lines": 33
+        },
+        "表头与全区域列名": {
+          "line_start": 9078,
+          "line_end": 9164,
+          "lines": 87
+        },
+        "锚点与关键公式": {
+          "line_start": 9165,
+          "line_end": 9211,
+          "lines": 47
+        },
+        "AI填列指令": {
+          "line_start": 9212,
+          "line_end": 9281,
+          "lines": 70
+        },
+        "附注联动": {
+          "line_start": 9282,
+          "line_end": 9322,
+          "lines": 41
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 9323,
+          "line_end": 9339,
+          "lines": 17
+        },
+        "准则依据": {
+          "line_start": 9340,
+          "line_end": 9350,
+          "lines": 11
+        },
+        "本卷交付确认": {
+          "line_start": 9365,
+          "line_end": 9393,
+          "lines": 29
+        },
+        "常见问题": {
+          "line_start": 9351,
+          "line_end": 9364,
+          "lines": 14
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A15",
+      "title": "可供出售金融资产",
+      "body_title": "可供出售金融资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A15.md",
+      "source_chars": 17466,
+      "line_start": 9394,
+      "line_end": 9704,
+      "elements": {
+        "物理定位": {
+          "line_start": 9411,
+          "line_end": 9441,
+          "lines": 31
+        },
+        "表头与全区域列名": {
+          "line_start": 9442,
+          "line_end": 9477,
+          "lines": 36
+        },
+        "锚点与关键公式": {
+          "line_start": 9478,
+          "line_end": 9525,
+          "lines": 48
+        },
+        "AI填列指令": {
+          "line_start": 9526,
+          "line_end": 9576,
+          "lines": 51
+        },
+        "附注联动": {
+          "line_start": 9577,
+          "line_end": 9614,
+          "lines": 38
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 9615,
+          "line_end": 9630,
+          "lines": 16
+        },
+        "准则依据": {
+          "line_start": 9631,
+          "line_end": 9646,
+          "lines": 16
+        },
+        "本卷交付确认": {
+          "line_start": 9672,
+          "line_end": 9704,
+          "lines": 33
+        },
+        "常见问题": {
+          "line_start": 9647,
+          "line_end": 9671,
+          "lines": 25
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A16",
+      "title": "持有至到期投资",
+      "body_title": "持有至到期投资",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A16.md",
+      "source_chars": 4432,
+      "line_start": 9705,
+      "line_end": 9828,
+      "elements": {
+        "物理定位": {
+          "line_start": 9723,
+          "line_end": 9737,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 9738,
+          "line_end": 9755,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 9756,
+          "line_end": 9779,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 9780,
+          "line_end": 9808,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 9809,
+          "line_end": 9828,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A17",
+      "title": "债权投资",
+      "body_title": "债权投资",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A17.md",
+      "source_chars": 21411,
+      "line_start": 9829,
+      "line_end": 10218,
+      "elements": {
+        "物理定位": {
+          "line_start": 9846,
+          "line_end": 9871,
+          "lines": 26
+        },
+        "表头与全区域列名": {
+          "line_start": 9872,
+          "line_end": 9947,
+          "lines": 76
+        },
+        "锚点与关键公式": {
+          "line_start": 9948,
+          "line_end": 10007,
+          "lines": 60
+        },
+        "AI填列指令": {
+          "line_start": 10008,
+          "line_end": 10075,
+          "lines": 68
+        },
+        "附注联动": {
+          "line_start": 10076,
+          "line_end": 10116,
+          "lines": 41
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 10117,
+          "line_end": 10133,
+          "lines": 17
+        },
+        "准则依据": {
+          "line_start": 10134,
+          "line_end": 10149,
+          "lines": 16
+        },
+        "本卷交付确认": {
+          "line_start": 10186,
+          "line_end": 10218,
+          "lines": 33
+        },
+        "常见问题": {
+          "line_start": 10150,
+          "line_end": 10185,
+          "lines": 36
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A18",
+      "title": "债权投资",
+      "body_title": "债权投资",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A18.md",
+      "source_chars": 4431,
+      "line_start": 10219,
+      "line_end": 10342,
+      "elements": {
+        "物理定位": {
+          "line_start": 10237,
+          "line_end": 10251,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 10252,
+          "line_end": 10269,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 10270,
+          "line_end": 10293,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 10294,
+          "line_end": 10322,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 10323,
+          "line_end": 10342,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A19",
+      "title": "长期应收款",
+      "body_title": "长期应收款",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A19.md",
+      "source_chars": 4882,
+      "line_start": 10343,
+      "line_end": 10470,
+      "elements": {
+        "物理定位": {
+          "line_start": 10361,
+          "line_end": 10375,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 10376,
+          "line_end": 10397,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 10398,
+          "line_end": 10421,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 10422,
+          "line_end": 10450,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 10451,
+          "line_end": 10470,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A20",
+      "title": "长期股权投资",
+      "body_title": "长期股权投资",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch1_A20.md",
+      "source_chars": 22305,
+      "line_start": 10471,
+      "line_end": 10876,
+      "elements": {
+        "物理定位": {
+          "line_start": 10488,
+          "line_end": 10509,
+          "lines": 22
+        },
+        "表头与全区域列名": {
+          "line_start": 10510,
+          "line_end": 10593,
+          "lines": 84
+        },
+        "锚点与关键公式": {
+          "line_start": 10594,
+          "line_end": 10664,
+          "lines": 71
+        },
+        "AI填列指令": {
+          "line_start": 10665,
+          "line_end": 10726,
+          "lines": 62
+        },
+        "附注联动": {
+          "line_start": 10727,
+          "line_end": 10765,
+          "lines": 39
+        }
+      },
+      "extras": {
+        "质量校验清单": {
+          "line_start": 10766,
+          "line_end": 10784,
+          "lines": 19
+        },
+        "准则依据": {
+          "line_start": 10785,
+          "line_end": 10800,
+          "lines": 16
+        },
+        "本卷交付确认": {
+          "line_start": 10836,
+          "line_end": 10876,
+          "lines": 41
+        },
+        "常见问题": {
+          "line_start": 10801,
+          "line_end": 10835,
+          "lines": 35
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A21",
+      "title": "其他权益工具投资",
+      "body_title": "其他权益工具投资",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A21.md",
+      "source_chars": 4430,
+      "line_start": 10877,
+      "line_end": 11000,
+      "elements": {
+        "物理定位": {
+          "line_start": 10895,
+          "line_end": 10909,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 10910,
+          "line_end": 10927,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 10928,
+          "line_end": 10951,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 10952,
+          "line_end": 10980,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 10981,
+          "line_end": 11000,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A22",
+      "title": "其他非流动金融资产",
+      "body_title": "其他非流动金融资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A22.md",
+      "source_chars": 4450,
+      "line_start": 11001,
+      "line_end": 11124,
+      "elements": {
+        "物理定位": {
+          "line_start": 11019,
+          "line_end": 11033,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 11034,
+          "line_end": 11051,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 11052,
+          "line_end": 11075,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 11076,
+          "line_end": 11104,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 11105,
+          "line_end": 11124,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A23",
+      "title": "投资性房地产",
+      "body_title": "投资性房地产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A23.md",
+      "source_chars": 4512,
+      "line_start": 11125,
+      "line_end": 11248,
+      "elements": {
+        "物理定位": {
+          "line_start": 11143,
+          "line_end": 11157,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 11158,
+          "line_end": 11175,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 11176,
+          "line_end": 11199,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 11200,
+          "line_end": 11228,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 11229,
+          "line_end": 11248,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A24",
+      "title": "固定资产",
+      "body_title": "固定资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A24.md",
+      "source_chars": 5038,
+      "line_start": 11249,
+      "line_end": 11378,
+      "elements": {
+        "物理定位": {
+          "line_start": 11267,
+          "line_end": 11281,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 11282,
+          "line_end": 11305,
+          "lines": 24
+        },
+        "锚点与关键公式": {
+          "line_start": 11306,
+          "line_end": 11329,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 11330,
+          "line_end": 11358,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 11359,
+          "line_end": 11378,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A25",
+      "title": "在建工程",
+      "body_title": "在建工程",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A25.md",
+      "source_chars": 4870,
+      "line_start": 11379,
+      "line_end": 11505,
+      "elements": {
+        "物理定位": {
+          "line_start": 11397,
+          "line_end": 11411,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 11412,
+          "line_end": 11432,
+          "lines": 21
+        },
+        "锚点与关键公式": {
+          "line_start": 11433,
+          "line_end": 11456,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 11457,
+          "line_end": 11485,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 11486,
+          "line_end": 11505,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A26",
+      "title": "生产性生物资产",
+      "body_title": "生产性生物资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A26.md",
+      "source_chars": 4409,
+      "line_start": 11506,
+      "line_end": 11629,
+      "elements": {
+        "物理定位": {
+          "line_start": 11524,
+          "line_end": 11538,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 11539,
+          "line_end": 11556,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 11557,
+          "line_end": 11580,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 11581,
+          "line_end": 11609,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 11610,
+          "line_end": 11629,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A27",
+      "title": "油气资产",
+      "body_title": "油气资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A27.md",
+      "source_chars": 4329,
+      "line_start": 11630,
+      "line_end": 11753,
+      "elements": {
+        "物理定位": {
+          "line_start": 11648,
+          "line_end": 11662,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 11663,
+          "line_end": 11680,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 11681,
+          "line_end": 11704,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 11705,
+          "line_end": 11733,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 11734,
+          "line_end": 11753,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A28",
+      "title": "使用权资产",
+      "body_title": "使用权资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A28.md",
+      "source_chars": 4860,
+      "line_start": 11754,
+      "line_end": 11881,
+      "elements": {
+        "物理定位": {
+          "line_start": 11772,
+          "line_end": 11786,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 11787,
+          "line_end": 11808,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 11809,
+          "line_end": 11832,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 11833,
+          "line_end": 11861,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 11862,
+          "line_end": 11881,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A29",
+      "title": "无形资产",
+      "body_title": "无形资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A29.md",
+      "source_chars": 4707,
+      "line_start": 11882,
+      "line_end": 12008,
+      "elements": {
+        "物理定位": {
+          "line_start": 11900,
+          "line_end": 11914,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 11915,
+          "line_end": 11935,
+          "lines": 21
+        },
+        "锚点与关键公式": {
+          "line_start": 11936,
+          "line_end": 11959,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 11960,
+          "line_end": 11988,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 11989,
+          "line_end": 12008,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A30",
+      "title": "开发支出",
+      "body_title": "开发支出",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A30.md",
+      "source_chars": 4624,
+      "line_start": 12009,
+      "line_end": 12134,
+      "elements": {
+        "物理定位": {
+          "line_start": 12027,
+          "line_end": 12041,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 12042,
+          "line_end": 12061,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 12062,
+          "line_end": 12085,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 12086,
+          "line_end": 12114,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 12115,
+          "line_end": 12134,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A31",
+      "title": "商誉",
+      "body_title": "商誉",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A31.md",
+      "source_chars": 4303,
+      "line_start": 12135,
+      "line_end": 12258,
+      "elements": {
+        "物理定位": {
+          "line_start": 12153,
+          "line_end": 12167,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 12168,
+          "line_end": 12185,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 12186,
+          "line_end": 12209,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 12210,
+          "line_end": 12238,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 12239,
+          "line_end": 12258,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A32",
+      "title": "长期待摊费用",
+      "body_title": "长期待摊费用",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A32.md",
+      "source_chars": 4739,
+      "line_start": 12259,
+      "line_end": 12384,
+      "elements": {
+        "物理定位": {
+          "line_start": 12277,
+          "line_end": 12291,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 12292,
+          "line_end": 12311,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 12312,
+          "line_end": 12335,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 12336,
+          "line_end": 12364,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 12365,
+          "line_end": 12384,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A33",
+      "title": "递延所得税资产",
+      "body_title": "递延所得税资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A33.md",
+      "source_chars": 4635,
+      "line_start": 12385,
+      "line_end": 12509,
+      "elements": {
+        "物理定位": {
+          "line_start": 12403,
+          "line_end": 12417,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 12418,
+          "line_end": 12436,
+          "lines": 19
+        },
+        "锚点与关键公式": {
+          "line_start": 12437,
+          "line_end": 12460,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 12461,
+          "line_end": 12489,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 12490,
+          "line_end": 12509,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "A34",
+      "title": "其他非流动资产",
+      "body_title": "其他非流动资产",
+      "family": "A",
+      "family_name": "资产类",
+      "section": "§6.{i}",
+      "source_file": "M3prime_A_batch2_A34.md",
+      "source_chars": 4502,
+      "line_start": 12510,
+      "line_end": 12642,
+      "elements": {
+        "物理定位": {
+          "line_start": 12528,
+          "line_end": 12542,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 12543,
+          "line_end": 12560,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 12561,
+          "line_end": 12584,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 12585,
+          "line_end": 12613,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 12614,
+          "line_end": 12633,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B1",
+      "title": "短期借款",
+      "body_title": "短期借款",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B1.md",
+      "source_chars": 5339,
+      "line_start": 12643,
+      "line_end": 12770,
+      "elements": {
+        "物理定位": {
+          "line_start": 12661,
+          "line_end": 12675,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 12676,
+          "line_end": 12695,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 12696,
+          "line_end": 12719,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 12720,
+          "line_end": 12748,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 12749,
+          "line_end": 12770,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B2",
+      "title": "以公允价值计量且其变动计入当期损益的金融负债",
+      "body_title": "以公允价值计量且其变动计入当期损益的金融负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B2.md",
+      "source_chars": 5164,
+      "line_start": 12771,
+      "line_end": 12896,
+      "elements": {
+        "物理定位": {
+          "line_start": 12789,
+          "line_end": 12803,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 12804,
+          "line_end": 12821,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 12822,
+          "line_end": 12845,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 12846,
+          "line_end": 12874,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 12875,
+          "line_end": 12896,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B3",
+      "title": "交易性金融负债",
+      "body_title": "交易性金融负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B3.md",
+      "source_chars": 4765,
+      "line_start": 12897,
+      "line_end": 13022,
+      "elements": {
+        "物理定位": {
+          "line_start": 12915,
+          "line_end": 12929,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 12930,
+          "line_end": 12947,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 12948,
+          "line_end": 12971,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 12972,
+          "line_end": 13000,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 13001,
+          "line_end": 13022,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B4",
+      "title": "衍生金融负债",
+      "body_title": "衍生金融负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B4.md",
+      "source_chars": 4757,
+      "line_start": 13023,
+      "line_end": 13148,
+      "elements": {
+        "物理定位": {
+          "line_start": 13041,
+          "line_end": 13055,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 13056,
+          "line_end": 13073,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 13074,
+          "line_end": 13097,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 13098,
+          "line_end": 13126,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 13127,
+          "line_end": 13148,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B5",
+      "title": "应付票据",
+      "body_title": "应付票据",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B5.md",
+      "source_chars": 5092,
+      "line_start": 13149,
+      "line_end": 13275,
+      "elements": {
+        "物理定位": {
+          "line_start": 13167,
+          "line_end": 13181,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 13182,
+          "line_end": 13200,
+          "lines": 19
+        },
+        "锚点与关键公式": {
+          "line_start": 13201,
+          "line_end": 13224,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 13225,
+          "line_end": 13253,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 13254,
+          "line_end": 13275,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B6",
+      "title": "应付账款",
+      "body_title": "应付账款",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B6.md",
+      "source_chars": 5480,
+      "line_start": 13276,
+      "line_end": 13403,
+      "elements": {
+        "物理定位": {
+          "line_start": 13294,
+          "line_end": 13308,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 13309,
+          "line_end": 13328,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 13329,
+          "line_end": 13352,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 13353,
+          "line_end": 13381,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 13382,
+          "line_end": 13403,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B7",
+      "title": "预收款项",
+      "body_title": "预收款项",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B7.md",
+      "source_chars": 5506,
+      "line_start": 13404,
+      "line_end": 13531,
+      "elements": {
+        "物理定位": {
+          "line_start": 13422,
+          "line_end": 13436,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 13437,
+          "line_end": 13456,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 13457,
+          "line_end": 13480,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 13481,
+          "line_end": 13509,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 13510,
+          "line_end": 13531,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B8",
+      "title": "合同负债",
+      "body_title": "合同负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B8.md",
+      "source_chars": 4717,
+      "line_start": 13532,
+      "line_end": 13657,
+      "elements": {
+        "物理定位": {
+          "line_start": 13550,
+          "line_end": 13564,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 13565,
+          "line_end": 13582,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 13583,
+          "line_end": 13606,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 13607,
+          "line_end": 13635,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 13636,
+          "line_end": 13657,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B9",
+      "title": "应付职工薪酬",
+      "body_title": "应付职工薪酬",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B9.md",
+      "source_chars": 5595,
+      "line_start": 13658,
+      "line_end": 13786,
+      "elements": {
+        "物理定位": {
+          "line_start": 13676,
+          "line_end": 13690,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 13691,
+          "line_end": 13711,
+          "lines": 21
+        },
+        "锚点与关键公式": {
+          "line_start": 13712,
+          "line_end": 13735,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 13736,
+          "line_end": 13764,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 13765,
+          "line_end": 13786,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B10",
+      "title": "应交税费",
+      "body_title": "应交税费",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B10.md",
+      "source_chars": 5909,
+      "line_start": 13787,
+      "line_end": 13917,
+      "elements": {
+        "物理定位": {
+          "line_start": 13805,
+          "line_end": 13819,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 13820,
+          "line_end": 13842,
+          "lines": 23
+        },
+        "锚点与关键公式": {
+          "line_start": 13843,
+          "line_end": 13866,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 13867,
+          "line_end": 13895,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 13896,
+          "line_end": 13917,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B11",
+      "title": "其他应付款",
+      "body_title": "其他应付款",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B11.md",
+      "source_chars": 5596,
+      "line_start": 13918,
+      "line_end": 14045,
+      "elements": {
+        "物理定位": {
+          "line_start": 13936,
+          "line_end": 13950,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 13951,
+          "line_end": 13970,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 13971,
+          "line_end": 13994,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 13995,
+          "line_end": 14023,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 14024,
+          "line_end": 14045,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B12",
+      "title": "持有待售负债",
+      "body_title": "持有待售负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B12.md",
+      "source_chars": 4764,
+      "line_start": 14046,
+      "line_end": 14171,
+      "elements": {
+        "物理定位": {
+          "line_start": 14064,
+          "line_end": 14078,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 14079,
+          "line_end": 14096,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 14097,
+          "line_end": 14120,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 14121,
+          "line_end": 14149,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 14150,
+          "line_end": 14171,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B13",
+      "title": "一年内到期的非流动负债",
+      "body_title": "一年内到期的非流动负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B13.md",
+      "source_chars": 5395,
+      "line_start": 14172,
+      "line_end": 14298,
+      "elements": {
+        "物理定位": {
+          "line_start": 14190,
+          "line_end": 14204,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 14205,
+          "line_end": 14223,
+          "lines": 19
+        },
+        "锚点与关键公式": {
+          "line_start": 14224,
+          "line_end": 14247,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 14248,
+          "line_end": 14276,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 14277,
+          "line_end": 14298,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B14",
+      "title": "其他流动负债",
+      "body_title": "其他流动负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B14.md",
+      "source_chars": 4735,
+      "line_start": 14299,
+      "line_end": 14424,
+      "elements": {
+        "物理定位": {
+          "line_start": 14317,
+          "line_end": 14331,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 14332,
+          "line_end": 14349,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 14350,
+          "line_end": 14373,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 14374,
+          "line_end": 14402,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 14403,
+          "line_end": 14424,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B15",
+      "title": "长期借款",
+      "body_title": "长期借款",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B15.md",
+      "source_chars": 4957,
+      "line_start": 14425,
+      "line_end": 14550,
+      "elements": {
+        "物理定位": {
+          "line_start": 14443,
+          "line_end": 14457,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 14458,
+          "line_end": 14475,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 14476,
+          "line_end": 14499,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 14500,
+          "line_end": 14528,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 14529,
+          "line_end": 14550,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B16",
+      "title": "应付债券",
+      "body_title": "应付债券",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B16.md",
+      "source_chars": 4708,
+      "line_start": 14551,
+      "line_end": 14676,
+      "elements": {
+        "物理定位": {
+          "line_start": 14569,
+          "line_end": 14583,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 14584,
+          "line_end": 14601,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 14602,
+          "line_end": 14625,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 14626,
+          "line_end": 14654,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 14655,
+          "line_end": 14676,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B17",
+      "title": "租赁负债",
+      "body_title": "租赁负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B17.md",
+      "source_chars": 4755,
+      "line_start": 14677,
+      "line_end": 14802,
+      "elements": {
+        "物理定位": {
+          "line_start": 14695,
+          "line_end": 14709,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 14710,
+          "line_end": 14727,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 14728,
+          "line_end": 14751,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 14752,
+          "line_end": 14780,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 14781,
+          "line_end": 14802,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B18",
+      "title": "长期应付款",
+      "body_title": "长期应付款",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B18.md",
+      "source_chars": 4722,
+      "line_start": 14803,
+      "line_end": 14928,
+      "elements": {
+        "物理定位": {
+          "line_start": 14821,
+          "line_end": 14835,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 14836,
+          "line_end": 14853,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 14854,
+          "line_end": 14877,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 14878,
+          "line_end": 14906,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 14907,
+          "line_end": 14928,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B19",
+      "title": "预计负债",
+      "body_title": "预计负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B19.md",
+      "source_chars": 4726,
+      "line_start": 14929,
+      "line_end": 15054,
+      "elements": {
+        "物理定位": {
+          "line_start": 14947,
+          "line_end": 14961,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 14962,
+          "line_end": 14979,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 14980,
+          "line_end": 15003,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 15004,
+          "line_end": 15032,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 15033,
+          "line_end": 15054,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B20",
+      "title": "递延收益",
+      "body_title": "递延收益",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B20.md",
+      "source_chars": 4716,
+      "line_start": 15055,
+      "line_end": 15180,
+      "elements": {
+        "物理定位": {
+          "line_start": 15073,
+          "line_end": 15087,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 15088,
+          "line_end": 15105,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 15106,
+          "line_end": 15129,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 15130,
+          "line_end": 15158,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 15159,
+          "line_end": 15180,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B21",
+      "title": "递延所得税负债",
+      "body_title": "递延所得税负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B21.md",
+      "source_chars": 4790,
+      "line_start": 15181,
+      "line_end": 15306,
+      "elements": {
+        "物理定位": {
+          "line_start": 15199,
+          "line_end": 15213,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 15214,
+          "line_end": 15231,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 15232,
+          "line_end": 15255,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 15256,
+          "line_end": 15284,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 15285,
+          "line_end": 15306,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "B22",
+      "title": "其他非流动负债",
+      "body_title": "其他非流动负债",
+      "family": "B",
+      "family_name": "负债类",
+      "section": "§7.{i}",
+      "source_file": "M3prime_B_batch7_B22.md",
+      "source_chars": 4763,
+      "line_start": 15307,
+      "line_end": 15441,
+      "elements": {
+        "物理定位": {
+          "line_start": 15325,
+          "line_end": 15339,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 15340,
+          "line_end": 15357,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 15358,
+          "line_end": 15381,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 15382,
+          "line_end": 15410,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 15411,
+          "line_end": 15432,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "C1",
+      "title": "实收资本（股本）",
+      "body_title": "实收资本（股本）",
+      "family": "C",
+      "family_name": "所有者权益类",
+      "section": "§8.{i}",
+      "source_file": "M3prime_C_batch5_C1.md",
+      "source_chars": 5136,
+      "line_start": 15442,
+      "line_end": 15569,
+      "elements": {
+        "物理定位": {
+          "line_start": 15460,
+          "line_end": 15474,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 15475,
+          "line_end": 15493,
+          "lines": 19
+        },
+        "锚点与关键公式": {
+          "line_start": 15494,
+          "line_end": 15520,
+          "lines": 27
+        },
+        "AI填列指令": {
+          "line_start": 15521,
+          "line_end": 15549,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 15550,
+          "line_end": 15569,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "C2",
+      "title": "其他权益工具",
+      "body_title": "其他权益工具",
+      "family": "C",
+      "family_name": "所有者权益类",
+      "section": "§8.{i}",
+      "source_file": "M3prime_C_batch5_C2.md",
+      "source_chars": 4616,
+      "line_start": 15570,
+      "line_end": 15694,
+      "elements": {
+        "物理定位": {
+          "line_start": 15588,
+          "line_end": 15602,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 15603,
+          "line_end": 15620,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 15621,
+          "line_end": 15645,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 15646,
+          "line_end": 15674,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 15675,
+          "line_end": 15694,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "C3",
+      "title": "资本公积",
+      "body_title": "资本公积",
+      "family": "C",
+      "family_name": "所有者权益类",
+      "section": "§8.{i}",
+      "source_file": "M3prime_C_batch5_C3.md",
+      "source_chars": 4559,
+      "line_start": 15695,
+      "line_end": 15819,
+      "elements": {
+        "物理定位": {
+          "line_start": 15713,
+          "line_end": 15727,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 15728,
+          "line_end": 15745,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 15746,
+          "line_end": 15770,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 15771,
+          "line_end": 15799,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 15800,
+          "line_end": 15819,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "C4",
+      "title": "库存股",
+      "body_title": "库存股",
+      "family": "C",
+      "family_name": "所有者权益类",
+      "section": "§8.{i}",
+      "source_file": "M3prime_C_batch5_C4.md",
+      "source_chars": 4509,
+      "line_start": 15820,
+      "line_end": 15944,
+      "elements": {
+        "物理定位": {
+          "line_start": 15838,
+          "line_end": 15852,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 15853,
+          "line_end": 15870,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 15871,
+          "line_end": 15895,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 15896,
+          "line_end": 15924,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 15925,
+          "line_end": 15944,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "C5",
+      "title": "其他综合收益",
+      "body_title": "其他综合收益",
+      "family": "C",
+      "family_name": "所有者权益类",
+      "section": "§8.{i}",
+      "source_file": "M3prime_C_batch5_C5.md",
+      "source_chars": 4600,
+      "line_start": 15945,
+      "line_end": 16069,
+      "elements": {
+        "物理定位": {
+          "line_start": 15963,
+          "line_end": 15977,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 15978,
+          "line_end": 15995,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 15996,
+          "line_end": 16020,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 16021,
+          "line_end": 16049,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 16050,
+          "line_end": 16069,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "C6",
+      "title": "专项储备",
+      "body_title": "专项储备",
+      "family": "C",
+      "family_name": "所有者权益类",
+      "section": "§8.{i}",
+      "source_file": "M3prime_C_batch5_C6.md",
+      "source_chars": 4567,
+      "line_start": 16070,
+      "line_end": 16194,
+      "elements": {
+        "物理定位": {
+          "line_start": 16088,
+          "line_end": 16102,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 16103,
+          "line_end": 16120,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 16121,
+          "line_end": 16145,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 16146,
+          "line_end": 16174,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 16175,
+          "line_end": 16194,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "C7",
+      "title": "盈余公积",
+      "body_title": "盈余公积",
+      "family": "C",
+      "family_name": "所有者权益类",
+      "section": "§8.{i}",
+      "source_file": "M3prime_C_batch5_C7.md",
+      "source_chars": 4552,
+      "line_start": 16195,
+      "line_end": 16319,
+      "elements": {
+        "物理定位": {
+          "line_start": 16213,
+          "line_end": 16227,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 16228,
+          "line_end": 16245,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 16246,
+          "line_end": 16270,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 16271,
+          "line_end": 16299,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 16300,
+          "line_end": 16319,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "C8",
+      "title": "利润分配",
+      "body_title": "利润分配",
+      "family": "C",
+      "family_name": "所有者权益类",
+      "section": "§8.{i}",
+      "source_file": "M3prime_C_batch5_C8.md",
+      "source_chars": 4547,
+      "line_start": 16320,
+      "line_end": 16453,
+      "elements": {
+        "物理定位": {
+          "line_start": 16338,
+          "line_end": 16352,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 16353,
+          "line_end": 16370,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 16371,
+          "line_end": 16395,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 16396,
+          "line_end": 16424,
+          "lines": 29
+        },
+        "附注联动": {
+          "line_start": 16425,
+          "line_end": 16444,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D1",
+      "title": "营业收入审定表",
+      "body_title": "营业收入审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D1.md",
+      "source_chars": 7378,
+      "line_start": 16454,
+      "line_end": 16630,
+      "elements": {
+        "物理定位": {
+          "line_start": 16470,
+          "line_end": 16485,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 16486,
+          "line_end": 16516,
+          "lines": 31
+        },
+        "锚点与关键公式": {
+          "line_start": 16517,
+          "line_end": 16561,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 16562,
+          "line_end": 16594,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 16595,
+          "line_end": 16611,
+          "lines": 17
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 16612,
+          "line_end": 16618,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 16619,
+          "line_end": 16630,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D2",
+      "title": "营业成本审定表",
+      "body_title": "营业成本审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D2.md",
+      "source_chars": 7245,
+      "line_start": 16631,
+      "line_end": 16806,
+      "elements": {
+        "物理定位": {
+          "line_start": 16647,
+          "line_end": 16662,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 16663,
+          "line_end": 16693,
+          "lines": 31
+        },
+        "锚点与关键公式": {
+          "line_start": 16694,
+          "line_end": 16738,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 16739,
+          "line_end": 16771,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 16772,
+          "line_end": 16787,
+          "lines": 16
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 16788,
+          "line_end": 16794,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 16795,
+          "line_end": 16806,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D3",
+      "title": "税金及附加",
+      "body_title": "税金及附加",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D3.md",
+      "source_chars": 6535,
+      "line_start": 16807,
+      "line_end": 16973,
+      "elements": {
+        "物理定位": {
+          "line_start": 16823,
+          "line_end": 16838,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 16839,
+          "line_end": 16860,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 16861,
+          "line_end": 16905,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 16906,
+          "line_end": 16938,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 16939,
+          "line_end": 16954,
+          "lines": 16
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 16955,
+          "line_end": 16961,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 16962,
+          "line_end": 16973,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D4",
+      "title": "销售费用审定表",
+      "body_title": "销售费用审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D4.md",
+      "source_chars": 6543,
+      "line_start": 16974,
+      "line_end": 17139,
+      "elements": {
+        "物理定位": {
+          "line_start": 16990,
+          "line_end": 17005,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 17006,
+          "line_end": 17027,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 17028,
+          "line_end": 17072,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 17073,
+          "line_end": 17105,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 17106,
+          "line_end": 17120,
+          "lines": 15
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 17121,
+          "line_end": 17127,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 17128,
+          "line_end": 17139,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D5",
+      "title": "管理费用审定表",
+      "body_title": "管理费用审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D5.md",
+      "source_chars": 6547,
+      "line_start": 17140,
+      "line_end": 17305,
+      "elements": {
+        "物理定位": {
+          "line_start": 17156,
+          "line_end": 17171,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 17172,
+          "line_end": 17193,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 17194,
+          "line_end": 17238,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 17239,
+          "line_end": 17271,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 17272,
+          "line_end": 17286,
+          "lines": 15
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 17287,
+          "line_end": 17293,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 17294,
+          "line_end": 17305,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D6",
+      "title": "研发费用审定表",
+      "body_title": "研发费用审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D6.md",
+      "source_chars": 6610,
+      "line_start": 17306,
+      "line_end": 17472,
+      "elements": {
+        "物理定位": {
+          "line_start": 17322,
+          "line_end": 17337,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 17338,
+          "line_end": 17359,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 17360,
+          "line_end": 17404,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 17405,
+          "line_end": 17437,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 17438,
+          "line_end": 17453,
+          "lines": 16
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 17454,
+          "line_end": 17460,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 17461,
+          "line_end": 17472,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D7",
+      "title": "财务费用审定表",
+      "body_title": "财务费用审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D7.md",
+      "source_chars": 6603,
+      "line_start": 17473,
+      "line_end": 17639,
+      "elements": {
+        "物理定位": {
+          "line_start": 17489,
+          "line_end": 17504,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 17505,
+          "line_end": 17526,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 17527,
+          "line_end": 17571,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 17572,
+          "line_end": 17604,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 17605,
+          "line_end": 17620,
+          "lines": 16
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 17621,
+          "line_end": 17627,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 17628,
+          "line_end": 17639,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D8",
+      "title": "其他收益审定表",
+      "body_title": "其他收益审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D8.md",
+      "source_chars": 6574,
+      "line_start": 17640,
+      "line_end": 17805,
+      "elements": {
+        "物理定位": {
+          "line_start": 17656,
+          "line_end": 17671,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 17672,
+          "line_end": 17693,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 17694,
+          "line_end": 17738,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 17739,
+          "line_end": 17771,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 17772,
+          "line_end": 17786,
+          "lines": 15
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 17787,
+          "line_end": 17793,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 17794,
+          "line_end": 17805,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D9",
+      "title": "投资收益审定表",
+      "body_title": "投资收益审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D9.md",
+      "source_chars": 6624,
+      "line_start": 17806,
+      "line_end": 17972,
+      "elements": {
+        "物理定位": {
+          "line_start": 17822,
+          "line_end": 17837,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 17838,
+          "line_end": 17859,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 17860,
+          "line_end": 17904,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 17905,
+          "line_end": 17937,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 17938,
+          "line_end": 17953,
+          "lines": 16
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 17954,
+          "line_end": 17960,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 17961,
+          "line_end": 17972,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D10",
+      "title": "净敞口套期收益审定表",
+      "body_title": "净敞口套期收益审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D10.md",
+      "source_chars": 6615,
+      "line_start": 17973,
+      "line_end": 18137,
+      "elements": {
+        "物理定位": {
+          "line_start": 17989,
+          "line_end": 18004,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 18005,
+          "line_end": 18026,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 18027,
+          "line_end": 18071,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 18072,
+          "line_end": 18104,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 18105,
+          "line_end": 18118,
+          "lines": 14
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 18119,
+          "line_end": 18125,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 18126,
+          "line_end": 18137,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D11",
+      "title": "公允价值变动损益审定表",
+      "body_title": "公允价值变动损益审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D11.md",
+      "source_chars": 6731,
+      "line_start": 18138,
+      "line_end": 18303,
+      "elements": {
+        "物理定位": {
+          "line_start": 18154,
+          "line_end": 18169,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 18170,
+          "line_end": 18191,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 18192,
+          "line_end": 18236,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 18237,
+          "line_end": 18269,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 18270,
+          "line_end": 18284,
+          "lines": 15
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 18285,
+          "line_end": 18291,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 18292,
+          "line_end": 18303,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D12",
+      "title": "信用减值损失审定表",
+      "body_title": "信用减值损失审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D12.md",
+      "source_chars": 6629,
+      "line_start": 18304,
+      "line_end": 18469,
+      "elements": {
+        "物理定位": {
+          "line_start": 18320,
+          "line_end": 18335,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 18336,
+          "line_end": 18357,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 18358,
+          "line_end": 18402,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 18403,
+          "line_end": 18435,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 18436,
+          "line_end": 18450,
+          "lines": 15
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 18451,
+          "line_end": 18457,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 18458,
+          "line_end": 18469,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D13",
+      "title": "资产减值损失审定表",
+      "body_title": "资产减值损失审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D13.md",
+      "source_chars": 6656,
+      "line_start": 18470,
+      "line_end": 18635,
+      "elements": {
+        "物理定位": {
+          "line_start": 18486,
+          "line_end": 18501,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 18502,
+          "line_end": 18523,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 18524,
+          "line_end": 18568,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 18569,
+          "line_end": 18601,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 18602,
+          "line_end": 18616,
+          "lines": 15
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 18617,
+          "line_end": 18623,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 18624,
+          "line_end": 18635,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D14",
+      "title": "资产处置收益审定表",
+      "body_title": "资产处置收益审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D14.md",
+      "source_chars": 6658,
+      "line_start": 18636,
+      "line_end": 18801,
+      "elements": {
+        "物理定位": {
+          "line_start": 18652,
+          "line_end": 18667,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 18668,
+          "line_end": 18689,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 18690,
+          "line_end": 18734,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 18735,
+          "line_end": 18767,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 18768,
+          "line_end": 18782,
+          "lines": 15
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 18783,
+          "line_end": 18789,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 18790,
+          "line_end": 18801,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D15",
+      "title": "营业外收入审定表",
+      "body_title": "营业外收入审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D15.md",
+      "source_chars": 6563,
+      "line_start": 18802,
+      "line_end": 18966,
+      "elements": {
+        "物理定位": {
+          "line_start": 18818,
+          "line_end": 18833,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 18834,
+          "line_end": 18855,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 18856,
+          "line_end": 18900,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 18901,
+          "line_end": 18933,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 18934,
+          "line_end": 18947,
+          "lines": 14
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 18948,
+          "line_end": 18954,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 18955,
+          "line_end": 18966,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D16",
+      "title": "营业外支出审定表",
+      "body_title": "营业外支出审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D16.md",
+      "source_chars": 6529,
+      "line_start": 18967,
+      "line_end": 19131,
+      "elements": {
+        "物理定位": {
+          "line_start": 18983,
+          "line_end": 18998,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 18999,
+          "line_end": 19020,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 19021,
+          "line_end": 19065,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 19066,
+          "line_end": 19098,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 19099,
+          "line_end": 19112,
+          "lines": 14
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 19113,
+          "line_end": 19119,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 19120,
+          "line_end": 19131,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D17",
+      "title": "所得税费用审定表",
+      "body_title": "所得税费用审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D17.md",
+      "source_chars": 6604,
+      "line_start": 19132,
+      "line_end": 19297,
+      "elements": {
+        "物理定位": {
+          "line_start": 19148,
+          "line_end": 19163,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 19164,
+          "line_end": 19185,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 19186,
+          "line_end": 19230,
+          "lines": 45
+        },
+        "AI填列指令": {
+          "line_start": 19231,
+          "line_end": 19263,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 19264,
+          "line_end": 19278,
+          "lines": 15
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 19279,
+          "line_end": 19285,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 19286,
+          "line_end": 19297,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "D18",
+      "title": "利润总额审定表",
+      "body_title": "利润总额审定表",
+      "family": "D",
+      "family_name": "损益类",
+      "section": "§9.{i}",
+      "source_file": "M3prime_D_batch6_D18.md",
+      "source_chars": 6571,
+      "line_start": 19298,
+      "line_end": 19470,
+      "elements": {
+        "物理定位": {
+          "line_start": 19314,
+          "line_end": 19329,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 19330,
+          "line_end": 19352,
+          "lines": 23
+        },
+        "锚点与关键公式": {
+          "line_start": 19353,
+          "line_end": 19395,
+          "lines": 43
+        },
+        "AI填列指令": {
+          "line_start": 19396,
+          "line_end": 19428,
+          "lines": 33
+        },
+        "附注联动": {
+          "line_start": 19429,
+          "line_end": 19442,
+          "lines": 14
+        }
+      },
+      "extras": {
+        "准则依据": {
+          "line_start": 19443,
+          "line_end": 19449,
+          "lines": 7
+        },
+        "本卷交付确认": {
+          "line_start": 19450,
+          "line_end": 19461,
+          "lines": 12
+        }
+      },
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G",
+      "title": "企业所得税纳税申报表审定表",
+      "body_title": "企业所得税纳税申报表审定表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.1",
+      "source_file": "M3prime_G_batch8a_G.md",
+      "source_chars": 5362,
+      "line_start": 19471,
+      "line_end": 19599,
+      "elements": {
+        "物理定位": {
+          "line_start": 19489,
+          "line_end": 19503,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 19504,
+          "line_end": 19521,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 19522,
+          "line_end": 19547,
+          "lines": 26
+        },
+        "AI填列指令": {
+          "line_start": 19548,
+          "line_end": 19577,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 19578,
+          "line_end": 19599,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G5XX",
+      "title": "其他项目审定表",
+      "body_title": "其他项目审定表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.2",
+      "source_file": "M3prime_G_batch8b_G5XX.md",
+      "source_chars": 5353,
+      "line_start": 19600,
+      "line_end": 19733,
+      "elements": {
+        "物理定位": {
+          "line_start": 19618,
+          "line_end": 19632,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 19633,
+          "line_end": 19651,
+          "lines": 19
+        },
+        "锚点与关键公式": {
+          "line_start": 19652,
+          "line_end": 19681,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 19682,
+          "line_end": 19711,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 19712,
+          "line_end": 19733,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G101",
+      "title": "一般企业收入明细表",
+      "body_title": "一般企业收入明细表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.3",
+      "source_file": "M3prime_G_batch8a_G101.md",
+      "source_chars": 5830,
+      "line_start": 19734,
+      "line_end": 19870,
+      "elements": {
+        "物理定位": {
+          "line_start": 19752,
+          "line_end": 19766,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 19767,
+          "line_end": 19784,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 19785,
+          "line_end": 19818,
+          "lines": 34
+        },
+        "AI填列指令": {
+          "line_start": 19819,
+          "line_end": 19848,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 19849,
+          "line_end": 19870,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G102",
+      "title": "金融企业收入明细表审核表",
+      "body_title": "金融企业收入明细表审核表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.4",
+      "source_file": "M3prime_G_batch8a_G102.md",
+      "source_chars": 5887,
+      "line_start": 19871,
+      "line_end": 20007,
+      "elements": {
+        "物理定位": {
+          "line_start": 19889,
+          "line_end": 19903,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 19904,
+          "line_end": 19921,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 19922,
+          "line_end": 19955,
+          "lines": 34
+        },
+        "AI填列指令": {
+          "line_start": 19956,
+          "line_end": 19985,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 19986,
+          "line_end": 20007,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G201",
+      "title": "一般企业成本支出明细表",
+      "body_title": "一般企业成本支出明细表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.5",
+      "source_file": "M3prime_G_batch8a_G201.md",
+      "source_chars": 5098,
+      "line_start": 20008,
+      "line_end": 20134,
+      "elements": {
+        "物理定位": {
+          "line_start": 20026,
+          "line_end": 20040,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 20041,
+          "line_end": 20058,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 20059,
+          "line_end": 20082,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 20083,
+          "line_end": 20112,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 20113,
+          "line_end": 20134,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G202",
+      "title": "金融企业支出明细表审核表",
+      "body_title": "金融企业支出明细表审核表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.6",
+      "source_file": "M3prime_G_batch8a_G202.md",
+      "source_chars": 5797,
+      "line_start": 20135,
+      "line_end": 20270,
+      "elements": {
+        "物理定位": {
+          "line_start": 20153,
+          "line_end": 20167,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 20168,
+          "line_end": 20185,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 20186,
+          "line_end": 20218,
+          "lines": 33
+        },
+        "AI填列指令": {
+          "line_start": 20219,
+          "line_end": 20248,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 20249,
+          "line_end": 20270,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G300",
+      "title": "事业单位、民间非营利组织收入、支出明细表审核表",
+      "body_title": "事业单位、民间非营利组织收入、支出明细表审核表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.7",
+      "source_file": "M3prime_G_batch8a_G300.md",
+      "source_chars": 6090,
+      "line_start": 20271,
+      "line_end": 20407,
+      "elements": {
+        "物理定位": {
+          "line_start": 20289,
+          "line_end": 20303,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 20304,
+          "line_end": 20321,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 20322,
+          "line_end": 20355,
+          "lines": 34
+        },
+        "AI填列指令": {
+          "line_start": 20356,
+          "line_end": 20385,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 20386,
+          "line_end": 20407,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G400",
+      "title": "期间费用明细审定表",
+      "body_title": "期间费用明细审定表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.8",
+      "source_file": "M3prime_G_batch8a_G400.md",
+      "source_chars": 5099,
+      "line_start": 20408,
+      "line_end": 20535,
+      "elements": {
+        "物理定位": {
+          "line_start": 20426,
+          "line_end": 20440,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 20441,
+          "line_end": 20458,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 20459,
+          "line_end": 20482,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 20483,
+          "line_end": 20512,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 20513,
+          "line_end": 20535,
+          "lines": 23
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G500",
+      "title": "纳税调整项目明细表审定表",
+      "body_title": "纳税调整项目明细表审定表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.9",
+      "source_file": "M3prime_G_batch8a_G500.md",
+      "source_chars": 5237,
+      "line_start": 20536,
+      "line_end": 20664,
+      "elements": {
+        "物理定位": {
+          "line_start": 20554,
+          "line_end": 20568,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 20569,
+          "line_end": 20586,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 20587,
+          "line_end": 20610,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 20611,
+          "line_end": 20640,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 20641,
+          "line_end": 20664,
+          "lines": 24
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G500X",
+      "title": "(其他)纳税调整项目归集表底稿",
+      "body_title": "(其他)纳税调整项目归集表底稿",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.10",
+      "source_file": "M3prime_G_batch8a_G500X.md",
+      "source_chars": 5227,
+      "line_start": 20665,
+      "line_end": 20791,
+      "elements": {
+        "物理定位": {
+          "line_start": 20683,
+          "line_end": 20697,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 20698,
+          "line_end": 20715,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 20716,
+          "line_end": 20739,
+          "lines": 24
+        },
+        "AI填列指令": {
+          "line_start": 20740,
+          "line_end": 20769,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 20770,
+          "line_end": 20791,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G600",
+      "title": "企业所得税弥补亏损明细审核表",
+      "body_title": "企业所得税弥补亏损明细审核表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.11",
+      "source_file": "M3prime_G_batch8b_G600.md",
+      "source_chars": 5422,
+      "line_start": 20792,
+      "line_end": 20924,
+      "elements": {
+        "物理定位": {
+          "line_start": 20810,
+          "line_end": 20824,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 20825,
+          "line_end": 20846,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 20847,
+          "line_end": 20872,
+          "lines": 26
+        },
+        "AI填列指令": {
+          "line_start": 20873,
+          "line_end": 20902,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 20903,
+          "line_end": 20924,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G701",
+      "title": "免税、减计收入及加计扣除优惠明细表",
+      "body_title": "免税、减计收入及加计扣除优惠明细表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.12",
+      "source_file": "M3prime_G_batch8b_G701.md",
+      "source_chars": 6681,
+      "line_start": 20925,
+      "line_end": 21073,
+      "elements": {
+        "物理定位": {
+          "line_start": 20943,
+          "line_end": 20957,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 20958,
+          "line_end": 20980,
+          "lines": 23
+        },
+        "锚点与关键公式": {
+          "line_start": 20981,
+          "line_end": 21020,
+          "lines": 40
+        },
+        "AI填列指令": {
+          "line_start": 21021,
+          "line_end": 21050,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 21051,
+          "line_end": 21073,
+          "lines": 23
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G702",
+      "title": "所得减免优惠审核汇总表",
+      "body_title": "所得减免优惠审核汇总表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.13",
+      "source_file": "M3prime_G_batch8b_G702.md",
+      "source_chars": 6204,
+      "line_start": 21074,
+      "line_end": 21215,
+      "elements": {
+        "物理定位": {
+          "line_start": 21092,
+          "line_end": 21106,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 21107,
+          "line_end": 21128,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 21129,
+          "line_end": 21162,
+          "lines": 34
+        },
+        "AI填列指令": {
+          "line_start": 21163,
+          "line_end": 21192,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 21193,
+          "line_end": 21215,
+          "lines": 23
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G703",
+      "title": "抵扣应纳税所得额明细审定表",
+      "body_title": "抵扣应纳税所得额明细审定表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.14",
+      "source_file": "M3prime_G_batch8b_G703.md",
+      "source_chars": 5157,
+      "line_start": 21216,
+      "line_end": 21343,
+      "elements": {
+        "物理定位": {
+          "line_start": 21234,
+          "line_end": 21248,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 21249,
+          "line_end": 21266,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 21267,
+          "line_end": 21292,
+          "lines": 26
+        },
+        "AI填列指令": {
+          "line_start": 21293,
+          "line_end": 21322,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 21323,
+          "line_end": 21343,
+          "lines": 21
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G704",
+      "title": "减免所得税优惠明细表",
+      "body_title": "减免所得税优惠明细表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.15",
+      "source_file": "M3prime_G_batch8b_G704.md",
+      "source_chars": 6078,
+      "line_start": 21344,
+      "line_end": 21483,
+      "elements": {
+        "物理定位": {
+          "line_start": 21362,
+          "line_end": 21376,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 21377,
+          "line_end": 21397,
+          "lines": 21
+        },
+        "锚点与关键公式": {
+          "line_start": 21398,
+          "line_end": 21430,
+          "lines": 33
+        },
+        "AI填列指令": {
+          "line_start": 21431,
+          "line_end": 21460,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 21461,
+          "line_end": 21483,
+          "lines": 23
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G705",
+      "title": "税额抵免优惠明细表",
+      "body_title": "税额抵免优惠明细表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.16",
+      "source_file": "M3prime_G_batch8b_G705.md",
+      "source_chars": 5851,
+      "line_start": 21484,
+      "line_end": 21622,
+      "elements": {
+        "物理定位": {
+          "line_start": 21502,
+          "line_end": 21516,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 21517,
+          "line_end": 21538,
+          "lines": 22
+        },
+        "锚点与关键公式": {
+          "line_start": 21539,
+          "line_end": 21571,
+          "lines": 33
+        },
+        "AI填列指令": {
+          "line_start": 21572,
+          "line_end": 21601,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 21602,
+          "line_end": 21622,
+          "lines": 21
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G800",
+      "title": "境外所得税收抵免明细表",
+      "body_title": "境外所得税收抵免明细表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.17",
+      "source_file": "M3prime_G_batch8b_G800.md",
+      "source_chars": 5588,
+      "line_start": 21623,
+      "line_end": 21752,
+      "elements": {
+        "物理定位": {
+          "line_start": 21641,
+          "line_end": 21655,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 21656,
+          "line_end": 21674,
+          "lines": 19
+        },
+        "锚点与关键公式": {
+          "line_start": 21675,
+          "line_end": 21700,
+          "lines": 26
+        },
+        "AI填列指令": {
+          "line_start": 21701,
+          "line_end": 21730,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 21731,
+          "line_end": 21752,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "G900",
+      "title": "跨地区经营汇总纳税企业年度分摊企业所得税明细表",
+      "body_title": "跨地区经营汇总纳税企业年度分摊企业所得税明细表",
+      "family": "G",
+      "family_name": "所得税汇算清缴",
+      "section": "§10.18",
+      "source_file": "M3prime_G_batch8b_G900.md",
+      "source_chars": 5256,
+      "line_start": 21753,
+      "line_end": 21890,
+      "elements": {
+        "物理定位": {
+          "line_start": 21771,
+          "line_end": 21785,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 21786,
+          "line_end": 21803,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 21804,
+          "line_end": 21829,
+          "lines": 26
+        },
+        "AI填列指令": {
+          "line_start": 21830,
+          "line_end": 21859,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 21860,
+          "line_end": 21881,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "H1",
+      "title": "企业全年纳税（费）情况审核表",
+      "body_title": "企业全年纳税（费）情况审核表",
+      "family": "H",
+      "family_name": "其他税种审核",
+      "section": "§11.1",
+      "source_file": "M3prime_HT_batch11_H1.md",
+      "source_chars": 7361,
+      "line_start": 21891,
+      "line_end": 22054,
+      "elements": {
+        "物理定位": {
+          "line_start": 21910,
+          "line_end": 21924,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 21925,
+          "line_end": 21955,
+          "lines": 31
+        },
+        "锚点与关键公式": {
+          "line_start": 21956,
+          "line_end": 21998,
+          "lines": 43
+        },
+        "AI填列指令": {
+          "line_start": 21999,
+          "line_end": 22022,
+          "lines": 24
+        },
+        "附注联动": {
+          "line_start": 22023,
+          "line_end": 22045,
+          "lines": 23
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S",
+      "title": "A.11 · S 家族 · S 卷 · 企业所得税年度纳税申报表（封面·企业基础信息）",
+      "body_title": "A.11 · S 家族 · S 卷 · 企业所得税年度纳税申报表（封面·企业基础信息）",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.1",
+      "source_file": "M3prime_S_batch9_S.md",
+      "source_chars": 6827,
+      "line_start": 22055,
+      "line_end": 22192,
+      "elements": {
+        "物理定位": {
+          "line_start": 22073,
+          "line_end": 22088,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 22089,
+          "line_end": 22108,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 22109,
+          "line_end": 22143,
+          "lines": 35
+        },
+        "AI填列指令": {
+          "line_start": 22144,
+          "line_end": 22173,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 22174,
+          "line_end": 22192,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S0",
+      "title": "A.11 · S 家族 · S0 卷 · 纳税人名称及利润总额计算表（基本信息）",
+      "body_title": "A.11 · S 家族 · S0 卷 · 纳税人名称及利润总额计算表（基本信息）",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.2",
+      "source_file": "M3prime_S_batch9_S0.md",
+      "source_chars": 5948,
+      "line_start": 22193,
+      "line_end": 22324,
+      "elements": {
+        "物理定位": {
+          "line_start": 22211,
+          "line_end": 22226,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 22227,
+          "line_end": 22246,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 22247,
+          "line_end": 22274,
+          "lines": 28
+        },
+        "AI填列指令": {
+          "line_start": 22275,
+          "line_end": 22304,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 22305,
+          "line_end": 22324,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S101",
+      "title": "A.11 · S 家族 · S101 卷 · 一般企业收入明细申报表",
+      "body_title": "A.11 · S 家族 · S101 卷 · 一般企业收入明细申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.3",
+      "source_file": "M3prime_S_batch9_S101.md",
+      "source_chars": 5954,
+      "line_start": 22325,
+      "line_end": 22464,
+      "elements": {
+        "物理定位": {
+          "line_start": 22343,
+          "line_end": 22358,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 22359,
+          "line_end": 22378,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 22379,
+          "line_end": 22414,
+          "lines": 36
+        },
+        "AI填列指令": {
+          "line_start": 22415,
+          "line_end": 22444,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 22445,
+          "line_end": 22464,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S102",
+      "title": "A.11 · S 家族 · S102 卷 · 金融企业收入明细申报表",
+      "body_title": "A.11 · S 家族 · S102 卷 · 金融企业收入明细申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.4",
+      "source_file": "M3prime_S_batch9_S102.md",
+      "source_chars": 5924,
+      "line_start": 22465,
+      "line_end": 22604,
+      "elements": {
+        "物理定位": {
+          "line_start": 22483,
+          "line_end": 22498,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 22499,
+          "line_end": 22518,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 22519,
+          "line_end": 22554,
+          "lines": 36
+        },
+        "AI填列指令": {
+          "line_start": 22555,
+          "line_end": 22584,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 22585,
+          "line_end": 22604,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S201",
+      "title": "A.11 · S 家族 · S201 卷 · 一般企业成本支出明细申报表",
+      "body_title": "A.11 · S 家族 · S201 卷 · 一般企业成本支出明细申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.5",
+      "source_file": "M3prime_S_batch9_S201.md",
+      "source_chars": 5719,
+      "line_start": 22605,
+      "line_end": 22739,
+      "elements": {
+        "物理定位": {
+          "line_start": 22623,
+          "line_end": 22638,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 22639,
+          "line_end": 22658,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 22659,
+          "line_end": 22689,
+          "lines": 31
+        },
+        "AI填列指令": {
+          "line_start": 22690,
+          "line_end": 22719,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 22720,
+          "line_end": 22739,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S202",
+      "title": "A.11 · S 家族 · S202 卷 · 金融企业成本支出明细申报表",
+      "body_title": "A.11 · S 家族 · S202 卷 · 金融企业成本支出明细申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.6",
+      "source_file": "M3prime_S_batch9_S202.md",
+      "source_chars": 5701,
+      "line_start": 22740,
+      "line_end": 22874,
+      "elements": {
+        "物理定位": {
+          "line_start": 22758,
+          "line_end": 22773,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 22774,
+          "line_end": 22793,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 22794,
+          "line_end": 22824,
+          "lines": 31
+        },
+        "AI填列指令": {
+          "line_start": 22825,
+          "line_end": 22854,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 22855,
+          "line_end": 22874,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S300",
+      "title": "A.11 · S 家族 · S300 卷 · 事业单位收入支出申报表",
+      "body_title": "A.11 · S 家族 · S300 卷 · 事业单位收入支出申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.7",
+      "source_file": "M3prime_S_batch9_S300.md",
+      "source_chars": 5937,
+      "line_start": 22875,
+      "line_end": 23014,
+      "elements": {
+        "物理定位": {
+          "line_start": 22893,
+          "line_end": 22908,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 22909,
+          "line_end": 22928,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 22929,
+          "line_end": 22964,
+          "lines": 36
+        },
+        "AI填列指令": {
+          "line_start": 22965,
+          "line_end": 22994,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 22995,
+          "line_end": 23014,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S400",
+      "title": "A.11 · S 家族 · S400 卷 · 视同销售和房地产开发企业特定业务纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S400 卷 · 视同销售和房地产开发企业特定业务纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.8",
+      "source_file": "M3prime_S_batch9_S400.md",
+      "source_chars": 6034,
+      "line_start": 23015,
+      "line_end": 23150,
+      "elements": {
+        "物理定位": {
+          "line_start": 23033,
+          "line_end": 23048,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 23049,
+          "line_end": 23068,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 23069,
+          "line_end": 23100,
+          "lines": 32
+        },
+        "AI填列指令": {
+          "line_start": 23101,
+          "line_end": 23130,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 23131,
+          "line_end": 23150,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S500",
+      "title": "A.11 · S 家族 · S500 卷 · 职工薪酬纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S500 卷 · 职工薪酬纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.9",
+      "source_file": "M3prime_S_batch9_S500.md",
+      "source_chars": 5934,
+      "line_start": 23151,
+      "line_end": 23285,
+      "elements": {
+        "物理定位": {
+          "line_start": 23169,
+          "line_end": 23184,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 23185,
+          "line_end": 23204,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 23205,
+          "line_end": 23235,
+          "lines": 31
+        },
+        "AI填列指令": {
+          "line_start": 23236,
+          "line_end": 23265,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 23266,
+          "line_end": 23285,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S600",
+      "title": "A.11 · S 家族 · S600 卷 · 广告费和业务宣传费跨年度纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S600 卷 · 广告费和业务宣传费跨年度纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.10",
+      "source_file": "M3prime_S_batch9_S600.md",
+      "source_chars": 6265,
+      "line_start": 23286,
+      "line_end": 23419,
+      "elements": {
+        "物理定位": {
+          "line_start": 23304,
+          "line_end": 23319,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 23320,
+          "line_end": 23339,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 23340,
+          "line_end": 23369,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 23370,
+          "line_end": 23399,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 23400,
+          "line_end": 23419,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S701",
+      "title": "A.11 · S 家族 · S701 卷 · 捐赠支出及纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S701 卷 · 捐赠支出及纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.11",
+      "source_file": "M3prime_S_batch9_S701.md",
+      "source_chars": 6327,
+      "line_start": 23420,
+      "line_end": 23562,
+      "elements": {
+        "物理定位": {
+          "line_start": 23438,
+          "line_end": 23453,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 23454,
+          "line_end": 23474,
+          "lines": 21
+        },
+        "锚点与关键公式": {
+          "line_start": 23475,
+          "line_end": 23511,
+          "lines": 37
+        },
+        "AI填列指令": {
+          "line_start": 23512,
+          "line_end": 23541,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 23542,
+          "line_end": 23562,
+          "lines": 21
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S702",
+      "title": "A.11 · S 家族 · S702 卷 · 资产折旧、摊销及纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S702 卷 · 资产折旧、摊销及纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.12",
+      "source_file": "M3prime_S_batch9_S702.md",
+      "source_chars": 5945,
+      "line_start": 23563,
+      "line_end": 23697,
+      "elements": {
+        "物理定位": {
+          "line_start": 23581,
+          "line_end": 23596,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 23597,
+          "line_end": 23616,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 23617,
+          "line_end": 23647,
+          "lines": 31
+        },
+        "AI填列指令": {
+          "line_start": 23648,
+          "line_end": 23677,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 23678,
+          "line_end": 23697,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S703",
+      "title": "A.11 · S 家族 · S703 卷 · 资产损失税前扣除及纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S703 卷 · 资产损失税前扣除及纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.13",
+      "source_file": "M3prime_S_batch9_S703.md",
+      "source_chars": 5991,
+      "line_start": 23698,
+      "line_end": 23831,
+      "elements": {
+        "物理定位": {
+          "line_start": 23716,
+          "line_end": 23731,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 23732,
+          "line_end": 23751,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 23752,
+          "line_end": 23781,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 23782,
+          "line_end": 23811,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 23812,
+          "line_end": 23831,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S704",
+      "title": "A.11 · S 家族 · S704 卷 · 企业重组及递延纳税事项纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S704 卷 · 企业重组及递延纳税事项纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.14",
+      "source_file": "M3prime_S_batch9_S704.md",
+      "source_chars": 6578,
+      "line_start": 23832,
+      "line_end": 23975,
+      "elements": {
+        "物理定位": {
+          "line_start": 23850,
+          "line_end": 23865,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 23866,
+          "line_end": 23886,
+          "lines": 21
+        },
+        "锚点与关键公式": {
+          "line_start": 23887,
+          "line_end": 23924,
+          "lines": 38
+        },
+        "AI填列指令": {
+          "line_start": 23925,
+          "line_end": 23954,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 23955,
+          "line_end": 23975,
+          "lines": 21
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S705",
+      "title": "A.11 · S 家族 · S705 卷 · 政策性搬迁纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S705 卷 · 政策性搬迁纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.15",
+      "source_file": "M3prime_S_batch9_S705.md",
+      "source_chars": 6009,
+      "line_start": 23976,
+      "line_end": 24109,
+      "elements": {
+        "物理定位": {
+          "line_start": 23994,
+          "line_end": 24009,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 24010,
+          "line_end": 24029,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 24030,
+          "line_end": 24059,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 24060,
+          "line_end": 24089,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 24090,
+          "line_end": 24109,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S800",
+      "title": "A.11 · S 家族 · S800 卷 · 特殊行业准备金纳税调整申报表",
+      "body_title": "A.11 · S 家族 · S800 卷 · 特殊行业准备金纳税调整申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.16",
+      "source_file": "M3prime_S_batch9_S800.md",
+      "source_chars": 6046,
+      "line_start": 24110,
+      "line_end": 24243,
+      "elements": {
+        "物理定位": {
+          "line_start": 24128,
+          "line_end": 24143,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 24144,
+          "line_end": 24163,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 24164,
+          "line_end": 24193,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 24194,
+          "line_end": 24223,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 24224,
+          "line_end": 24243,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "S900",
+      "title": "A.11 · S 家族 · S900 卷 · 跨地区经营汇总纳税企业年度分摊所得税申报表",
+      "body_title": "A.11 · S 家族 · S900 卷 · 跨地区经营汇总纳税企业年度分摊所得税申报表",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.17",
+      "source_file": "M3prime_S_batch9_S900.md",
+      "source_chars": 5742,
+      "line_start": 24244,
+      "line_end": 24375,
+      "elements": {
+        "物理定位": {
+          "line_start": 24262,
+          "line_end": 24277,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 24278,
+          "line_end": 24297,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 24298,
+          "line_end": 24325,
+          "lines": 28
+        },
+        "AI填列指令": {
+          "line_start": 24326,
+          "line_end": 24355,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 24356,
+          "line_end": 24375,
+          "lines": 20
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "SS",
+      "title": "A.11 · S 家族 · SS 卷 · 客户名称链接表（纳税人名称快照）",
+      "body_title": "A.11 · S 家族 · SS 卷 · 客户名称链接表（纳税人名称快照）",
+      "family": "S",
+      "family_name": "纳税申报表",
+      "section": "§12.18",
+      "source_file": "M3prime_S_batch9_SS.md",
+      "source_chars": 5925,
+      "line_start": 24376,
+      "line_end": 24517,
+      "elements": {
+        "物理定位": {
+          "line_start": 24394,
+          "line_end": 24409,
+          "lines": 16
+        },
+        "表头与全区域列名": {
+          "line_start": 24410,
+          "line_end": 24429,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 24430,
+          "line_end": 24459,
+          "lines": 30
+        },
+        "AI填列指令": {
+          "line_start": 24460,
+          "line_end": 24489,
+          "lines": 30
+        },
+        "附注联动": {
+          "line_start": 24490,
+          "line_end": 24508,
+          "lines": 19
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "KM",
+      "title": "A.11 · H/T/K 家族 · KM 卷 ·",
+      "body_title": "A.11 · H/T/K 家族 · KM 卷 ·",
+      "family": "TK",
+      "family_name": "辅助表",
+      "section": "§13.1",
+      "source_file": "M3prime_HT_batch11_KM.md",
+      "source_chars": 4748,
+      "line_start": 24518,
+      "line_end": 24639,
+      "elements": {
+        "物理定位": {
+          "line_start": 24537,
+          "line_end": 24551,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 24552,
+          "line_end": 24569,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 24570,
+          "line_end": 24594,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 24595,
+          "line_end": 24618,
+          "lines": 24
+        },
+        "附注联动": {
+          "line_start": 24619,
+          "line_end": 24639,
+          "lines": 21
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "TB1",
+      "title": "资产负债试算平衡表(一)",
+      "body_title": "资产负债试算平衡表(一)",
+      "family": "TK",
+      "family_name": "辅助表",
+      "section": "§13.2",
+      "source_file": "M3prime_HT_batch11_TB1.md",
+      "source_chars": 4762,
+      "line_start": 24640,
+      "line_end": 24762,
+      "elements": {
+        "物理定位": {
+          "line_start": 24659,
+          "line_end": 24673,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 24674,
+          "line_end": 24693,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 24694,
+          "line_end": 24716,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 24717,
+          "line_end": 24740,
+          "lines": 24
+        },
+        "附注联动": {
+          "line_start": 24741,
+          "line_end": 24762,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "TB2",
+      "title": "本期审计调整分录",
+      "body_title": "本期审计调整分录",
+      "family": "TK",
+      "family_name": "辅助表",
+      "section": "§13.3",
+      "source_file": "M3prime_HT_batch11_TB2.md",
+      "source_chars": 5734,
+      "line_start": 24763,
+      "line_end": 24897,
+      "elements": {
+        "物理定位": {
+          "line_start": 24782,
+          "line_end": 24796,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 24797,
+          "line_end": 24814,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 24815,
+          "line_end": 24846,
+          "lines": 32
+        },
+        "AI填列指令": {
+          "line_start": 24847,
+          "line_end": 24874,
+          "lines": 28
+        },
+        "附注联动": {
+          "line_start": 24875,
+          "line_end": 24897,
+          "lines": 23
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "TB3",
+      "title": "期初资产负债试算平衡表(一)",
+      "body_title": "期初资产负债试算平衡表(一)",
+      "family": "TK",
+      "family_name": "辅助表",
+      "section": "§13.4",
+      "source_file": "M3prime_HT_batch11_TB3.md",
+      "source_chars": 4680,
+      "line_start": 24898,
+      "line_end": 25020,
+      "elements": {
+        "物理定位": {
+          "line_start": 24917,
+          "line_end": 24931,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 24932,
+          "line_end": 24951,
+          "lines": 20
+        },
+        "锚点与关键公式": {
+          "line_start": 24952,
+          "line_end": 24974,
+          "lines": 23
+        },
+        "AI填列指令": {
+          "line_start": 24975,
+          "line_end": 24998,
+          "lines": 24
+        },
+        "附注联动": {
+          "line_start": 24999,
+          "line_end": 25020,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "TB4",
+      "title": "期初审计调整分录",
+      "body_title": "期初审计调整分录",
+      "family": "TK",
+      "family_name": "辅助表",
+      "section": "§13.5",
+      "source_file": "M3prime_HT_batch11_TB4.md",
+      "source_chars": 5572,
+      "line_start": 25021,
+      "line_end": 25154,
+      "elements": {
+        "物理定位": {
+          "line_start": 25040,
+          "line_end": 25054,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 25055,
+          "line_end": 25072,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 25073,
+          "line_end": 25104,
+          "lines": 32
+        },
+        "AI填列指令": {
+          "line_start": 25105,
+          "line_end": 25132,
+          "lines": 28
+        },
+        "附注联动": {
+          "line_start": 25133,
+          "line_end": 25154,
+          "lines": 22
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    },
+    {
+      "logical_index": "Temp",
+      "title": "A.11 · H/T/K 家族 · Temp 卷 · 项    目：",
+      "body_title": "A.11 · H/T/K 家族 · Temp 卷 · 项    目：",
+      "family": "TK",
+      "family_name": "辅助表",
+      "section": "§13.6",
+      "source_file": "M3prime_HT_batch11_Temp.md",
+      "source_chars": 4776,
+      "line_start": 25155,
+      "line_end": 25558,
+      "elements": {
+        "物理定位": {
+          "line_start": 25174,
+          "line_end": 25188,
+          "lines": 15
+        },
+        "表头与全区域列名": {
+          "line_start": 25189,
+          "line_end": 25206,
+          "lines": 18
+        },
+        "锚点与关键公式": {
+          "line_start": 25207,
+          "line_end": 25231,
+          "lines": 25
+        },
+        "AI填列指令": {
+          "line_start": 25232,
+          "line_end": 25255,
+          "lines": 24
+        },
+        "附注联动": {
+          "line_start": 25256,
+          "line_end": 25276,
+          "lines": 21
+        }
+      },
+      "extras": {},
+      "elements_complete": true
+    }
+  ],
+  "title_index": {
+    "企业/客户基本情况表": "X1",
+    "初步业务活动程序表": "X2",
+    "项目工作计划": "X3",
+    "内部控制的调查问卷": "X4",
+    "会计政策调查表": "X5",
+    "审核标识及货币符号": "X6",
+    "客户提交资料清单": "X7",
+    "企业内部控制测试": "X8",
+    "适用企业所得税主要优惠政策情况": "X10",
+    "业务承接/保持评价表": "X11",
+    "项目组构成人员审批表": "X12",
+    "项目组资源和专业胜任能力的调查记录": "X13",
+    "业务约定书": "XK2",
+    "涉税服务业务委托协议": "XS2",
+    "报告风险提示自检表": "XS9",
+    "了解被审计单位及其环境程序表": "Y1",
+    "了解和评价整体层面内部控制汇总表": "Y2",
+    "确定重要性水平": "Y3",
+    "了解采购与付款循环程序表": "Y4",
+    "对小型企业的特殊考虑": "Y5",
+    "总体审计策略": "Y10",
+    "快递票据留档": "Y11",
+    "业务报告签发表": "Z0",
+    "A11Z完成阶段Z卷所属年度": "Z",
+    "三级复核记录表": "Z1",
+    "业务完成阶段审计工作程序表": "Z01",
+    "项目工作总结": "Z5",
+    "审计调整及重分类分录汇总表": "Z6",
+    "纳税调整汇总表": "Z7",
+    "重大问题请示报告": "Z8",
+    "试算平衡表工作底稿": "Z9",
+    "与客户交换意见记录": "Z11",
+    "已更正错报汇总表": "Z12",
+    "与治理层沟通函": "Z13",
+    "审计工作完成情况核对表": "Z14",
+    "业务复核核对表": "Z15",
+    "A11Z完成阶段ZK3卷": "ZK3",
+    "A11Z完成阶段ZK4卷": "ZK4",
+    "现金流量表补充资料": "ZK5",
+    "管理层声明书": "ZK10",
+    "A11Z完成阶段ZS2卷=\"主管税务机关：\"&IFIFTEXTTEXT))": "ZS2",
+    "A11Z完成阶段ZS3卷=首页!F7&\"：\"": "ZS3",
+    "A11Z完成阶段ZS4卷=\"2注册地址：\"&'X1'!C9": "ZS4",
+    "A11Z完成阶段ZS10卷管理层声明书": "ZS10",
+    "货币资金": "A1",
+    "以公允价值计量且其变动计入当期损益的金融资产": "A2",
+    "交易性金融资产": "A3",
+    "衍生金融资产": "A4",
+    "应收票据": "A5",
+    "应收账款": "A6",
+    "应收款项融资": "A7",
+    "预付款项": "A8",
+    "其他应收款": "A9",
+    "存货": "A10",
+    "合同资产": "A11",
+    "持有待售资产": "A12",
+    "一年内到期的非流动资产": "A13",
+    "其他流动资产": "A14",
+    "可供出售金融资产": "A15",
+    "持有至到期投资": "A16",
+    "债权投资": "A17",
+    "长期应收款": "A19",
+    "长期股权投资": "A20",
+    "其他权益工具投资": "A21",
+    "其他非流动金融资产": "A22",
+    "投资性房地产": "A23",
+    "固定资产": "A24",
+    "在建工程": "A25",
+    "生产性生物资产": "A26",
+    "油气资产": "A27",
+    "使用权资产": "A28",
+    "无形资产": "A29",
+    "开发支出": "A30",
+    "商誉": "A31",
+    "长期待摊费用": "A32",
+    "递延所得税资产": "A33",
+    "其他非流动资产": "A34",
+    "短期借款": "B1",
+    "以公允价值计量且其变动计入当期损益的金融负债": "B2",
+    "交易性金融负债": "B3",
+    "衍生金融负债": "B4",
+    "应付票据": "B5",
+    "应付账款": "B6",
+    "预收款项": "B7",
+    "合同负债": "B8",
+    "应付职工薪酬": "B9",
+    "应交税费": "B10",
+    "其他应付款": "B11",
+    "持有待售负债": "B12",
+    "一年内到期的非流动负债": "B13",
+    "其他流动负债": "B14",
+    "长期借款": "B15",
+    "应付债券": "B16",
+    "租赁负债": "B17",
+    "长期应付款": "B18",
+    "预计负债": "B19",
+    "递延收益": "B20",
+    "递延所得税负债": "B21",
+    "其他非流动负债": "B22",
+    "实收资本": "C1",
+    "其他权益工具": "C2",
+    "资本公积": "C3",
+    "库存股": "C4",
+    "其他综合收益": "C5",
+    "专项储备": "C6",
+    "盈余公积": "C7",
+    "利润分配": "C8",
+    "营业收入审定表": "D1",
+    "营业成本审定表": "D2",
+    "税金及附加": "D3",
+    "销售费用审定表": "D4",
+    "管理费用审定表": "D5",
+    "研发费用审定表": "D6",
+    "财务费用审定表": "D7",
+    "其他收益审定表": "D8",
+    "投资收益审定表": "D9",
+    "净敞口套期收益审定表": "D10",
+    "公允价值变动损益审定表": "D11",
+    "信用减值损失审定表": "D12",
+    "资产减值损失审定表": "D13",
+    "资产处置收益审定表": "D14",
+    "营业外收入审定表": "D15",
+    "营业外支出审定表": "D16",
+    "所得税费用审定表": "D17",
+    "利润总额审定表": "D18",
+    "企业所得税纳税申报表审定表": "G",
+    "其他项目审定表": "G5XX",
+    "一般企业收入明细表": "G101",
+    "金融企业收入明细表审核表": "G102",
+    "一般企业成本支出明细表": "G201",
+    "金融企业支出明细表审核表": "G202",
+    "事业单位民间非营利组织收入支出明细表审核表": "G300",
+    "期间费用明细审定表": "G400",
+    "纳税调整项目明细表审定表": "G500",
+    "纳税调整项目归集表底稿": "G500X",
+    "企业所得税弥补亏损明细审核表": "G600",
+    "免税减计收入及加计扣除优惠明细表": "G701",
+    "所得减免优惠审核汇总表": "G702",
+    "抵扣应纳税所得额明细审定表": "G703",
+    "减免所得税优惠明细表": "G704",
+    "税额抵免优惠明细表": "G705",
+    "境外所得税收抵免明细表": "G800",
+    "跨地区经营汇总纳税企业年度分摊企业所得税明细表": "G900",
+    "企业全年纳税情况审核表": "H1",
+    "A11S家族S卷企业所得税年度纳税申报表": "S",
+    "A11S家族S0卷纳税人名称及利润总额计算表": "S0",
+    "A11S家族S101卷一般企业收入明细申报表": "S101",
+    "A11S家族S102卷金融企业收入明细申报表": "S102",
+    "A11S家族S201卷一般企业成本支出明细申报表": "S201",
+    "A11S家族S202卷金融企业成本支出明细申报表": "S202",
+    "A11S家族S300卷事业单位收入支出申报表": "S300",
+    "A11S家族S400卷视同销售和房地产开发企业特定业务纳税调整申报表": "S400",
+    "A11S家族S500卷职工薪酬纳税调整申报表": "S500",
+    "A11S家族S600卷广告费和业务宣传费跨年度纳税调整申报表": "S600",
+    "A11S家族S701卷捐赠支出及纳税调整申报表": "S701",
+    "A11S家族S702卷资产折旧摊销及纳税调整申报表": "S702",
+    "A11S家族S703卷资产损失税前扣除及纳税调整申报表": "S703",
+    "A11S家族S704卷企业重组及递延纳税事项纳税调整申报表": "S704",
+    "A11S家族S705卷政策性搬迁纳税调整申报表": "S705",
+    "A11S家族S800卷特殊行业准备金纳税调整申报表": "S800",
+    "A11S家族S900卷跨地区经营汇总纳税企业年度分摊所得税申报表": "S900",
+    "A11S家族SS卷客户名称链接表": "SS",
+    "A11H/T/K家族KM卷": "KM",
+    "资产负债试算平衡表": "TB1",
+    "本期审计调整分录": "TB2",
+    "期初资产负债试算平衡表": "TB3",
+    "期初审计调整分录": "TB4",
+    "A11H/T/K家族Temp卷项目：": "Temp"
+  }
+}

@@ -1,0 +1,211 @@
+{
+ "schema": "special-type-registry/1",
+ "converged_at": "2026-11-19",
+ "source": "专项审计工作台需求规格说明书 v2.0 §3（2026-11-16/special-audit-srs-v2）",
+ "families": [
+  {
+   "family": "F-A",
+   "group": "G-1 内控与治理",
+   "name": "内部控制审计",
+   "slots": [
+    "标准内控审计",
+    "内控专项"
+   ],
+   "landed": false
+  },
+  {
+   "family": "F-B",
+   "group": "G-2 上市公司监管专项",
+   "name": "资金与募集",
+   "slots": [
+    "资金占用",
+    "募集资金存放使用"
+   ],
+   "landed": false
+  },
+  {
+   "family": "F-C",
+   "group": "G-2 上市公司监管专项",
+   "name": "非标与差错",
+   "slots": [
+    "非标事项专项说明",
+    "会计政策变更说明",
+    "差错更正说明",
+    "影响消除审核"
+   ],
+   "landed": false
+  },
+  {
+   "family": "F-D",
+   "group": "G-2 上市公司监管专项",
+   "name": "重组与业绩",
+   "slots": [
+    "重组自查",
+    "业绩承诺实现",
+    "过渡期损益",
+    "业绩真实性核查",
+    "资产减值审核",
+    "业绩预告说明"
+   ],
+   "landed": false
+  },
+  {
+   "family": "F-E",
+   "group": "G-2 上市公司监管专项",
+   "name": "其他监管",
+   "slots": [
+    "盈利预测审核",
+    "限售股鉴证",
+    "金融业务专项说明",
+    "营业收入扣除核查"
+   ],
+   "landed": false
+  },
+  {
+   "family": "F-F",
+   "group": "G-3 企业与机关内部专项",
+   "name": "财务收支与经费",
+   "slots": [
+    "财务收支",
+    "工资薪酬",
+    "工会经费",
+    "经责审计"
+   ],
+   "slot_types": [
+    {"name": "财务收支", "type_id": "SPEC-031", "landed": true},
+    {"name": "工资薪酬", "type_id": null, "landed": false},
+    {"name": "工会经费", "type_id": null, "landed": false},
+    {"name": "经责审计", "type_id": null, "landed": false}
+   ],
+   "landed": true,
+   "type_id": "SPEC-031",
+   "display_name": "财务收支专项审计",
+   "corpus_refs": [
+    "031-001-【专项审计报告】-财务收支"
+   ],
+   "workpaper_pack": "wp-spec-031",
+   "scorecard": null,
+   "report_skeleton": "rs-spec-031",
+   "conclusion_forms": [
+    "无保留意见",
+    "保留意见",
+    "无法表示意见"
+   ],
+   "regulatory_basis": [
+    "《中华人民共和国审计法》及其实施条例",
+    "《企业财务通则》（财政部令第41号）"
+   ],
+   "gates": [
+    "G-SCHEMA",
+    "G-EVID",
+    "G-CHK",
+    "G-QC",
+    "G-ISSUE"
+   ],
+   "workpaper_code_prefix": "31"
+  },
+  {
+   "family": "F-G",
+   "group": "G-3 企业与机关内部专项",
+   "name": "费用与业务专项",
+   "slots": [
+    "差旅费",
+    "货币资金",
+    "债务",
+    "运营成本",
+    "合同",
+    "经营",
+    "投资后评价"
+   ],
+   "landed": false
+  },
+  {
+   "family": "F-H",
+   "group": "G-3 企业与机关内部专项",
+   "name": "清产核资",
+   "slots": [
+    "清产核资专项审计",
+    "清产核资基础表"
+   ],
+   "landed": false
+  },
+  {
+   "family": "F-I",
+   "group": "G-3 企业与机关内部专项",
+   "name": "竣工决算",
+   "slots": [
+    "竣工财务决算审核",
+    "决算报表",
+    "审核表",
+    "征求意见书"
+   ],
+   "landed": false
+  },
+  {
+   "family": "F-J",
+   "group": "G-3 企业与机关内部专项",
+   "name": "高企认定",
+   "slots": [
+    "研发费用专项审计"
+   ],
+   "slot_types": [
+    {"name": "研发费用专项审计", "type_id": "SPEC-033", "landed": true}
+   ],
+   "landed": true,
+   "type_id": "SPEC-033",
+   "display_name": "高企认定专项审计（研发费用）",
+   "corpus_refs": [
+    "033-001-【审计报告-高企认定】-《高新技术企业认定专项审计报告》参考格式-完整.doc",
+    "033-001-【审计报告-高企认定-实例】-研发费用-实例.doc"
+   ],
+   "workpaper_pack": "wp-spec-033",
+   "scorecard": null,
+   "report_skeleton": "rs-spec-033",
+   "conclusion_forms": [
+    "无保留意见",
+    "保留意见",
+    "无法表示意见"
+   ],
+   "regulatory_basis": [
+    "《高新技术企业认定管理办法》（国科发火〔2016〕32号）",
+    "《高新技术企业认定管理工作指引》（国科发火〔2016〕195号）"
+   ],
+   "gates": [
+    "G-SCHEMA",
+    "G-EVID",
+    "G-CHK",
+    "G-QC",
+    "G-ISSUE"
+   ],
+   "workpaper_code_prefix": "33"
+  },
+  {
+   "family": "F-K",
+   "group": "G-4 评价鉴证类",
+   "name": "绩效评价与绩效审计",
+   "slots": [
+    "项目支出绩效评价",
+    "部门整体支出绩效评价",
+    "事前绩效评估",
+    "绩效评分表"
+   ],
+   "landed": false,
+   "scorecard": "必选"
+  },
+  {
+   "family": "F-L",
+   "group": "G-4 评价鉴证类",
+   "name": "其他鉴证与服务",
+   "slots": [
+    "验资",
+    "尽职调查",
+    "清算审计",
+    "清税审计",
+    "商定程序",
+    "管理建议书",
+    "破产重整财产状况"
+   ],
+   "landed": false
+  }
+ ]
+}

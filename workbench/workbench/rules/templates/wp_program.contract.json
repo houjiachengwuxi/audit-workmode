@@ -1,0 +1,167 @@
+{
+  "schema": "auditpine.template_contract/1",
+  "template_id": "WP-PROGRAM",
+  "version": "1.0.0",
+  "family": "程序表",
+  "name": "审计程序表",
+  "sheet": "审计程序表",
+  "description": "按审计目标列示程序、适用与否、底稿索引、执行人和日期；当前工厂产物只有一行‘程序清单待导入’占位，契约要求导入 CheckList 后填满程序并写审计结论，不得把占位当完成。",
+  "input_columns": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "yellow_fill": "FFFFF2CC",
+  "layout": {
+    "header_rows": [
+      1,
+      2,
+      4
+    ],
+    "data_region": "A5:H100",
+    "data_end_rule": "last_nonempty_row",
+    "protected_ranges": [
+      "A1:H4",
+      "A101:H102"
+    ],
+    "print_area": "A1:H102"
+  },
+  "columns": [
+    {
+      "key": "seq",
+      "header": "序号",
+      "col": "A",
+      "header_row": 4,
+      "role": "text",
+      "editable": true,
+      "required": true,
+      "meaning": "程序序号；用于引用和复核"
+    },
+    {
+      "key": "objective",
+      "header": "审计目标",
+      "col": "B",
+      "header_row": 4,
+      "role": "text",
+      "editable": true,
+      "required": true,
+      "meaning": "存在/完整性/准确性/截止/列报等认定"
+    },
+    {
+      "key": "procedure",
+      "header": "审计程序",
+      "col": "C",
+      "header_row": 4,
+      "role": "procedure",
+      "editable": true,
+      "required": true,
+      "meaning": "具体程序描述；不得为空，不得用‘待导入’充当程序"
+    },
+    {
+      "key": "applicable",
+      "header": "适用与否",
+      "col": "D",
+      "header_row": 4,
+      "role": "text",
+      "editable": true,
+      "required": true,
+      "meaning": "适用/不适用；不适用需说明理由"
+    },
+    {
+      "key": "workpaper_index",
+      "header": "工作底稿索引",
+      "col": "E",
+      "header_row": 4,
+      "role": "cross_reference",
+      "editable": true,
+      "required": true,
+      "meaning": "指向执行该程序的底稿（审定表/明细表/抽查表/函证）"
+    },
+    {
+      "key": "executor",
+      "header": "执行人",
+      "col": "F",
+      "header_row": 4,
+      "role": "text",
+      "editable": true,
+      "required": true,
+      "meaning": "实际执行人；不得代签"
+    },
+    {
+      "key": "date",
+      "header": "日期",
+      "col": "G",
+      "header_row": 4,
+      "role": "text",
+      "editable": true,
+      "required": true,
+      "meaning": "执行日期"
+    },
+    {
+      "key": "source",
+      "header": "来源",
+      "col": "H",
+      "header_row": 4,
+      "role": "evidence_ref",
+      "editable": true,
+      "required": true,
+      "meaning": "程序来源（CheckList/事务所模板/手工补充）；pending-import 视为未完成"
+    }
+  ],
+  "formula_templates": {},
+  "sections": [
+    {
+      "key": "audit_conclusion",
+      "label": "审计结论",
+      "range": "A6:H7",
+      "placement": "after_data",
+      "offset": 1,
+      "required": true,
+      "min_chars": 20,
+      "meaning": "程序执行结果、是否支持审计结论、剩余风险"
+    }
+  ],
+  "evidence_requirements": [
+    {
+      "key": "program_library",
+      "label": "CheckList/程序库",
+      "required": true,
+      "source": "program.library"
+    },
+    {
+      "key": "execution_evidence",
+      "label": "程序执行证据",
+      "required": true,
+      "source": "execution.workpaper"
+    },
+    {
+      "key": "conclusion",
+      "label": "审计结论",
+      "required": true,
+      "source": "conclusion.workpaper"
+    }
+  ],
+  "allowed_ops": [
+    "insert_rows",
+    "delete_rows"
+  ],
+  "validation": [
+    "来源不得为 pending-import",
+    "至少 3 行程序，且审计目标/审计程序/执行人/日期不得为空",
+    "适用与否不得不填；不适用需说明",
+    "审计结论不得为空",
+    "程序表不得只有占位行"
+  ],
+  "lock": {
+    "locked": true,
+    "hash": "tc:989c5c87aa708d97fc4fc22f666c12ead9eaa434f230725e18137d315f4f06b5",
+    "baseline_id": "firm-baseline-2026-11",
+    "locked_by": "JIACH",
+    "locked_at": "2026-11-21T01:22:00+08:00"
+  }
+}

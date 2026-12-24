@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "description": "eCPA 旧准则科目/区域名 → 华泰项目账套实际名 的别名映射；仅含经真实数据核实项",
+    "source_dataset": "[local-path-omitted]",
+    "verified_only": true,
+    "generated_at": "2026-10-15T23:23:04",
+    "region_alias_source": "[local-path-omitted]",
+    "region_alias_generated_at": "2026-10-16T22:16:55",
+    "region_alias_method": "剥离已知修饰词后唯一命中（三条判据见 scripts/build_region_alias.py 模块 docstring）",
+    "region_alias_checked_pairs": 228
+  },
+  "account_alias": {
+    "待摊费用": "长期待摊费用",
+    "主营业务成本": "营业成本",
+    "主营业务收入": "营业收入",
+    "主营业务税金及附加": "税金及附加",
+    "应交税金": "应交税费",
+    "应付工资": "应付职工薪酬",
+    "应付福利费": "应付职工薪酬",
+    "营业费用": "销售费用",
+    "存货及存货跌价准备": "存货",
+    "股本": "实收资本（或股本）",
+    "实收资本": "实收资本（或股本）",
+    "实收资本（股本）": "实收资本（或股本）",
+    "所得税": "所得税费用",
+    "固定资产净额": "固定资产账面价值",
+    "负债及股东权益总计": "负债和所有者权益（或股东权益）总计",
+    "负债和所有者权益总计": "负债和所有者权益（或股东权益）总计"
+  },
+  "region_alias": {
+    "期初余额-净额": "期初余额",
+    "期末余额-净额": "期末审定数",
+    "上年数": "上期审定数",
+    "本年数": "本期审定数"
+  },
+  "notes": {
+    "待摊费用": {
+      "verified_by": "Workpaper.sName=长期待摊费用审定表 (ID=1175) 且 AuditItem=长期待摊费用；TrialBalance(长期待摊费用).QM=336746.62 == WP1175 长期待摊费用审定表 区域[期末未审数]=336746.62",
+      "verified_at": "2026-10-15",
+      "evidence": "Workpaper.sName=长期待摊费用审定表 (ID=1175) 且 AuditItem=长期待摊费用；TrialBalance(长期待摊费用).QM=336746.62 == WP1175 长期待摊费用审定表 区域[期末未审数]=336746.62"
+    },
+    "主营业务成本": {
+      "verified_by": "Workpaper.sName=主营业务成本明细表 (ID=1253) 且 AuditItem=营业成本；TrialBalance(营业成本).QM=7836572.94 == WP1410 营业成本审定表 区域[本期未审数]=7836572.94",
+      "verified_at": "2026-10-15",
+      "evidence": "Workpaper.sName=主营业务成本明细表 (ID=1253) 且 AuditItem=营业成本；TrialBalance(营业成本).QM=7836572.94 == WP1410 营业成本审定表 区域[本期未审数]=7836572.94"
+    },
+    "主营业务收入": {
+      "verified_by": "Workpaper.sName=主营业务收入明细表 (ID=1243) 且 AuditItem=营业收入；TrialBalance(营业收入).QM=8058827.76 == WP1409 营业收入审定表 区域[本期未审数]=8058827.76",
+      "verified_at": "2026-10-15",
+      "evidence": "Workpaper.sName=主营业务收入明细表 (ID=1243) 且 AuditItem=营业收入；TrialBalance(营业收入).QM=8058827.76 == WP1409 营业收入审定表 区域[本期未审数]=8058827.76"
+    },
+    "主营业务税金及附加": {
+      "verified_by": "TrialBalance(税金及附加).QM=16057.28 == WP1428 税金及附加审定表 区域[本期审定数]=16057.28",
+      "verified_at": "2026-10-15",
+      "evidence": "TrialBalance(税金及附加).QM=16057.28 == WP1428 税金及附加审定表 区域[本期审定数]=16057.28"
+    },
+    "应交税金": {
+      "verified_by": "TrialBalance(应交税费).QM=36617.11 == WP1204 应交税费审定表 区域[期末审定数]=36617.11",
+      "verified_at": "2026-10-15",
+      "evidence": "TrialBalance(应交税费).QM=36617.11 == WP1204 应交税费审定表 区域[期末审定数]=36617.11"
+    },
+    "应付工资": {
+      "verified_by": "Workpaper.sName=应付工资、应付福利费明细表 (ID=1440) 且 AuditItem=应付职工薪酬",
+      "verified_at": "2026-10-15",
+      "evidence": "Workpaper.sName=应付工资、应付福利费明细表 (ID=1440) 且 AuditItem=应付职工薪酬"
+    },
+    "应付福利费": {
+      "verified_by": "Workpaper.sName=应付工资、应付福利费明细表 (ID=1440) 且 AuditItem=应付职工薪酬",
+      "verified_at": "2026-10-15",
+      "evidence": "Workpaper.sName=应付工资、应付福利费明细表 (ID=1440) 且 AuditItem=应付职工薪酬"
+    },
+    "营业费用": {
+      "verified_by": "TrialBalance(销售费用).QM=48791.0 == WP1261 销售费用审定表 区域[本期未审数]=48791.0",
+      "verified_at": "2026-10-15",
+      "evidence": "TrialBalance(销售费用).QM=48791.0 == WP1261 销售费用审定表 区域[本期未审数]=48791.0"
+    },
+    "存货及存货跌价准备": {
+      "verified_by": "规则配对：Formula=BBQ*(存货) 与 Formula2=MXBData(\"存货及存货跌价准备\", …) 同行",
+      "verified_at": "2026-10-15",
+      "evidence": "规则配对：Formula=BBQ*(存货) 与 Formula2=MXBData(\"存货及存货跌价准备\", …) 同行"
+    },
+    "股本": {
+      "verified_by": "Workpaper.sName=实收资本（股本）审定表 (ID=1232) 且 AuditItem=实收资本（或股本）；TrialBalance(实收资本（或股本）).QC=3080000.0 == WP1232 实收资本（股本）审定表 区域[期末未审数]=3080000.0",
+      "verified_at": "2026-10-15",
+      "evidence": "Workpaper.sName=实收资本（股本）审定表 (ID=1232) 且 AuditItem=实收资本（或股本）；TrialBalance(实收资本（或股本）).QC=3080000.0 == WP1232 实收资本（股本）审定表 区域[期末未审数]=3080000.0"
+    },
+    "实收资本": {
+      "verified_by": "TrialBalance(实收资本（或股本）).QC=QM=QCAdjusted=QMAdjusted=3080000.0（RowNum=44）；Workpaper.sName=实收资本（股本）审定表 (ID=1232) AuditItem=实收资本（或股本），区域[期末未审数]=3080000.0；旧规则项名『实收资本』与新报表行名『实收资本（或股本）』同指一行",
+      "verified_at": "2026-10-17",
+      "evidence": "TrialBalance(实收资本（或股本）).QC=QM=QCAdjusted=QMAdjusted=3080000.0（RowNum=44）；Workpaper.sName=实收资本（股本）审定表 (ID=1232) AuditItem=实收资本（或股本），区域[期末未审数]=3080000.0"
+    },
+    "实收资本（股本）": {
+      "verified_by": "套件母版名『实收资本（股本）审定表』对应 Workpaper ID=1232，其 AuditItem=实收资本（或股本）；同一审计项目在 TrialBalance 的行名为『实收资本（或股本）』且 QC=QM=3080000.0",
+      "verified_at": "2026-10-17",
+      "evidence": "Workpaper(ID=1232).sName=实收资本（股本）审定表，AuditItem=实收资本（或股本）；TrialBalance(实收资本（或股本）).QC=QM=3080000.0"
+    },
+    "所得税": {
+      "verified_by": "Workpaper.sName=当期所得税费用计算表 (ID=1282) 且 AuditItem=所得税费用；TrialBalance(所得税费用).QC=2224.77 == WP1429 所得税费用审定表 区域[上期审定数]=2224.77",
+      "verified_at": "2026-10-15",
+      "evidence": "Workpaper.sName=当期所得税费用计算表 (ID=1282) 且 AuditItem=所得税费用；TrialBalance(所得税费用).QC=2224.77 == WP1429 所得税费用审定表 区域[上期审定数]=2224.77"
+    },
+    "固定资产净额": {
+      "verified_by": "口径由用户确认：固定资产净额 = 原价 − 累计折旧 − 减值准备。华泰 TrialBalance Row14 固定资产(Item=固定资产原价) 26,330,016.74/25,515,865.74 − Row15 累计折旧 19,101,735.02/19,360,771.45 = Row16 固定资产账面价值 7,228,281.72/6,155,094.29（QC/QM/QCAdjusted/QMAdjusted 四列均成立，差额 0.00）；且与 固定资产审定表[上期末审定数]=7,228,281.72、[期末未审数]=6,155,094.29 一致。",
+      "verified_at": "2026-10-17",
+      "evidence": "TrialBalance: 14 固定资产(固定资产原价) − 15 累计折旧 = 16 固定资产账面价值，四列逐项成立；MXBData 侧 固定资产审定表/固定资产明细表 各区域值与 Row16 对应列相等（见 scripts/_probe_fixed_asset_gap.py）"
+    },
+    "负债及股东权益总计": {
+      "verified_by": "eCPA 规则 ECPA-A000000001~004 写作 BBQ*(\"资产总计\") = BBQ*(\"负债及股东权益总计\")；华泰 TrialBalance 对应行名为『负债和所有者权益（或股东权益）总计』，QM=7,746,370.77 与 资产总计 相等、QMAdjusted=7,762,979.04 与 资产总计 审定数相等",
+      "verified_at": "2026-10-20",
+      "evidence": "TrialBalance(负债和所有者权益（或股东权益）总计).QM=7746370.77 == TrialBalance(资产总计).QM；QMAdjusted=7762979.04 == 资产总计.QMAdjusted；规则文本见 rules/recon_rules.json ECPA-A000000001"
+    },
+    "负债和所有者权益总计": {
+      "verified_by": "报表模板 statement_template.json 的 total_liab_equity 行名为『负债和所有者权益总计』；华泰 TrialBalance 对应行名为『负债和所有者权益（或股东权益）总计』，两者 QM=7,746,370.77、QMAdjusted=7,762,979.04 完全相同，同指一行",
+      "verified_at": "2026-10-20",
+      "evidence": "statement_template.json total_liab_equity=负债和所有者权益总计；TrialBalance 同名行（含括注）QM=7746370.77、QMAdjusted=7762979.04"
+    },
+    "期初余额-净额": {
+      "verified_by": "WorkPaperDataName 含区域[期初余额]；WP1109 应收账款明细表 区域[期初余额]=1102122.5 == TrialBalance(应收账款).QC=1102122.5",
+      "verified_at": "2026-10-15",
+      "evidence": "WorkPaperDataName 含区域[期初余额]；WP1109 应收账款明细表 区域[期初余额]=1102122.5 == TrialBalance(应收账款).QC=1102122.5"
+    },
+    "期末余额-净额": {
+      "verified_by": "WorkPaperDataName 含区域[期末审定数]；WP1118 预付账款明细表 区域[期末审定数]=270.96 == TrialBalance(预付账款).QMAdjusted=270.96",
+      "verified_at": "2026-10-15",
+      "evidence": "WorkPaperDataName 含区域[期末审定数]；WP1118 预付账款明细表 区域[期末审定数]=270.96 == TrialBalance(预付账款).QMAdjusted=270.96"
+    },
+    "上年数": {
+      "verified_by": "WorkPaperDataName 含区域[上期审定数]；WP1409 营业收入审定表 区域[上期审定数]=10461787.84 == TrialBalance(营业收入).QCAdjusted=10461787.84",
+      "verified_at": "2026-10-15",
+      "evidence": "WorkPaperDataName 含区域[上期审定数]；WP1409 营业收入审定表 区域[上期审定数]=10461787.84 == TrialBalance(营业收入).QCAdjusted=10461787.84"
+    },
+    "本年数": {
+      "verified_by": "WorkPaperDataName 含区域[本期审定数]；WP1409 营业收入审定表 区域[本期审定数]=8058827.76 == TrialBalance(营业收入).QMAdjusted=8058827.76",
+      "verified_at": "2026-10-15",
+      "evidence": "WorkPaperDataName 含区域[本期审定数]；WP1409 营业收入审定表 区域[本期审定数]=8058827.76 == TrialBalance(营业收入).QMAdjusted=8058827.76"
+    }
+  },
+  "unverified": [
+    {
+      "name": "一年内到期的长期负债",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰 TrialBalance 无此项目，Workpaper.sName/AuditItem 均无命中（旧准则科目，2013 小企业准则已取消）。"
+    },
+    {
+      "name": "代销商品款",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰 TrialBalance 无此项目，Workpaper/AuditItem 无命中。"
+    },
+    {
+      "name": "住房周转金",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰 TrialBalance 无此项目，Workpaper/AuditItem 无命中。"
+    },
+    {
+      "name": "其他业务利润",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰无该报表项目与底稿；仅有 其他业务收入明细表/其他业务成本明细表（AuditItem=营业收入/营业成本），不构成单一“其他业务利润”科目。"
+    },
+    {
+      "name": "其他应交款",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "无独立底稿/AuditItem；仅在 应交税费明细表（WP1406/WP1435）内以区域名 其他应交款期初/期末 出现且值均为 0，无法确认其为独立科目。"
+    },
+    {
+      "name": "其他长期负债",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰 TrialBalance 无此项目，Workpaper/AuditItem 无命中。"
+    },
+    {
+      "name": "应付债券",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰无该负债项目与底稿（仅有资产类 长期债券投资审定表/明细表），Workpaper/AuditItem 无命中。"
+    },
+    {
+      "name": "应付股利",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰无此项目；存在 应付利润明细表（WP1214, AuditItem=应付利润）但值全为 0，且无旧名→新名的数据证据，不予认定。"
+    },
+    {
+      "name": "应收补贴款",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰 TrialBalance 无此项目，Workpaper/AuditItem 无命中。"
+    },
+    {
+      "name": "待处理流动资产净损失",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰 TrialBalance 无此项目，也无 待处理财产损溢 底稿，Workpaper/AuditItem 无命中。"
+    },
+    {
+      "name": "补贴收入",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰 TrialBalance 无此项目，Workpaper/AuditItem 无命中。"
+    },
+    {
+      "name": "长期投资",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "存在歧义：华泰将长期投资拆为 长期股权投资（WP1154）与 长期债券投资（WP1422），二者取值均为 0；规则左半边用“长期投资合计”（亦不在试算表），无法唯一确定目标。"
+    },
+    {
+      "name": "预提费用",
+      "kind": "account",
+      "candidate_target": "",
+      "reason": "华泰 TrialBalance 无此项目，Workpaper/AuditItem 无命中。"
+    },
+    {
+      "name": "上年数-利润",
+      "kind": "region",
+      "candidate_target": "",
+      "reason": "规则用于 其他业务利润（华泰不存在该项目/底稿），无法确认。"
+    },
+    {
+      "name": "本年数-利润",
+      "kind": "region",
+      "candidate_target": "",
+      "reason": "规则用于 其他业务利润（华泰不存在该项目/底稿），无法确认。"
+    },
+    {
+      "name": "清理账面净值",
+      "kind": "region",
+      "candidate_target": "",
+      "reason": "规则用于 固定资产清理；WP1173 固定资产清理明细表 仅有区域 期末余额=0，无“账面净值”区域，且取值 0 无区分度，无法确认目标。"
+    },
+    {
+      "name": "坏账准备-审定数",
+      "kind": "region",
+      "candidate_target": "",
+      "reason": "底稿 '坏账准备明细表' 无可剥离修饰后唯一命中的区域",
+      "context": {
+        "workpaper": "坏账准备明细表",
+        "workpaper_regions": []
+      },
+      "by": "build_region_alias"
+    },
+    {
+      "name": "坏账准备-期初余额",
+      "kind": "region",
+      "candidate_target": "",
+      "reason": "底稿 '坏账准备明细表' 无可剥离修饰后唯一命中的区域",
+      "context": {
+        "workpaper": "坏账准备明细表",
+        "workpaper_regions": []
+      },
+      "by": "build_region_alias"
+    },
+    {
+      "name": "坏账准备-期末余额",
+      "kind": "region",
+      "candidate_target": "",
+      "reason": "底稿 '坏账准备明细表' 无可剥离修饰后唯一命中的区域",
+      "context": {
+        "workpaper": "坏账准备明细表",
+        "workpaper_regions": []
+      },
+      "by": "build_region_alias"
+    }
+  ],
+  "region_families": [
+    {
+      "workpaper_id": 1232,
+      "workpaper": "实收资本（股本）审定表",
+      "value": "3080000",
+      "regions": [
+        "上期末审定数",
+        "期末审定数",
+        "期末未审数"
+      ],
+      "related_pairs": [
+        "期末审定数 ⊂ 上期末审定数"
+      ]
+    },
+    {
+      "workpaper_id": 1320,
+      "workpaper": "固定资产明细表",
+      "value": "7228281.72",
+      "regions": [
+        "归类后期初余额",
+        "期初余额",
+        "期初审定数"
+      ],
+      "related_pairs": [
+        "归类后期初余额 ⊂ 期初余额"
+      ]
+    },
+    {
+      "workpaper_id": 1320,
+      "workpaper": "固定资产明细表",
+      "value": "6155094.29",
+      "regions": [
+        "归类后期末余额",
+        "期末余额",
+        "期末审定数"
+      ],
+      "related_pairs": [
+        "归类后期末余额 ⊂ 期末余额"
+      ]
+    },
+    {
+      "workpaper_id": 1223,
+      "workpaper": "其他应付款审定表",
+      "value": "400000",
+      "regions": [
+        "上年审定数3年以上",
+        "审定数3年以上"
+      ],
+      "related_pairs": [
+        "审定数3年以上 ⊂ 上年审定数3年以上"
+      ]
+    },
+    {
+      "workpaper_id": 1308,
+      "workpaper": "银行存款审定表",
+      "value": "124471.18",
+      "regions": [
+        "期末余额",
+        "调整后期末余额"
+      ],
+      "related_pairs": [
+        "调整后期末余额 ⊂ 期末余额"
+      ]
+    },
+    {
+      "workpaper_id": 1406,
+      "workpaper": "应交税费明细表",
+      "value": "28352.48",
+      "regions": [
+        "应交税金期初",
+        "应交税金期初审定"
+      ],
+      "related_pairs": [
+        "应交税金期初 ⊂ 应交税金期初审定"
+      ]
+    },
+    {
+      "workpaper_id": 1406,
+      "workpaper": "应交税费明细表",
+      "value": "36617.1099999999",
+      "regions": [
+        "应交税金期末",
+        "应交税金期末审定"
+      ],
+      "related_pairs": [
+        "应交税金期末 ⊂ 应交税金期末审定"
+      ]
+    },
+    {
+      "workpaper_id": 1410,
+      "workpaper": "营业成本审定表",
+      "value": "9195229.54",
+      "regions": [
+        "上期审定数",
+        "主营业务成本上期审定数"
+      ],
+      "related_pairs": [
+        "上期审定数 ⊂ 主营业务成本上期审定数"
+      ]
+    },
+    {
+      "workpaper_id": 1435,
+      "workpaper": "应交税费明细表",
+      "value": "28352.48",
+      "regions": [
+        "应交税金期初",
+        "应交税金期初审定"
+      ],
+      "related_pairs": [
+        "应交税金期初 ⊂ 应交税金期初审定"
+      ]
+    }
+  ]
+}

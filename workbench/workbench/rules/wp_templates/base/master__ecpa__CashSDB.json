@@ -1,0 +1,158 @@
+{
+  "schema": "wp-template-base/1",
+  "id": "ecpa__CashSDB",
+  "name": "CashSDB",
+  "kind": "other",
+  "direction": null,
+  "pl": false,
+  "source": {
+    "ss6": "CashSDB.ss6",
+    "ss6_sha256": "2dd21eddd50a825b12cb263e3e76791703ba166532393f11bcd4390234212268",
+    "root": "[local-path-omitted]"
+  },
+  "ecpa": {
+    "sub_area": "程序表",
+    "workpaper_id": null
+  },
+  "columns": [
+    {
+      "seq": 1,
+      "name": "index_no",
+      "role": "index_no",
+      "label": "索引号",
+      "row": 2,
+      "col": 7
+    }
+  ],
+  "check_formulas": [],
+  "layout": {
+    "cells": [
+      {
+        "row": 2,
+        "col": 2,
+        "width": 129,
+        "height": 34,
+        "text": "经营活动现金流入审定表",
+        "control": "label",
+        "byte_offset": 1771
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "索引号",
+        "control": "label",
+        "byte_offset": 2377
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "序号",
+        "control": "label",
+        "byte_offset": 2462
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "项目",
+        "control": "label",
+        "byte_offset": 2545
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "编制公式",
+        "control": "label",
+        "byte_offset": 2666
+      },
+      {
+        "row": 8,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "未审数",
+        "control": "label",
+        "byte_offset": 2791
+      },
+      {
+        "row": 9,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "审计差异",
+        "control": "label",
+        "byte_offset": 2876
+      },
+      {
+        "row": 11,
+        "col": 7,
+        "width": 129,
+        "height": 34,
+        "text": "审定数",
+        "control": "label",
+        "byte_offset": 3027
+      },
+      {
+        "row": 9,
+        "col": 8,
+        "width": 129,
+        "height": 34,
+        "text": "重分类",
+        "control": "label",
+        "byte_offset": 3407
+      },
+      {
+        "row": 10,
+        "col": 8,
+        "width": 129,
+        "height": 34,
+        "text": "调整差异",
+        "control": "label",
+        "byte_offset": 3492
+      }
+    ],
+    "anchors": [],
+    "placeholders": [],
+    "grid_rows": 11,
+    "grid_cols": 8,
+    "merges": []
+  },
+  "required_fields": [
+    "SYH",
+    "DWMC",
+    "BBQJ"
+  ],
+  "signature_slots": [
+    "SYH",
+    "ZXR",
+    "ZXRQ",
+    "FHR",
+    "FHRQ"
+  ],
+  "parse_status": {
+    "structure": "ok",
+    "columns": "ok",
+    "layout": "ok",
+    "merges": "unparsed",
+    "checks": "not_defined"
+  },
+  "unparsed": [
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "格式记录/空单元格未解码（边框、列宽、行高）：0x0D×5、0x44×9、0x45×1、0x4C×1"
+    },
+    {
+      "byte_range": null,
+      "scope": "whole_file",
+      "reason": "合并单元格（merge）记录未定位——P1 未解码；不影响单元格文本/锚点/占位符"
+    }
+  ]
+}

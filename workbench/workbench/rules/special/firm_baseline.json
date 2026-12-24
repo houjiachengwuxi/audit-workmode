@@ -1,0 +1,177 @@
+{
+ "schema": "firm-baseline/1",
+ "baseline_id": "QSMZ-BASE-2026-11-19",
+ "version": "1.1.0",
+ "issued_by": "无锡青松审计（质控）",
+ "issued_at": "2026-11-19",
+ "suites": [
+  "wp-年审-企业会计准则",
+  "wp-年审-小企业会计准则",
+  "wp-年审-企业会计制度(旧)"
+ ],
+ "masters": {
+  "ecpa__CashSDB": {
+   "sha256": "68e4f7f981a0ba366e7d97b0d198225de8f7a0a96b51dea06c26d365c9d822f8",
+   "file": "master__ecpa__CashSDB.json"
+  },
+  "ecpa__CheckList": {
+   "sha256": "13e24eead57f0903bd3fbc61d2a22fe039151cafff6bedb32bf23b5707e45f61",
+   "file": "master__ecpa__CheckList.json"
+  },
+  "ecpa__CheckList2007": {
+   "sha256": "8c1da81d96215f59fdc479c36cd43fecf30cf89cb23c3450dbd6a0e679ca6766",
+   "file": "master__ecpa__CheckList2007.json"
+  },
+  "ecpa__函证清单及函证结果汇总表_中注协": {
+   "sha256": "41eb9665eb5022508af6bb4e545e97a618d12ae9485694a1ca8e36142961f192",
+   "file": "master__ecpa__函证清单及函证结果汇总表_中注协.json"
+  },
+  "ecpa__外汇收支情况表": {
+   "sha256": "af3a152285f7691fdfd1b37537fcbc30c4c3faf2a82eaec0764035622716ff20",
+   "file": "master__ecpa__外汇收支情况表.json"
+  },
+  "ecpa__往来款项函询情况表_中英文": {
+   "sha256": "31e390400fba9214de73a857eb51c9a5b161da10c949b578f7998f803c3f8688",
+   "file": "master__ecpa__往来款项函询情况表_中英文.json"
+  },
+  "ecpa__往来款项函询情况表_传统格式": {
+   "sha256": "80e364e8c237db38237d4a77f1ac9089e80ac8697675895ccef0e9f5042b3a0a",
+   "file": "master__ecpa__往来款项函询情况表_传统格式.json"
+  },
+  "ecpa__往来款项函询情况表_混合格式": {
+   "sha256": "5ec7c0c12b55c570fd883b2ffd43c8c8701d59bb3383797f8693708c7032e3f0",
+   "file": "master__ecpa__往来款项函询情况表_混合格式.json"
+  },
+  "ecpa__往来科目明细表_三年帐龄": {
+   "sha256": "223882383f6c25bea1b24f8916d213a7051f4a0416a404e10947b47f1865c1ea",
+   "file": "master__ecpa__往来科目明细表_三年帐龄.json"
+  },
+  "ecpa__往来科目明细表_五年帐龄": {
+   "sha256": "c0d1d8f374e05c8f292d5b176f49e6b4206fbcbbebde9b8998173d8348e410d4",
+   "file": "master__ecpa__往来科目明细表_五年帐龄.json"
+  },
+  "ecpa__模板科目凭证抽查表_分借贷方": {
+   "sha256": "577fabe05cb605f4db1675eda8023e9bcadcd14259df38032278f6ebb4ee0af6",
+   "file": "master__ecpa__模板科目凭证抽查表_分借贷方.json"
+  },
+  "ecpa__模板科目凭证抽查表_单列金额": {
+   "sha256": "6825fd64628db071d2cd07c20bbd937ae2a529774dc33479502cb3473fab84bb",
+   "file": "master__ecpa__模板科目凭证抽查表_单列金额.json"
+  },
+  "ecpa__模板科目凭证抽查表_外币金额": {
+   "sha256": "ed612fa79af8c1bfd4a700f783a96591e1ed138f77096811232040cac6f71302",
+   "file": "master__ecpa__模板科目凭证抽查表_外币金额.json"
+  },
+  "ecpa__模板科目凭证抽查表_完整凭证": {
+   "sha256": "f30c52231dec496b8424e9ea8a53bc7f510e8b576dc590fdf7ed2c0c1bef438a",
+   "file": "master__ecpa__模板科目凭证抽查表_完整凭证.json"
+  },
+  "ecpa__模板科目凭证抽查表_带往来": {
+   "sha256": "933fd813b27992969f0c71e2caf3121a8922cd548000449337217be8aa49c2c9",
+   "file": "master__ecpa__模板科目凭证抽查表_带往来.json"
+  },
+  "ecpa__模板科目凭证抽查表_自选列": {
+   "sha256": "6948bea273fca24a4b138be9cbc666167f9018918ab3a8bdb95a7a227bdbb2d7",
+   "file": "master__ecpa__模板科目凭证抽查表_自选列.json"
+  },
+  "ecpa__通用审定表-借方": {
+   "sha256": "b62936f8634bef70a36d3b8a39ac5fd73f629831732cfec87c664d7926f1b342",
+   "file": "master__ecpa__通用审定表-借方.json"
+  },
+  "ecpa__通用审定表-损益借方": {
+   "sha256": "5ac224c970510b385848581ce935de0ff8eb133041a89d1f18560b8811602913",
+   "file": "master__ecpa__通用审定表-损益借方.json"
+  },
+  "ecpa__通用审定表-损益贷方": {
+   "sha256": "0d2ed5b8359aac6880dfc06d66ea1006dd32f8d0725278f845dbe7a092fd2500",
+   "file": "master__ecpa__通用审定表-损益贷方.json"
+  },
+  "ecpa__通用审定表-贷方": {
+   "sha256": "6e59396640fb200bc227a36eeacfdbe64e00ddf063c8ca346fdc12b7b8cdf8e0",
+   "file": "master__ecpa__通用审定表-贷方.json"
+  },
+  "ecpa__通用明细表-损益": {
+   "sha256": "6307f38c0c88da1cdcb3382ab7b9f753293e5fcf98ad8c8a0080b9b5586cdb61",
+   "file": "master__ecpa__通用明细表-损益.json"
+  },
+  "ecpa__通用明细表": {
+   "sha256": "a9f99fc8b8e4ab9e827d0d971e080462947a213fbbdaf08652f1c59a4a3547e8",
+   "file": "master__ecpa__通用明细表.json"
+  }
+ },
+ "signature": "6e36f4b581e106a024219adeca3c67e440895212df944233f0b95b2e615a8128",
+ "suite_files": [
+  {
+   "key": "2017小企业_VIP_模板___企业准则2017底稿1",
+   "suite": "★2017小企业(VIP)模板★",
+   "archive": "企业准则2017底稿1.zip",
+   "master_count": 56,
+   "sha256": "0f521c7ec70800730b0c86b990300d2466517de14dade9eac6430f89327e00f2"
+  },
+  {
+   "key": "2017小企业_VIP_模板___企业准则2018_未执行_底稿1",
+   "suite": "★2017小企业(VIP)模板★",
+   "archive": "企业准则2018（未执行）底稿1.zip",
+   "master_count": 96,
+   "sha256": "85357c9af8e3c43be07c81220254acbd0e21062bc065a2034bb8acc3a493ca2e"
+  },
+  {
+   "key": "2017小企业_VIP_模板___企业准则底稿1",
+   "suite": "★2017小企业(VIP)模板★",
+   "archive": "企业准则底稿1.zip",
+   "master_count": 47,
+   "sha256": "60359fada99912ef381fd17247c0601d3092ad9a4b0733f14be95d78ece08991"
+  },
+  {
+   "key": "2017小企业_VIP_模板___企业制度底稿1",
+   "suite": "★2017小企业(VIP)模板★",
+   "archive": "企业制度底稿1.zip",
+   "master_count": 48,
+   "sha256": "63056c346e3b2633c389be9b5b42f14a69071aeefcbf10bc6a8eefe86b6b4d7e"
+  },
+  {
+   "key": "2017小企业_VIP_模板___小企业准则底稿1",
+   "suite": "★2017小企业(VIP)模板★",
+   "archive": "小企业准则底稿1.zip",
+   "master_count": 27,
+   "sha256": "67501c49e322cb022e707dfff7188a16e2268cdeaeef3a6dd5ed4699e53e560d"
+  },
+  {
+   "key": "2020小企业_VIP_模板___企业准则2017底稿1",
+   "suite": "★2020小企业(VIP)模板★",
+   "archive": "企业准则2017底稿1.zip",
+   "master_count": 56,
+   "sha256": "12b60621df0a8e0a4a0da74120248dcc45fe2e8b910eb2cf0093e74c2c019128"
+  },
+  {
+   "key": "2020小企业_VIP_模板___企业准则2018_未执行_底稿1",
+   "suite": "★2020小企业(VIP)模板★",
+   "archive": "企业准则2018（未执行）底稿1.zip",
+   "master_count": 177,
+   "sha256": "bc493086dbbe71c408f956c92205902fbc5039a1e48d3a42d7bade6526df0fb3"
+  },
+  {
+   "key": "2020小企业_VIP_模板___企业准则底稿1",
+   "suite": "★2020小企业(VIP)模板★",
+   "archive": "企业准则底稿1.zip",
+   "master_count": 47,
+   "sha256": "91dfe237f4e4c68f96b67eb0f167016adb3cba86eb5121ce807c2ce004eeb074"
+  },
+  {
+   "key": "2020小企业_VIP_模板___企业制度底稿1",
+   "suite": "★2020小企业(VIP)模板★",
+   "archive": "企业制度底稿1.zip",
+   "master_count": 48,
+   "sha256": "7773b3c09c06d1d03a8bae42bb3b9cd5c0654851b78e8b31b834885afe65b652"
+  },
+  {
+   "key": "2020小企业_VIP_模板___小企业准则底稿1",
+   "suite": "★2020小企业(VIP)模板★",
+   "archive": "小企业准则底稿1.zip",
+   "master_count": 27,
+   "sha256": "84ea98189b70233bb6fe210a1dc32120b217efd4c9e7caaf196062830d091dce"
+  }
+ ],
+ "updated_at": "2026-11-22",
+ "updated_note": "v1.1.0（模板固定收口）：三套年审套件 10 档案 masters.json 哈希层（10 套 / 629 张母版清单钉进基线）；v1.0.0 的 22 张生成母版继续有效。"
+}
