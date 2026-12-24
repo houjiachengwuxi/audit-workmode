@@ -1,6 +1,8 @@
-# memory/ 只允许模板与政策入库；任何真实记忆（<客户>.md 等）都不进版本库。
+# memory/ 只允许模板、政策与已脱敏的角色层种子入库；任何真实记忆（客户事实/项目记录）都不进版本库。
 *
 !.gitignore
 !README.md
 !policy.md
 !MEMORY.template.md
+!roles/
+!roles/**

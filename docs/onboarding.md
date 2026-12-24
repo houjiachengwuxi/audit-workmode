@@ -9,7 +9,7 @@
 **你要记住的就三件事：**
 
 1. **干活照旧**：找对应的 bot（负责人 / 文档处理 / 底稿编制人 / 总审 等）开工。它们现在的做事口径就来自这个仓库。
-2. **每个项目记一个版本号**：开工时让负责人 bot 在 `<项目根>\0_协同工作区\workmode-record.json` 记下 `workmode_version`（如 `0.4.0`）与 `workmode_commit`。收尾复核时确认它在。这是我们的质控/追溯证据。
+2. **每个项目记一个版本号**：开工时让负责人 bot 在 `<项目根>\0_协同工作区\workmode-record.json` 记下 `workmode_version`（如 `0.5.0`）与 `workmode_commit`。收尾复核时确认它在。这是我们的质控/追溯证据。
 3. **这个仓库只放“方法 + 通用运行时”，不放“客户的东西”**：任何客户名称、金额、账套、底稿、影像、账号密码，都不许放进来；也**不要直接在这里改模板**——发现模板有问题，告诉维护者。
 
 ## 2. 新电脑一键配置（Windows）
@@ -36,6 +36,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1       
 4. 生成 `install\env.local.ps1` 与 `toolkit\config\engine.json`；
 5. 运行 `install\orca.ps1 -Check` → 正式安装 → `install\status.ps1`。
 
+其中若某个 Bot 还没有任何实际记忆（新 Bot 或 `MEMORY.md`/`memory\` 为空），安装脚本会种入该角色的通用方法经验种子（`memory\roles\<role>\`，已脱敏）；已有记忆的 Bot 一律跳过、不覆盖。加 `-NoMemory` 可禁用。
+
 配置完成后，把项目账套路径填进 `toolkit\config\engine.json` 的 `source`（也可重跑 `bootstrap.ps1 -Source "<账套路径>"`）。之后按技能说明使用 `bin\engine.cmd`、`bin\gates.cmd` 等；模型/账套数据始终只在本机。
 
 ## 3. 你可以做 / 不要做
@@ -50,7 +52,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1       
 
 - **我电脑上的 bot 和新版本不一致怎么办？** 在仓库目录跑 `install\update.ps1`（先 `-Check` 看计划，再去掉 `-Check` 执行）。首次或环境缺依赖时先跑 `install\bootstrap.ps1 -Check` 看缺什么。
 - **换电脑了怎么办？** 新电脑按 §2 执行一次 `bootstrap.ps1`；一般不需要手工拷旧机器的任何目录。旧机器的 `install\env.local.ps1` / `targets.local.json` 属于本机配置，不要带客户信息。
-- **我可以在自己机器上写笔记/记忆吗？** 可以，但只写本机、只写方法经验；客户事实写进项目包自己的目录。参考规则：`memory/policy.md`。
+- **我可以在自己机器上写笔记/记忆吗？** 可以，但只写本机、只写换项目仍成立的方法经验；客户事实写进项目包自己的目录。参考规则：`memory/policy.md`。新 Bot 会自带一份脱敏的角色通用经验种子；已有记忆后安装脚本不会覆盖。
 - **客户资料放哪里？** 永远只在项目包（你的项目文件夹 / 所内系统）里；这个仓库不会、也不能存它们。
 - **离职或换电脑？** 联系维护者：项目记忆随项目归档；本机临时记忆与客户副本按 `memory/policy.md` 清理；不要私自带走到个人网盘/笔记。
 - **为什么仓库公开了？** 为了同事能直接 `git clone` 并按仓库内容一键配置 Orca。仓库只放脱敏后的方法/模板/通用运行时，绝不包含客户数据、密钥或真实账套。若发现任何敏感内容，请立即通知维护者处理。
@@ -106,7 +108,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\dsh.ps1 -Check      
 - 仓库内 `toolkit/`、`workbench/`、`mcp/` 是运行时；`install\env.example.ps1` 默认按 clone 目录相对定位，通常无需修改；如 venv/Orca 放在别处，复制为 `env.local.ps1` 后改路径。
 - 每个 bot 家目录会留下 `.orca\workmode-installed.json`，写着你装的版本与 commit；核对“这台机器用的哪版”看它。
 - `SOUL.md`、`bot-tools.json` 被改写前会自动留 `.bak-<时间戳>` 备份。
-- 安装脚本**不会**动 `memory\`、`MEMORY.md`、`bot.json`、Orca 设置。
+- 安装脚本只在 Bot 没有任何实际记忆时种入角色记忆种子；**已有记忆不会被覆盖、合并或删除**。`AGENTS.md`、`bot.json`、Orca 设置不会被改动。
 - 200MB 第三方底稿模板语料 `workbench\workbench\rules\wp_corpus` 不在公开仓库；核心引擎/MCP 读取不依赖它，需要模板原型匹配时由维护者另行交付放入即可。
 
 ### 红线（维护者守则）

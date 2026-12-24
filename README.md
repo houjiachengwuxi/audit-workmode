@@ -14,7 +14,7 @@
 
 ---
 
-## 0. 同事新机器：一键配置（0.4.0 起）
+## 0. 同事新机器：一键配置（0.4.0 起，0.5.0 增角色记忆种子）
 
 > 前置：安装 Orca 并登录；在 Orca 里创建 7 个 Bot（名称与 `install\workmode.json` 一致，默认 Agent 选 DSH／DeepSeek Harness）：
 > `财务报表审计的负责人`、`文档处理`、`底稿编制人`、`总审`、`计划与风险分析`、`底稿排版与交付`、`项目承揽`。
@@ -33,6 +33,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1       
 3. 扫描 `%USERPROFILE%\.orca\bots\*\bot.json`，按 Bot 显示名生成 `install\targets.local.json`（角色→真实目录名，并带岗位导航链接）；
 4. 生成 `install\env.local.ps1`（指向仓库内 `toolkit/`、`workbench/`、`mcp/`）与 `toolkit\config\engine.json` 模板；
 5. 运行 `install\orca.ps1 -Check` → `install\orca.ps1` → `install\status.ps1`。
+
+其中 `orca.ps1` 还会把 `memory/roles/<role>/` 里的**角色层通用方法种子**写入 Bot：仅当该 Bot 的 `MEMORY.md` 与 `memory/` 都还没有实际内容（新 Bot 或记忆为空）时才复制；已有任何记忆就整体跳过，绝不覆盖或删改。需要禁用时给 `orca.ps1`（或 `bootstrap.ps1`）加 `-NoMemory`。
 
 完成后设置项目账套：编辑 `toolkit\config\engine.json` 的 `source`（也可重跑 bootstrap 加 `-Source "<账套路径>"`），再启动引擎 `bin\engine-up.cmd`（或 `bin\wb.cmd` 相关技能会按需拉起）。
 
@@ -80,11 +82,12 @@ audit-workmode/
 │   ├── review-checklist.md               # 一级复核 + 二三級/终审清单 + 一票否决
 │   ├── workmode-record.template.json     # 每个项目的“所用 workmode 版本”记录
 │   └── README.md
-├── memory/                     # 只放规则与模板，不放任何客户数据
+├── memory/                     # 规则、模板与角色层种子（不放客户数据/真实项目记忆）
 │   ├── policy.md               # 什么能记 / 不能记 / 保留多久（先读）
 │   ├── MEMORY.template.md
+│   ├── roles/<role>/           # 7 个角色的脱敏通用经验种子（MEMORY.md + 专题 .md）
 │   ├── README.md
-│   └── .gitignore              # 除上述文件外全部挡在 Git 外
+│   └── .gitignore              # 除上述文件与 roles 种子外全部挡在 Git 外
 ├── templates/                  # 空白模板（已脱敏、参数化）
 │   ├── README.md               # 空白模板快速部署
 │   ├── donglin/                # 东林底稿系统三套母版、空白模板与函证模板
@@ -157,7 +160,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\orca.ps1 -Roles lead
 powershell -NoProfile -ExecutionPolicy Bypass -File install\orca.ps1                        # 按 targets 装全部已映射角色
 ```
 
-按 `install\targets.local.json`（没有则用 `targets.example.json`）找到 `<bot home>` = `%ORCA_HOME%\bots\<bot-id>`，对每个角色做 5 件事：
+按 `install\targets.local.json`（没有则用 `targets.example.json`）找到 `<bot home>` = `%ORCA_HOME%\bots\<bot-id>`，对每个角色做 6 件事：
 
 | 步骤 | 目标 | 行为 | 已有文件 |
 |---|---|---|---|
@@ -166,9 +169,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\orca.ps1            
 | 3 | `<bot home>\.agents\skills`、`.claude\skills` | 每个文件夹一个整目录 junction → `..\skills`（沿用 `deploy-bots.ps1` 验证过的布局） | 已是指向同处的 junction 则跳过 |
 | 4 | `<bot home>\bin\<name>.cmd` | 从 `toolkit\bin\*.cmd.tmpl` 渲染；缺占位符值的启动器跳过并提示 | 内容相同不重写；`.cmd` 用 ANSI（936/GBK）写 |
 | 5 | `<bot home>\.orca\bot-tools.json` | **合并** `rea-workbench` 这一个 server，保留其它 server；变更前备份 `bot-tools.json.bak-<时间戳>` | 只在 `mcp-workbench.cmd` 可生成（有 python + MCP server）时做 |
+| 6 | `<bot home>\MEMORY.md` + `memory\*.md` | 仅当 Bot 的 `MEMORY.md` 与 `memory\` 都没有实际内容时，复制 `memory\roles\<role>\` 种子（`MEMORY.md` 落根目录，其余落 `memory\`）；已有内容整体跳过 | 有实际记忆跳过不覆盖；空脚手架覆盖前也留 `.bak-<时间戳>`；`-NoMemory` 可禁用 |
 
-另外写 `<bot home>\.orca\workmode-installed.json`：记录本次安装的 `workmode_version`、`workmode_commit`、时间、已装技能、启动器清单、MCP 是否更新。  
-**不碰**：`MEMORY.md`、`memory\`、`AGENTS.md`、`CLAUDE.md`、`bot.json`、Orca 自己的会话与设置；也不会替你创建 bot（bot 家目录不存在时跳过并提示）。
+另外写 `<bot home>\.orca\workmode-installed.json`：记录本次安装的 `workmode_version`、`workmode_commit`、时间、已装技能、启动器清单、MCP 是否更新、记忆种子状态（`memory_seed` 与文件清单）。  
+**记忆**：只在空记忆 Bot 上种入通用经验；已有 `MEMORY.md` 或 `memory\` 实际内容的 Bot 一律不动（不覆盖、不合并、不删除）。  
+**不碰**：`AGENTS.md`、`CLAUDE.md`、`bot.json`、Orca 自己的会话与设置；也不会替你创建 bot（bot 家目录不存在时跳过并提示）。
 
 ### 4.2 DSH：`install\dsh.ps1`
 
@@ -236,7 +241,7 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 | 启动器模板 12 个 | ✅ 已入仓 | `toolkit\bin\*.cmd.tmpl` |
 | MCP 模板 | ✅ 已入仓 | `mcp\rea-workbench.template.json` |
 | 任务 / 验收 / 复核 / 版本记录模板 | ✅ 已入仓 | `tasks\` |
-| 记忆规则与模板 | ✅ 已入仓 | `memory\`（无客户数据） |
+| 记忆规则、模板与角色种子 | ✅ 已入仓（种子 0.5.0 起） | `memory\` 只含政策/模板与脱敏种子；7 个角色种子在 `memory\roles\<role>\`，仅空记忆 Bot 安装时种入，不覆盖已有记忆 |
 | 安装脚本 | ✅ 已对真实 bot 执行（0.2.0 起） | 安装脚本已扩展：技能复制时渲染 `{{占位符}}` |
 | 维护脚本（update / preflight / release / status） | ✅ 已入仓（0.3.0 起） | 见 §4.4；`.githooks/pre-commit` 需每台机器 `git config core.hooksPath .githooks` 启用 |
 | 工具与运行时（toolkit/workbench/mcp） | ✅ 已入仓（0.4.0 起） | `toolkit/`（tools/standards/contracts/bin）、`workbench/`（引擎+规则+锁定依赖）、`mcp/`（server 源码）随公开仓库分发；`wp_corpus` 200MB 第三方模板语料除外 |

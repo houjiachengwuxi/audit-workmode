@@ -11,8 +11,9 @@
     variables (see install\env.example.ps1) or from parameters.
   * Existing files are backed up as *.bak-<timestamp> before being replaced.
   * Use -Check to print the plan without writing anything.
-  * The script never creates Orca bots, never edits MEMORY.md, and never touches
-    <bot home>\memory\.
+  * The script never creates Orca bots. It seeds role memory from
+    memory\roles\<role>\ only when the bot has no real memory content yet;
+    any existing non-empty MEMORY.md or memory\ files are left untouched.
 
   Environment variables (all optional, explicit parameters win):
     ORCA_HOME             default %USERPROFILE%\.orca
@@ -46,7 +47,8 @@ param(
   [switch]$Check,
   [switch]$NoSkills,
   [switch]$NoLaunchers,
-  [switch]$NoMcp
+  [switch]$NoMcp,
+  [switch]$NoMemory
 )
 
 $ErrorActionPreference = "Stop"
@@ -141,8 +143,40 @@ $total = [ordered]@{
   launchers_written = 0
   launchers_skipped = 0
   mcp_updated       = 0
+  memory_seeded     = 0
+  memory_kept       = 0
   warnings          = 0
   placeholder_warn  = 0
+}
+
+function Test-TextHasRealContent {
+  param([string]$Path)
+  if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) { return $false }
+  $fi = Get-Item -LiteralPath $Path -Force
+  if ($fi.Length -le 0) { return $false }
+  try { $txt = Read-TextFile $Path } catch { return $true }
+  foreach ($line in ($txt -split "`r?`n")) {
+    $s = $line.Trim()
+    if (-not $s) { continue }
+    if ($s.StartsWith("#")) { continue }
+    if ($s -match '^One line per fact, newest first\. Longer notes go in memory/<topic>\.md\.$') { continue }
+    return $true
+  }
+  return $false
+}
+
+function Test-BotHasMemory {
+  param([string]$BotHome)
+  if (Test-TextHasRealContent (Join-Path $BotHome "MEMORY.md")) { return $true }
+  $md = Join-Path $BotHome "memory"
+  if (Test-Path -LiteralPath $md -PathType Container) {
+    foreach ($f in @(Get-ChildItem -LiteralPath $md -Recurse -File -Force -ErrorAction SilentlyContinue)) {
+      if ($f.Length -le 0) { continue }
+      try { $t = Read-TextFile $f.FullName } catch { return $true }
+      if (($t -replace '\s', '').Length -gt 0) { return $true }
+    }
+  }
+  return $false
 }
 
 foreach ($role in $selected) {
@@ -332,7 +366,52 @@ foreach ($role in $selected) {
     }
   }
 
-  # ---------- 5. install record ----------
+  # ---------- 5. role memory seed (only when bot memory is empty) ----------
+  $memorySeedFiles = @()
+  $memoryState = "none"
+  if ($NoMemory) {
+    $memoryState = "disabled"
+    Write-Host "  . memory seed skipped (-NoMemory)"
+  } else {
+    $seedDir = Join-Path $Root (Join-Path "memory\roles" $role)
+    if (-not (Test-Path -LiteralPath $seedDir -PathType Container)) {
+      $memoryState = "no_seed"
+    } elseif (Test-BotHasMemory -BotHome $botHome) {
+      $memoryState = "kept"
+      $total.memory_kept++
+      Write-Host "  = memory kept (existing MEMORY.md or memory\ has content; seed not applied)"
+    } else {
+      $seedFiles = @(Get-ChildItem -LiteralPath $seedDir -Recurse -File | Sort-Object FullName)
+      if ($seedFiles.Count -eq 0) {
+        $memoryState = "no_seed"
+      } else {
+        foreach ($sf in $seedFiles) {
+          $rel = $sf.FullName.Substring($seedDir.Length).TrimStart([char[]]@('\', '/'))
+          if ($rel -ieq "MEMORY.md") {
+            $dst = Join-Path $botHome "MEMORY.md"
+            $label = "MEMORY.md"
+          } else {
+            $dst = Join-Path (Join-Path $botHome "memory") ($rel -replace '/', '\')
+            $label = "memory\" + ($rel -replace '/', '\')
+          }
+          $memorySeedFiles += $label
+          if (-not $Check) {
+            $parent = Split-Path -Parent $dst
+            if (-not (Test-Path -LiteralPath $parent)) { New-Item -ItemType Directory -Force -Path $parent | Out-Null }
+            if (Test-Path -LiteralPath $dst) {
+              Copy-Item -LiteralPath $dst -Destination ("$dst.bak-$Stamp") -Force
+            }
+            Copy-Item -LiteralPath $sf.FullName -Destination $dst -Force
+          }
+          Write-Host ("  + {0} (seed)" -f $label)
+        }
+        $memoryState = "seeded"
+        $total.memory_seeded++
+      }
+    }
+  }
+
+  # ---------- 6. install record ----------
   $record = [ordered]@{
     schema           = "audit-workmode.installed@1"
     workmode_version = $Version
@@ -346,6 +425,8 @@ foreach ($role in $selected) {
     skills_pending   = @($pending)
     launchers        = @($launchersWritten)
     mcp_updated      = $mcpUpdated
+    memory_seed      = $memoryState
+    memory_seed_files = @($memorySeedFiles)
   }
   $recordPath = Join-Path (Join-Path $botHome ".orca") "workmode-installed.json"
   if (-not $Check) {
@@ -357,7 +438,7 @@ foreach ($role in $selected) {
   Write-Host ""
 }
 
-Write-Host ("done. bots={0} soul_updated={1} skills_installed={2} skills_pending={3} launchers_written={4} launchers_skipped={5} mcp_updated={6} warnings={7} placeholder_warnings={8}" -f `
+Write-Host ("done. bots={0} soul_updated={1} skills_installed={2} skills_pending={3} launchers_written={4} launchers_skipped={5} mcp_updated={6} memory_seeded={7} memory_kept={8} warnings={9} placeholder_warnings={10}" -f `
   $total.bots, $total.soul_updated, $total.skills_installed, $total.skills_pending, `
-  $total.launchers_written, $total.launchers_skipped, $total.mcp_updated, $total.warnings, $total.placeholder_warn)
+  $total.launchers_written, $total.launchers_skipped, $total.mcp_updated, $total.memory_seeded, $total.memory_kept, $total.warnings, $total.placeholder_warn)
 if ($Check) { Write-Host "dry run only: nothing was written." }

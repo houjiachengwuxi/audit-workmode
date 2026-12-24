@@ -9,6 +9,13 @@
 发版时：改 `VERSION` → 在本文顶部加一节 → `git commit` → `git tag -a v<版本> -m "workmode <版本>"`。
 每个审计项目在开工时记录所用版本（见 `tasks/workmode-record.template.json`）。
 
+## [0.5.0] - 2026-12-24
+
+### Added
+- **角色层通用记忆种子**：新增 `memory/roles/<role>/`（lead 4 个文件、docs 4 个、preparer 3 个、reviewer 2 个、planner/delivery/engagement 各 1 个；共 17 个 Markdown），从现有 Orca Bot 的 `MEMORY.md` / `memory/` 抽取并重写为换项目仍成立的方法经验；不含客户名称/金额/账套/报告编号/人员姓名/本机路径/密钥。`memory/roles/README.md` 说明布局与维护规则。
+- **`install/orca.ps1` 记忆种子安装（仅空记忆）**：安装时先判断 `<bot home>\MEMORY.md` 与 `memory\` 是否有实际内容（忽略空行、标题与默认脚手架句）；**仅当记忆为空时**复制种子（`MEMORY.md` 到 Bot 根，其余到 `memory\`），并在 `workmode-installed.json` 记录 `memory_seed`（seeded/kept/no_seed/disabled）与文件清单；**已有任何实际记忆一律整体跳过，不覆盖、不合并、不删除**；空脚手架覆盖前也备份 `.bak-<时间戳>`。新增 `-NoMemory` 开关，`bootstrap.ps1` 同步透传。
+- **文档与政策更新**：`memory/policy.md` 记录“仓库放脱敏种子、本机真实记忆不入库、已有记忆不覆盖”，并把公开仓库说明改为 Public/开源口径；`memory/README.md`、根 `README.md`、`docs/onboarding.md` 同步一键安装说明与 `-NoMemory`。
+
 ## [0.4.0] - 2026-12-24
 
 ### Added (0.4.0)

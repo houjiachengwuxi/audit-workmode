@@ -11,6 +11,8 @@
     3. finds the seven Orca bots by bot.json name and writes targets.local.json;
     4. writes env.local.ps1 and toolkit\config\engine.json when missing;
     5. runs install\orca.ps1 -Check, then install\orca.ps1, then status.ps1.
+       orca.ps1 also seeds memory\roles\<role>\ into bots whose MEMORY.md and
+       memory\ have no real content yet; existing bot memory is never overwritten.
 
   -Check only reports checks and planned actions; it writes nothing, installs
   nothing and calls orca.ps1 -Check with a temporary targets file if needed.
@@ -30,6 +32,10 @@
 .PARAMETER OrcaHome
   Optional Orca data directory; default %USERPROFILE%\.orca.
 
+.PARAMETER NoMemory
+  Pass -NoMemory to orca.ps1 and skip seeding role memory (default: seed only
+  into new/empty-memory bots).
+
 .EXAMPLE
   powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1 -Check
   powershell -NoProfile -ExecutionPolicy Bypass -File install\bootstrap.ps1
@@ -38,6 +44,7 @@ param(
   [switch]$Check,
   [switch]$SkipDeps,
   [switch]$SkipPip,
+  [switch]$NoMemory,
   [string]$Source = "",
   [string]$OrcaHome = ""
 )
@@ -353,7 +360,11 @@ if ($Check) {
   $env:WORKMODE_WORKBENCH = $WorkbenchDir
   $env:WORKMODE_REA_HOME = $Root
   $env:ORCA_HOME = $OrcaHome
-  & (Join-Path $PSScriptRoot "orca.ps1") -Check -Targets $targetsOutPath
+  if ($NoMemory) {
+    & (Join-Path $PSScriptRoot "orca.ps1") -Check -Targets $targetsOutPath -NoMemory
+  } else {
+    & (Join-Path $PSScriptRoot "orca.ps1") -Check -Targets $targetsOutPath
+  }
   exit $LASTEXITCODE
 }
 
@@ -373,10 +384,18 @@ $env:WORKMODE_WORKBENCH = $WorkbenchDir
 $env:WORKMODE_REA_HOME = $Root
 $env:ORCA_HOME = $OrcaHome
 
-& (Join-Path $PSScriptRoot "orca.ps1") -Check
+if ($NoMemory) {
+  & (Join-Path $PSScriptRoot "orca.ps1") -Check -NoMemory
+} else {
+  & (Join-Path $PSScriptRoot "orca.ps1") -Check
+}
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-& (Join-Path $PSScriptRoot "orca.ps1")
+if ($NoMemory) {
+  & (Join-Path $PSScriptRoot "orca.ps1") -NoMemory
+} else {
+  & (Join-Path $PSScriptRoot "orca.ps1")
+}
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 & (Join-Path $PSScriptRoot "status.ps1")
