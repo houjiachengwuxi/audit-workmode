@@ -114,6 +114,10 @@ ego-browser nodejs -e "await import('file:///C:/Users/<user>/.../scripts/ego/01_
 企查查额度用尽或字段不足时，改用已配置的 `tyc-mcp`（天眼查官方远程 MCP，OAuth）或 `tianyancha-cn` skill
 做同一批企业的交叉核验；两源信用代码应一致，不一致转人工。本 skill 不重复实现天眼查链路。
 
+## 关联技能
+
+- 并户核查完整 SOP（名单全量 → 工商核验 → 同码归户 → 真假双向判定 → min 与判性 → 落底稿 A6-99）：skill `audit-wanglai-binghu`。
+
 ## 参考脚本
 
 - `scripts/ego/01_login_check.mjs` … `04_download_records.mjs`：ego 执行模板（读 `qcc.config.json`）。

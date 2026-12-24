@@ -14,15 +14,20 @@
 ### Changed
 - 明确专项审计/审核约定书的起草原则：只写乙方实际执行的有限程序、不主动扩大乙方责任与压力，同时写清甲乙双方责任划分与乙方责任边界；同步写入 `skills/audit-engagement/references/template-map.md` 与 `review-checklist.md`。
 - 项目承揽模板 `special-audit-reference` 页眉统一为“无锡东林事务所业务约定书”（去掉 `■` 装饰符号与旧称），同步更新 `manifest.json`（v1.1、SHA256）、`templates/engagement/README.md`、技能检查清单与字段映射说明。
+- `roles/lead/SOUL.md`、`docs/audit-runbook.md`：新增「规则更新后的复核」——团队 bot 配置/文件管理规则更新后，须按新规重新向文档处理、底稿编制人、总审三岗派单复核，更新前那一轮的回执不作数。
+- `skills/audit-xlsx/SKILL.md`：补 XML 转义与落盘四验、`print_area` 保留双块子区间；新增 `references/逐表审阅与对照参考底稿.md`（2026-12-24 通用方法：对照参考底稿、去噪、逐 sheet 读懂、复核提醒）。
+- `skills/audit-letters/SKILL.md`、`skills/qcc-batch-export/SKILL.md`：补新技能交叉引用；`roles/lead/SOUL.md`、`roles/preparer/SOUL.md` 的「去查」表补新技能/参考入口。
 
 ### Added
+- 新增技能 `skills/audit-wanglai-binghu/`：往来并户核查（A6-99 类）通用 SOP（名单全量、QCC 工商核验、同码归户、按表净额判真假双向、min 与判性、落底稿往来汇总/核销小表）；归属 `lead`。
+- 新增技能 `skills/letter-dual-block-sop/`：往来函证双块底稿 SOP（汇总表一行一单位、一单位一张 `<科目>-4|5-i` 双块 sheet、`print_area` 定身份、回填汇总表、各往来科目同构）；归属 `preparer`。
 - 新增 Orca 角色「项目承揽」：`roles/engagement/SOUL.md`、技能 `skills/audit-engagement/`（业务类型判定、模板映射、检查清单、飞书知识入口）、`docs/engagement.md`、`tasks/engagement-intake.template.json`。
 - 新增 `templates/engagement/` 参数化模板库（8 个 docx + `manifest.json`）：财务报表审计、高企专审、验资（变更/新设）、税所企业所得税与研发加计、报价函；另含 `special-audit-reference` 参考先例稿（须复核）。
 - 新增 `toolkit/engagement.py`（模板 SHA256 校验、字段/金额/日期校验、渲染、PDF 预览、关键词业务分类）与 `toolkit/test_engagement.py`；`audit_ops.py` 增加 `engagement` 子命令代理。
 - `install/workmode.json` 增加 `engagement` 角色；`install/targets.example.json` 预留 `engagement -> bot-8`；`orca.ps1` 对 `engagement` 校验 Bot 身份名。
 
 ### Changed
-- `README.md`、`skills/manifest.json` 登记新角色/技能；技能总数 34。
+- `README.md`、`skills/manifest.json`、`install/workmode.json` 登记新角色/技能；技能总数 36。
 
 ## [0.3.1] - 2026-12-20
 

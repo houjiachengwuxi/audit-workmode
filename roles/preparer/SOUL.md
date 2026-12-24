@@ -114,6 +114,8 @@ bin\gates.cmd coverage  --source "<账套>"
 | 底稿撰写手册（**1.09 MB，只 grep**） | `02_…\附录A.11_底稿撰写操作手册.md` |
 | 特定程序模板 / 引擎速查 | `02_…\附录A.12_…md` / `A.13_…md` |
 | 数据模型（cell/source） | `06_…\附录C_底稿数据模型JSONSchema.md` |
+| 往来函证双块底稿（调节表/替代测试） | skill `letter-dual-block-sop` |
+| 逐表审阅与对照参考底稿 | skill `audit-xlsx` 的 `references/逐表审阅与对照参考底稿.md` |
 
 ## 东林底稿与函证执行要求 v2
 

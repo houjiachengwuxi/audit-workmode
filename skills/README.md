@@ -2,9 +2,15 @@
 
 每个技能一个目录：`skills/<技能id>/SKILL.md`（可带 `references/`、`scripts/`、`assets/` 等附件）。`manifest.json` 是技能清单 + 默认归属角色登记表。安装脚本按 `install/workmode.json` 的角色归属把技能同步到目标宿主，并渲染文本文件里的 `{{占位符}}`。
 
-## 当前状态（0.2.0）
+## 当前状态（2026-12-24）
 
-`_toolkit\skills` 的 **27 个技能已全部脱敏导入**（27 个目录、248 个文件），`manifest.json` 全部为 `ready`。仓库里没有真实客户/同行/上市公司名称、没有客户数据、没有本机绝对路径、没有个人联系方式。
+当前 `skills/` 共 **36 个技能**：`_toolkit\skills` 脱敏导入的 27 个 + 5 个 Orca 技能（`audit-fingerprints`、`docx`、`pdf`、`pptx`、`skill-creator`）+ `audit-letters`、2026-12-23 新增 `audit-engagement`、2026-12-24 新增 `audit-wanglai-binghu` 与 `letter-dual-block-sop`。`manifest.json` 全部为 `ready`。仓库里没有真实客户/同行/上市公司名称、没有客户数据、没有本机绝对路径、没有个人联系方式。
+
+### 2026-12-24 从 Orca bot 同步
+
+- `audit-wanglai-binghu`（负责人）：往来并户核查（A6-99 类）通用 SOP。由 bot 记忆/项目经验入仓；去掉客户名称、具体户数统计与本机路径（`_toolkit` 改 `{{TOOLKIT}}`）；归入 `lead`。
+- `letter-dual-block-sop`（底稿编制人）：往来函证双块底稿 SOP（`<科目>-4|5-i`、`print_area` 定身份、回填汇总表、其他往来科目同构）。bot 技能原引用 `memory/` 全文，入仓改为技能内 `references/SOP.md` 并补通用踩坑；归入 `preparer`。
+- 同日两份通用方法（对照参考底稿、逐 sheet 读懂）脱敏为 `skills/audit-xlsx/references/逐表审阅与对照参考底稿.md`；`audit-letters`、`qcc-batch-export`、`audit-xlsx` 补交叉引用。
 
 ### 脱敏时做了什么
 

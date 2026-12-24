@@ -28,9 +28,9 @@ audit-workmode/
 │   ├── planner/SOUL.md         #   计划与风险分析
 │   ├── delivery/SOUL.md        #   底稿排版与交付
 │   └── engagement/SOUL.md      #   项目承揽（业务约定书/报价函，2026-12-23 新增）
-├── skills/                     # 审计技能（每个 <id>/SKILL.md），34 个已脱敏入仓
+├── skills/                     # 审计技能（每个 <id>/SKILL.md），36 个已脱敏入仓
 │   ├── README.md               #   脱敏记录 + 新增/修改技能自查清单
-│   └── manifest.json           #   34 个技能登记（status 全部 ready）+ 默认归属角色
+│   └── manifest.json           #   36 个技能登记（status 全部 ready）+ 默认归属角色
 ├── toolkit/                    # _toolkit 的可移植发布落点
 │   ├── README.md               #   发布条件 / 永不入库清单 / 编码坑
 │   ├── engagement.py           #   项目承揽：模板校验、字段校验、渲染、PDF、关键词分类
@@ -133,7 +133,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File install\orca.ps1            
 | 步骤 | 目标 | 行为 | 已有文件 |
 |---|---|---|---|
 | 1 | `<bot home>\SOUL.md` | 渲染 `roles\<role>\SOUL.md` | 内容不同则先备份为 `SOUL.md.bak-<时间戳>` 再写 |
-| 2 | `<bot home>\skills\<id>\` | 同步 `install\workmode.json` 里该角色归属的技能（27 个已全部入仓）；**复制时渲染技能文本里的占位符**；未解析占位符告警 | 整个技能夹删除后重拷（安全删除 junction 本身，不跟进目标） |
+| 2 | `<bot home>\skills\<id>\` | 同步 `install\workmode.json` 里该角色归属的技能（36 个已全部入仓）；**复制时渲染技能文本里的占位符**；未解析占位符告警 | 整个技能夹删除后重拷（安全删除 junction 本身，不跟进目标） |
 | 3 | `<bot home>\.agents\skills`、`.claude\skills` | 每个文件夹一个整目录 junction → `..\skills`（沿用 `deploy-bots.ps1` 验证过的布局） | 已是指向同处的 junction 则跳过 |
 | 4 | `<bot home>\bin\<name>.cmd` | 从 `toolkit\bin\*.cmd.tmpl` 渲染；缺占位符值的启动器跳过并提示 | 内容相同不重写；`.cmd` 用 ANSI（936/GBK）写 |
 | 5 | `<bot home>\.orca\bot-tools.json` | **合并** `rea-workbench` 这一个 server，保留其它 server；变更前备份 `bot-tools.json.bak-<时间戳>` | 只在 `mcp-workbench.cmd` 可生成（有 python + MCP server）时做 |
@@ -203,7 +203,7 @@ DSH 没有 Orca 那种每 bot 一个家目录，所以草案只做三件稳的�
 |---|---|---|
 | 四个角色提示词 | ✅ 已入仓 | 取自四个 bot 家目录 2026-12-20 现行 `SOUL.md`；机器路径改 `{{TOOLKIT}}`，本所模板名改 `所内底稿模板`（3 处）；其余同现行版 |
 | 角色提示词（7 个） | ✅ 已入仓 | 2026-12-23 新增 `engagement`（项目承揽，业务约定书/报价函） |
-| 技能（34 个） | ✅ 已脱敏入仓 | 27 个原有 + 2026-12-23 新增 `audit-engagement`；详见 `skills\README.md` |
+| 技能（36 个） | ✅ 已脱敏入仓 | 27 个原有 + 2026-12-23 新增 `audit-engagement` + 2026-12-24 新增 `audit-wanglai-binghu`、`letter-dual-block-sop`；详见 `skills\README.md` |
 | 启动器模板 12 个 | ✅ 已入仓 | `toolkit\bin\*.cmd.tmpl` |
 | MCP 模板 | ✅ 已入仓 | `mcp\rea-workbench.template.json` |
 | 任务 / 验收 / 复核 / 版本记录模板 | ✅ 已入仓 | `tasks\` |

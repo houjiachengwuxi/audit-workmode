@@ -181,4 +181,12 @@ B 列是跨表引用或共享公式，C/D/E/F 全是公式——**没有一个�
 
 判据：`单元格公式为空 且 值为 0` → 视为"公式缺失"，不是"数据为 0"。二者在界面上看起来一样。
 
+## 写 XML 的转义与落盘四验（2026-12-24）
+
+- 公式里含 `<`、`&`、`"` 时，写进 `<f>` 前必须先做 XML 转义；直写 `IF(A227<>"","N","")` 这类文本曾导致整簿打开报修复。更稳的做法是直接写值。
+- **每次落盘必过四验**：① `zipfile.ZipFile(p).testzip()` 为 `None`；② 每个 `xl/worksheets/sheet*.xml` 都能 `xml.etree.ElementTree.fromstring`；③ openpyxl `data_only=True/False` 都能打开、表数对、Z9.1 锚点未变；④ 报新 sha16。坏版另存留证不删。
+- 整簿改 `print_area` 前先查双块 sheet（`<科目>-4|5-i`）：原值是子区间（非全域）的必须保留——`print_area` 决定该 sheet 是调节表还是替代测试，见 skill `letter-dual-block-sop`。
+
+> 逐表审阅与对照参考底稿的方法、去噪与复核要点见 `references/逐表审阅与对照参考底稿.md`。
+
 > OPS-FOLDER-001 · 新项目以 项目.json 的 layout=1.0 为准，按 https://lcnk1cczwgvp.feishu.cn/wiki/H47IwnQDJi0NcukuO6wcjlKdn1g 执行。旧项目保留原映射。历史记忆中的旧目录仅用于原项目追溯，不可套用到新项目。三簿在 4_项目承做/02_实质性底稿；草稿及回执在 0_协同工作区/8_协作草稿/实际任务号/。冲突停止写入，报负责人。
