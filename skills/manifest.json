@@ -1,8 +1,16 @@
 {
   "schema": "audit-workmode.skills@1",
-  "updated_at": "2026-12-24",
-  "note": "36 个技能已脱敏入仓（skills/<id>/SKILL.md），含 2026-12-23 新增 audit-engagement、2026-12-24 新增 audit-wanglai-binghu 与 letter-dual-block-sop。roles 为默认归属（与 install/workmode.json 对应，空数组=暂未分派、按需使用）。",
+  "updated_at": "2026-12-25",
+  "note": "37 个技能已脱敏入仓（skills/<id>/SKILL.md），含 2026-12-23 新增 audit-engagement、2026-12-24 新增 audit-wanglai-binghu 与 letter-dual-block-sop、2026-12-25 新增 judicial-accounting-appraisal。roles 为默认归属（与 install/workmode.json 对应，空数组=暂未分派、按需使用）。",
   "skills": [
+    {
+      "id": "judicial-accounting-appraisal",
+      "origin": "local",
+      "status": "ready",
+      "roles": [
+        "planner"
+      ]
+    },
     {
       "id": "audit-wanglai-binghu",
       "origin": "local",

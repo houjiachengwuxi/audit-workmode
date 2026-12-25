@@ -9,6 +9,14 @@
 发版时：改 `VERSION` → 在本文顶部加一节 → `git commit` → `git tag -a v<版本> -m "workmode <版本>"`。
 每个审计项目在开工时记录所用版本（见 `tasks/workmode-record.template.json`）。
 
+## [0.6.0] - 2026-12-25
+
+### Added
+- **新增技能 `skills/judicial-accounting-appraisal/`**（归属 `planner` 计划与风险分析）：由三本司法会计鉴定著作（白岱恩《会计鉴定意见民事司法适用实证研究》、章宣静《司法会计鉴定意见审查实务》、杨为忠《司法会计鉴定简明读本》）经 book-to-skill 流程提炼的审查知识库；含 `SKILL.md`、12 个章节（证据属性与活动边界、民事实证统计、比较法与制度完善、典型案例采信、活动类型与质量图谱、鉴定事项/材料/过程/论证/意见审查、刑民诉讼应用、基础理论、技术方法、技术规范草案）、`glossary.md`、`patterns.md`（12 种审查模式）、`cheatsheet.md`（统计数据与六原则四假定速查）及 `provenance.json`（3 份源文本 SHA-256）。已通过 grounding check 与安全扫描；内容只用于审计计划/风险评估的风险识别与程序建议，不代行负责人判断或签发。
+- **`install/workmode.json`**：`planner.skills` 增加 `judicial-accounting-appraisal`。
+- **`roles/planner/SOUL.md`**：「成果及依据」补充：涉及司法会计鉴定意见、涉案财务会计问题或诉讼、舞弊线索时，参考 `judicial-accounting-appraisal`，只提出风险与程序建议。
+- **`skills/manifest.json`、`skills/README.md`、根 `README.md`**：技能总数更新为 37，登记新技能归属与来源说明。
+
 ## [0.5.0] - 2026-12-24
 
 ### Added

@@ -2,9 +2,13 @@
 
 每个技能一个目录：`skills/<技能id>/SKILL.md`（可带 `references/`、`scripts/`、`assets/` 等附件）。`manifest.json` 是技能清单 + 默认归属角色登记表。安装脚本按 `install/workmode.json` 的角色归属把技能同步到目标宿主，并渲染文本文件里的 `{{占位符}}`。
 
-## 当前状态（2026-12-24）
+## 当前状态（2026-12-25）
 
-当前 `skills/` 共 **36 个技能**：`_toolkit\skills` 脱敏导入的 27 个 + 5 个 Orca 技能（`audit-fingerprints`、`docx`、`pdf`、`pptx`、`skill-creator`）+ `audit-letters`、2026-12-23 新增 `audit-engagement`、2026-12-24 新增 `audit-wanglai-binghu` 与 `letter-dual-block-sop`。`manifest.json` 全部为 `ready`。仓库里没有真实客户/同行/上市公司名称、没有客户数据、没有本机绝对路径、没有个人联系方式。
+当前 `skills/` 共 **37 个技能**：`_toolkit\skills` 脱敏导入的 27 个 + 5 个 Orca 技能（`audit-fingerprints`、`docx`、`pdf`、`pptx`、`skill-creator`）+ `audit-letters`、2026-12-23 新增 `audit-engagement`、2026-12-24 新增 `audit-wanglai-binghu` 与 `letter-dual-block-sop`、2026-12-25 新增 `judicial-accounting-appraisal`。`manifest.json` 全部为 `ready`。仓库里没有真实客户/同行/上市公司名称、没有客户数据、没有本机绝对路径、没有个人联系方式。
+
+### 2026-12-25 新增 judicial-accounting-appraisal（计划与风险分析）
+
+- `judicial-accounting-appraisal`（计划与风险分析）：由三本司法会计鉴定著作（白岱恩《会计鉴定意见民事司法适用实证研究》、章宣静《司法会计鉴定意见审查实务》、杨为忠《司法会计鉴定简明读本》）经 book-to-skill 提炼而成的审查知识库；含 12 个章节、术语表、12 种审查模式与速查表，附 `provenance.json`（三份源文本 SHA-256）。用于财报审计计划/风险评估中识别司法会计鉴定风险并形成程序建议；只提建议、不代行判断或签发。已通过 grounding check 与安全扫描；注：知识基于书籍公开案例与统计，引用具体条文、案号、金额前核对原书/现行规定。
 
 ### 2026-12-24 从 Orca bot 同步
 

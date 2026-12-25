@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.2.0"
+  },
+  "generated_on": "2026-12-25",
+  "extraction_mode": "text",
+  "total_sources": 3,
+  "sources": [
+    {
+      "filename": "会计鉴定意见民事司法适用实证研究.md",
+      "sha256": "c062f8d15d1b4e07192fb2f4af006491182f6a183a41c74285ca7d896ed1506a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "司法会计鉴定意见审查实务.md",
+      "sha256": "531150b9ba5492f3d006e2071113a1ecf452159629ab8e456d47b036a0d44608",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "司法会计鉴定简明读本.md",
+      "sha256": "0ea39080dae220c1179a4c1acf5b808b01dfd56529ace0098dd4d92c6a8e399b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    }
+  ]
+}
